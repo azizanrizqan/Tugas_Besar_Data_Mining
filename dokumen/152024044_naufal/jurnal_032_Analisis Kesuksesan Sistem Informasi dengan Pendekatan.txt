@@ -1,0 +1,626 @@
+Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model Kesuksesan Sistem Informasi DeLone & McLean
+
+Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model Kesuksesan Sistem Informasi DeLone & McLean...(Yulinda, dkk ) 
+ 
+1283 
+Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model 
+Kesuksesan Sistem Informasi DeLone & McLean 
+Studi Kasus: SIPADU Web Portal Mahasiswa Politeknik Statistika STIS 
+(Analysis of Information System Success using DeLone & McLean IS Success Model: Case Study of 
+SIPADU Web Portal for Students of Politeknik Statistika STIS) 
+Ajeng Wahyu Tri Yulinda1*, Azka Ubaidillah1, Yunarso Anang1 
+1Politeknik Statistika STIS 
+Jl. Otto Iskandardinata No. 64C, Jakarta Timur 
+Email: 221810128@stis.ac.id, azka@stis.ac.id, anang@stis.ac.id  
+ABSTRAK 
+Sistem Informasi Terpadu STIS (SIPADU-STIS) merupakan sistem informasi yang digunakan di Politeknik Statistika 
+STIS untuk menunjang penyelenggaraan kegiatan akademik di kampus. SIPADU-STIS dikembangkan pada tahun 2010 
+dan telah digunakan sebagai sistem informasi utama di Politeknik Statistika STIS hingga saat ini. Namun, belum pernah 
+dilakukan penelitian secara khusus mengenai faktor-faktor yang memengaruhi kesuksesan SIPADU Web Portal 
+Mahasiswa sebagai sistem informasi akademik. Sistem informasi yang telah dikembangkan dan diimplementasikan pada 
+dasarnya masih perlu dikaji kesuksesan dan faktor-faktor yang memengaruhinya. Kriteria kesuksesan sistem informasi 
+dalam penelitian ini mengacu pada Model Kesuksesan Sistem Informasi DeLone & McLean yang telah dimodifikasi. 
+Tujuan penelitian ini adalah untuk mengetahui variabel yang memengaruhi keberhasilan SIPADU sebagai sistem 
+informasi akademik di Politeknik Statistika STIS. Fokus penelitian ini adalah SIPADU-STIS Web Portal Mahasiswa. 
+Variabel yang diteliti meliputi kualitas sistem, kualitas informasi, kualitas layanan, kepuasan pengguna, dan manfaat 
+bersih. Hasilnya seluruh variabel prediktor berpengaruh positif signifikan dan memberikan validasi pada Model 
+Kesuksesan Sistem Informasi DeLone & McLean. Dari hasil analisis juga diberikan rekomendasi yang dapat menjadi 
+pertimbangan dalam pengembangan SIPADU yang baru yang sedang berlangsung. 
+Kata kunci: Sistem Informasi, SIPADU STIS, DeLone dan McLean, Model Kesuksesan Sistem Informasi 
+ABSTRACT 
+SIPADU-STIS is an information system used at the Politeknik Statistika STIS to support the implementation of academic 
+activities on campus. SIPADU-STIS was developed in 2010 and has been used as the main information system at 
+Politeknik Statistika STIS up to now. However, there is no specific research has been conducted on the factors that 
+influence the success of the SIPADU-STIS. The information system that has been implemented needs to be studied for its 
+success and the factors that influence it. The criteria in this study refers to the DeLone & McLean Information System 
+Success Model that has been modified. The aim is to determine the variables that influence the success of SIPADU. The 
+focus of this research is SIPADU-STIS Web Portal for Students. The variables studied include system quality, information 
+quality, service quality, user satisfaction, and net benefits. The result is that all predictor variables have a significant 
+positive effect and provide validation to the model. There are some recommendations based on the analysis that would 
+be a concern for the on-going SIPADU development. 
+Keywords: Information System, SIPADU STIS, DeLone & McLean, IS Success Model 
+PENDAHULUAN 
+Perkembangan teknologi yang meningkat pesat memberikan banyak manfaat bagi kehidupan. 
+Meningkatkan efektivitas kinerja dan mencapai target organisasi merupakan salah dua manfaat pengembangan 
+teknologi sistem informasi yang mampu menunjang kegiatan bisnis sehari-hari atau fungsi bisnis utama 
+(O’Brien & Marakas, 2010). Dengan adanya teknologi di bidang sistem informasi, kemudahan akses sistem 
+informasi dapat tercapai sehingga mampu meningkatkan efektivitas kerja dan mencapai tujuan organisasi. 
+Pemanfaatan SIPADU melalui SIPADU Web Portal Mahasiswa oleh mahasiswa antara lain untuk mengakses 
+jadwal perkuliahan, absensi, pengecekan pelanggaran dan prestasi, indeks prestasi (IP), serta proses pengerjaan 
+skripsi untuk mahasiswa tingkat akhir.  
+Namun, hingga kini kajian secara khusus mengenai kesuksesan sistem informasi terhadap SIPADU Web 
+Portal Mahasiswa dan faktor-faktor yang memengaruhinya belum pernah dilakukan. Keberhasilan sistem 
+informasi sangat penting untuk dikaji sebagai acuan apabila ingin melakukan pengembangan lebih lanjut
+
+Seminar Nasional Official Statistics 2022 
+1284 
+terhadap sistem. Selain itu, suatu sistem informasi harus dievaluasi dan dikaji terutama tingkat keberhasilannya 
+untuk terus dapat memberi manfaat bagi organisasi (Subiyakto, et. al., 2016). 
+SIPADU-STIS sedang bertransformasi menjadi SIPADU yang baru melalui pembangunan website 
+akademik. Pengembangan sistem berjalan perlu memiliki landasan evaluasi sistem yang sebelumnya telah 
+diimplementasi (Scott, 1997). 
+Berdasarkan fakta tersebut, peneliti melakukan kajian terhadap kesuksesan SIPADU-STIS melalui 
+penelitian “Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model Kesuksesan Sistem Informasi 
+DeLone dan McLean (Studi Kasus: SIPADU Web Portal Mahasiswa Politeknik Statistika STIS)”. Harapan 
+peneliti adalah hasil dari penelitian ini dapat menjadi bahan acuan terhadap pengelola SIPADU-STIS dalam 
+melakukan pengembangan lebih lanjut terhadap sistem. 
+Tujuan penelitian ini adalah sebagai berikut. 
+1. Untuk mendapatkan gambaran umum kesuksesan penerapan SIPADU Web Portal Mahasiswa 
+2. Untuk mengetahui pengaruh Kualitas Sistem, Kualitas Informasi, dan Kualitas Layanan SIPADU Web 
+Portal Mahasiswa terhadap Kepuasan Pengguna SIPADU Web Portal Mahasiswa 
+3. Untuk mengetahui pengaruh Kepuasan Pengguna SIPADU Web Portal Mahasiswa terhadap Manfaat 
+Bersih yang diterima pengguna SIPADU Web Portal Mahasiswa 
+Berdasarkan data Google Scholar, penelitian dengan D & M IS Success Model telah banyak dilakukan. 
+D&M IS Success Model telah dijadikan acuan penelitian sebanyak 31.307 kali hingga Juni 2022. Hal ini 
+dikarenakan bentuk model yang sederhana dan aplikatif pada berbagai macam sistem informasi di berbagai 
+bidang (Fransiskus, 2016). Penelitian terkait terlihat pada Tabel 1. 
+Tabel 1. Penelitian Terkait 
+Peneliti Tujuan Model Penelitian Objek Hasil 
+Sahara Ramadhan, 
+Nadya Safitri (2021) 
+Mengetahui 
+pengaruh Kualitas 
+Sistem, Kualitas 
+Informasi, Kualitas 
+Layanan terhadap 
+Kepuasan Pengguna 
+D & M IS Success 
+Model 
+Sistem Informasi 
+Akademik 
+Universitas Bina 
+Insani 
+Variabel prediktor 
+kualitas signifikan. 
+Lala Meilani, Arif 
+Imam Suroso, Lilik 
+Noor Yulianti (2020) 
+Melakukan evaluasi 
+keberhasilan sistem 
+informasi akademik 
+D & M IS Success 
+Model 
+Sistem Informasi 
+Akademik 
+Universitas Sultan 
+Ageng Tirtayasa 
+Variabel prediktor 
+kualitas dan 
+kepuasan pengguna 
+signifikan 
+Abialam Koesnandy 
+Harjanto, Margaretha 
+Ari Anggorowati 
+(2015) 
+Mengetahui tingkat 
+penerimaan 
+pengguna dan faktor-
+faktor yang 
+memengaruhi 
+perilaku pengguna 
+terhadap teknologi 
+Technology 
+Acceptance Model 
+(TAM) 
+SIPADU-STIS Tingkat mahasiswa 
+dan jenis kelamin 
+tidak memengaruhi 
+tingkat penerimaan. 
+METODE 
+1. Metode Pengumpulan Data 
+Metode yang digunakan untuk mendapatkan data adalah teknik kuesioner. Teknik kuesioner merupakan 
+teknik pengumpulan data dengan cara menyajikan daftar pertanyaan atau pernyataan yang bersifat tertulis 
+untuk dijawab oleh responden sesuai pengalaman maupun pengetahuan responden (Sugiyono, 2017). Peneliti 
+membagikan kuesioner dalam bentuk tautan google form kepada responden secara daring. 
+2. Instrumen Penelitian 
+Penelitian ini menggunakan Google Forms sebagai media dalam merancang kuesioner sebagai instrumen 
+penelitian.  Kuesioner berisi pertanyaan mengenai identitas responden dan 20 pernyataan yang mewakili 
+masing-masing indikator penelitian. Jawaban responden dicatat dalam bentuk skala likert 1-5. Dengan bobot 
+yang mewakili sangat tidak setuju (1), tidak setuju (2), netral (3), setuju (4), dan sangat setuju (5) (Subiyakto 
+et al., 2016) 
+3. D & M IS Success Model 
+DeLone & McLean IS Success Model merupakan model yang digunakan dengan tujuan mengevaluasi 
+faktor-faktor yang memengaruhi kesuksesan suatu sistem informasi dari perspektif pengguna. Model ini 
+dikembangkan pertama kali pada tahun 1992 dan dirancang dengan enam variabel. Hubungan antar variabel
+
+Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model Kesuksesan Sistem Informasi DeLone & McLean...(Yulinda, dkk ) 
+ 
+1285 
+pada model dapat dilihat pada Gambar 1. Kualitas Sistem (System Quality) dan Kualitas Informasi 
+(Information Quality) diletakkan sebagai variabel prediktor yang memengaruhi Kepuasan Pengguna (User 
+Satisfaction) dan Penggunaan (Use). Kemudian, variabel Kepuasan Pengguna dan Penggunaan dinilai 
+memengaruhi Dampak Individual (Individual Impact). Terakhir, dampak individual memberi pengaruh pada 
+Dampak Organisasi (Organizational Impact) (DeLone & McLean, 1992). 
+ 
+ 
+Sumber. 
+Gambar 1.  D & M IS Success Model (1992) 
+Model ini mendapat banyak perhatian dari para peneliti pada saat itu (Irfan, 2013). Salah satunya Seddon 
+yang memberikan rekomendasi atas beberapa perubahan pada model (Seddon, 1997). Selain Seddon, peneliti 
+lain yang memberikan saran pada model ini adalah Pitt (Pitt, et al., 1995). DeLone & McLean kemudian 
+melakukan pembaruan pada modelnya dengan merilis versi terbaru D & M IS Success Model pada tahun 2003 
+(DeLone & McLean, 2003). Hubungan antar variabel dalam model yang telah diperbarui dapat dilihat pada 
+Gambar 2. 
+ 
+Gambar 2. D & M IS Success Model (2003) 
+Berdasarkan susunan variabel dalam model pada Gambar 2, terdapat penambahan variabel kualitas (Kualitas 
+Layanan) serta penggabungan variabel Dampak Individu dan Dampak Organisasi menjadi satu variabel 
+Manfaat Bersih. 
+D & M IS Success Model yang digunakan pada penelitian ini telah dimodifikasi dengan menghilangkan 
+variabel Minat Penggunaan. Variabel ini dinilai tidak cocok diterapkan pada sistem yang digunakan tidak 
+secara sukarela (voluntary). Hal ini didukung oleh hasil penelitian McGill (2003) dan Iivari (2005) dengan 
+hasil penelitian variabel kualitas tidak signifikan terhadap variabel Minat Penggunaan. Hubungan antar 
+variabel yang telah dimodifikasi pada penelitian ini dapat dilihat pada Gambar 3. 
+ 
+Gambar 3.  D & M IS Success Model (dimodifikasi) 
+Setiap variabel dalam model tersusun atas indikator atau variabel manifest dalam Tabel 2 sebagai berikut. 
+Tabel 2. Indikator dan Variabel Penelitian 
+Variabel Indikator Kode Referensi 
+Kualitas Sistem (SQ) 
+Keandalan SQ1 
+DeLone & McLean (2003); 
+Iivari (2005) Waktu Respons SQ2 
+Kemudahan untuk diakses SQ3
+
+Seminar Nasional Official Statistics 2022 
+1286 
+Variabel Indikator Kode Referensi 
+Kemudahan Penggunaan SQ4 
+Keamanan SQ5 
+Kualitas Informasi (IQ) 
+Kelengkapan IQ1 
+DeLone & McLean (2003); 
+Iivari (2005) 
+Mudah dipahami IQ2 
+Tepat waktu  IQ3 
+Akurasi IQ4 
+Bentuk Penyajian informasi IQ5 
+Kualitas Layanan 
+(SEQ) 
+Jaminan (assurance) SEQ1 
+DeLone & McLean (2003); 
+Iivari (2005) Empati SEQ2 
+Responsif SEQ3 
+Kepuasan Pengguna 
+(US) 
+Kecukupan US1 Subiyakto, et al. (2016) 
+Efektifitas US2 McGill et al. (2003) 
+Efisiensi US3 McGill et al. (2003) 
+Kepuasan Secara Menyeluruh US4 McGill et al. (2003) 
+Manfaat Bersih (NB) Hemat Waktu NB1 DeLone & McLean (2003); Iivari (2005) Peningkatan Kinerja NB2 
+ 
+Berdasarkan model tersebut, dirancang hipotesis penelitian sebagai berikut: 
+1. Terdapat pengaruh Kualitas Sistem terhadap Kepuasan Pengguna. 
+2. Terdapat pengaruh Kualitas Informasi terhadap Kepuasan Pengguna. 
+3. Terdapat  pengaruh Kualitas Layanan terhadap Kepuasan Pengguna. 
+4. Terdapat pengaruh Kepuasan Pengguna terhadap Manfaat Bersih. 
+4. Analisis Parsial Model Persamaan Struktural 
+Untuk melakukan analisis data, digunakan metode analisis inferensia dengan SEM-PLS (Structural 
+Equation Modeling-Partial Least Square) atau Analisis Parsial Model Persamaan Struktural. Metode ini 
+bertujuan untuk menguji suatu model berdasarkan data penelitian yang ada serta menguji hipotesis yang 
+menyertainya (Ghozali, 2008). SEM-PLS dinilai unggul oleh para ahli karena tidak rentan terhadap jumlah 
+sampel penelitian yang kecil, distribusi data yang tidak normal, adanya missing values, serta asumsi 
+multikolinearitas (Abdillah, 2018).  
+Pengujian SEM-PLS melalui dua tahapan. Tahap pertama adalah mengukur validitas konstruk dan 
+reliabilitas instrumen. Measurement model menguji validitas data melalui uji validitas konvergen dan uji 
+validitas diskriminan. Nilai loading factor, Average Variance Extracted (AVE) yang dihasilkan digunakan 
+untuk menguji validitas konvergen serta nilai Fornell Larcker Criterion dan Cross Loading digunakan untuk 
+menguji validitas diskriminan. Pengujian selanjutnya dalam Measurement Model adalah pengujian reliabilitas 
+indikator. Hal ini diketahui melalui nilai Composite Reliability dan Cronbach’s Alpha yang dihasilkan. 
+Tahapan berikutnya adalah pengujian model struktural yang bertujuan untuk menggambarkan hubungan 
+antar variabel laten. Analisis ini memperhatikan nilai koefisien determinasi, nilai f square melalui uji effect 
+size, q square melalui uji predictive relevance (Blindfolding), koefisien jalur, dan T-Statistics (Bootstrapping) 
+yang diolah dengan SmartPLS 3.2.9 (Ringle, et al., 2015). Pemilihan program ini dilatarbelakangi kemudahan 
+yang disediakan serta kecocokan metode dan kemampuan utama software (Ghozali, 2015). 
+Dalam menjalankan penelitian ini, peneliti menuliskan kerangka pikir sebagai alur terstruktur dalam 
+mencapai tujuan penelitian. Kerangka [ikir dapat dilihat pada Gambar 4.  
+Langkah pertama yang dilakukan adalah identifikasi dan perumusan masalah, yaitu pentingnya melakukan 
+evaluasi pada sistem informasi yang telah digunakan dan belum pernah ada penelitian secara khusus mengenai 
+kesuksesan SIPADU Web Portal Mahasiswa sebagai sistem informasi akademik. Berikutnya dilakukan 
+analisis masalah mengenai variabel yang ingin diteliti serta model yang cocok. Pada tahap ini, Model
+
+Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model Kesuksesan Sistem Informasi DeLone & McLean...(Yulinda, dkk ) 
+ 
+1287 
+Kesuksesan Sistem Informasi DeLone & McLean dipilih karena mencakup 3 aspek dasar dalam menilai 
+kualitas suatu sistem informasi serta mencakup seluruh tingkatan kesuksesan sistem informasi. Berikutnya 
+dilakukan perancangan penelitian dengan menentukan indikator yang digunakan untuk mengukur masing-
+masing varabel kemudian dilakukan pengumpulan data, pengolahan data yang kemudian memberikan hasil 
+penelitian. 
+ 
+ 
+Gambar 4. Kerangka Pikir 
+Data dan Sumber Data 
+Data primer diperoleh dari responden penelitian melalui pengisian kuesioner penelitian. Data sekunder 
+berupa data kelas dan nomor induk mahasiswa diperoleh dari pengurus angkatan mahasiswa. 
+HASIL DAN PEMBAHASAN 
+1. Populasi dan Sampel Penelitian 
+Penelitian ini menggunakan mahasiswa/i Politeknik Statistika STIS pada tahun akademik 2021/2022, 
+sebagai pengguna aktif SIPADU-STIS Web Portal Mahasiswa sebagai responden. Jumlah sampel 
+ditentukan dengan menggunakan rumus Slovin dengan toleransi kesalahan 5 %. Pemilihan rumus Slovin 
+didasarkan pada asumsi populasi homogen dengan proporsi yang seimbang (Asra & Prasetyo, 2015). 
+𝑛 =  
+𝑁
+𝑁𝑑2+1, ........................................................................................................................................ (1) 
+ dengan 
+n = ukuran sampel  
+N = ukuran populasi 
+d = error penduga (5%) 
+Diketahui jumlah pengguna SIPADU Web Portal Mahasiswa adalah 2271, sehingga : 
+ 
+         n =  2271 2271 (0.05)2  +  1 
+n = 340.0973
+
+Seminar Nasional Official Statistics 2022 
+1288 
+n ~ 341 
+Jumlah sampel adalah sebanyak 341 mahasiswa yang diambil dengan simple random sampling. 
+Syarat sampel adalah mahasiswa aktif pengguna SIPADU Web Portal Mahasiswa. 
+ 
+2. Analisis Data 
+1. Analisis Deskriptif 
+Analisis deskriptif dilakukan untuk menentukan level kesuksesan SIPADU Web Portal Mahasiswa. 
+Kategori kesuksesan sistem informasi yang digunakan diambil dari penelitian Purwanto (2008). Jawaban 
+responden dihimpun dalam satu tabulasi pada Tabel 3 dan dihitung rata-ratanya berdasarkan skor masing-
+masing indikator.  
+Tabel 3. Rata-rata Jawaban Responden Berdasarkan Indikator 
+No. Indikator 1 2 3 4 5 Rata-rata 
+1 SQ1 1 14 65 197 64 3.906 
+2 SQ2 3 10 54 174 100 4.050 
+3 SQ3 2 5 33 145 156 4.314 
+4 SQ4 3 1 16 132 189 4.475 
+5 SQ5 2 4 45 144 146 4.255 
+6 IQ1 5 19 81 183 53 3.762 
+7 IQ2 2 5 33 169 132 4.243 
+8 IQ3 2 14 61 160 104 4.026 
+9 IQ4 0 9 65 187 80 3.991 
+10 IQ5 0 11 34 172 124 4.199 
+11 SEQ1 2 2 32 160 145 4.302 
+12 SEQ2 1 10 51 180 99 4.073 
+13 SEQ3 3 10 84 163 81 3.906 
+14 US1 2 5 49 173 112 4.138 
+15 US2 1 4 44 174 118 4.185 
+16 US3 1 5 27 177 131 4.267 
+17 US4 2 2 37 182 118 4.208 
+18 NB1 1 9 50 184 97 4.076 
+19 NB2 1 31 128 131 50 3.581 
+Total 77.959 
+ 
+𝐵𝑜𝑏𝑜𝑡 𝑟𝑎𝑡𝑎 − 𝑟𝑎𝑡𝑎 𝑖𝑡𝑒𝑚 𝑝𝑒𝑛𝑔𝑢𝑘𝑢𝑟𝑎𝑛 =  
+77.95
+19 = 4.103,.............................................................. (2) 
+Rata-rata item pengukuran yang didapat kemudian dibagi dengan skala maksimal pada indikator (5) 
+kemudian dikonversi dalam bentuk persen. 
+ 
+𝑃𝑒𝑟𝑠𝑒𝑛𝑡𝑎𝑠𝑒 𝑘𝑒𝑠𝑢𝑘𝑠𝑒𝑠𝑎𝑛 𝑆𝐼 =  
+4.10
+5 𝑋 100% = 82.06% , .............................................................. (3) 
+Dengan persentase yang diperoleh sebesar 82.06%, SIPADU Web Portal Mahasiswa termasuk dalam 
+kategori Sangat Sukses dengan rentang 81-100%  (Purwanto, 2018). 
+2. Analisis Inferensial  
+Analisis statistik dalam penelitian ini menggunakan Sequential Equation Modeling (SEM-PLS). 
+Terdapat 2 tahapan pengujian dalam SEM-PLS sebagai berikut. 
+1. Model Pengukuran (Outer Model) 
+Pengujian outer model atau evaluasi pada model pengukuran merupakan pengukuran korelasi 
+antara konstruk/variabel laten. Pengukuran ini menunjukkan bagaimana suatu indikator mampu 
+merepresentasikan variabel yang diukur.  
+1. Uji Validitas Konvergen 
+Pengukuran validitas masing-masing indikator dapat dilihat dari nilai loading factor. Nilai ini 
+mewakili tingkat representasi indikator terhadap variabel yang didukungnya. Indikator atau konstruk 
+dapat dikatakan valid apabila hasil loading factor yang diperoleh lebih besar dari 0.7.
+
+Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model Kesuksesan Sistem Informasi DeLone & McLean...(Yulinda, dkk ) 
+ 
+1289 
+Tabel 4. Nilai Loading Factor pada Pengujian Outer Model 
+ IQ NB SEQ SQ US 
+IQ1 0.775     
+IQ2 0.824     
+IQ3 0.737     
+IQ4 0.762     
+IQ5 0.794     
+NB1  0.895    
+NB2  0.862    
+SEQ1   0.823   
+SEQ2   0.854   
+SEQ3   0.712   
+SQ1    0.454  
+SQ2    0.762  
+SQ3    0.852  
+SQ4    0.842  
+SQ5    0.724  
+US1     0.831 
+US2     0.859 
+US3     0.862 
+US4     0.850 
+ 
+Berdasarkan hasil pada Tabel 4, terlihat bahwa indikator SQ1 mendapat hasil < 0.7, sehingga 
+indikator ini memerlukan pengujian lebih lanjut untuk menentukan apakah indikator SQ1 (Keandalan) 
+akan dieliminasi. 
+Validitas konvergen juga mempertimbangkan nilai AVE. Nilai AVE menggambarkan banyaknya 
+variabilitas indikator yang dapat dimiliki variabel laten dengan ambang batas 0.5 (Haryono et al., 2017). 
+Tabel 5. Nilai AVE  pada Pengujian Outer Model 
+Variabel Average Variance Extracted 
+Kualitas Sistem 0.549 
+Kualitas Informasi 0.607 
+Kualitas Layanan 0.638 
+Kepuasan Pengguna 0.723 
+Manfaat Bersih 0.772 
+ 
+Berdasarkan hasil pada Tabel 5, terlihat nilai AVE seluruh konstruk mendapatkan hasil > 0.5. 
+Dengan demikian, seluruh indikator yang dipilih dalam penelitian ini memiliki variabilitas yang cukup 
+untuk menggambarkan variabel latennya. Variabel Kualitas Sistem juga mendapatkan nilai AVE > 5, 
+sehingga indikator SQ1 masih dapat dipertahankan. 
+ 
+2. Uji Validitas Diskriminan 
+Pengujian validitas diskriminan bertujuan untuk menilai apakah suatu model valid untuk digunakan. 
+Pengujian akan bernilai valid jika nilai muatan silang (cross-loading) antara item-item dalam variabel 
+lebih tinggi dibandingkan dengan variabel yang menjadi korelasi item tersebut (Hair, et al., 2012). 
+ 
+Tabel 6. Nilai Cross-Loading /Muatan Silang pada Pengujian Outer Model 
+ IQ NB SEQ SQ US 
+IQ1 0.775 0.535 0.531 0.520 0.598 
+IQ2 0.824 0.528 0.586 0.676 0.653 
+IQ3 0.737 0.561 0.483 0.544 0.535
+
+Seminar Nasional Official Statistics 2022 
+1290 
+IQ4 0.762 0.480 0.515 0.540 0.560 
+IQ5 0.794 0.469 0.582 0.667 0.645 
+NB1 0.576 0.895 0.561 0.609 0.604 
+NB2 0.581 0.862 0.561 0.548 0.532 
+SEQ1 0.537 0.478 0.823 0.638 0.557 
+SEQ2 0.625 0.579 0.854 0.622 0.673 
+SEQ3 0.492 0.463 0.712 0.431 0.469 
+SQ1 0.319 0.212 0.295 0.454 0.261 
+SQ2 0.634 0.562 0.598 0.762 0.623 
+SQ3 0.646 0.537 0.535 0.852 0.691 
+SQ4 0.598 0.522 0.548 0.842 0.632 
+SQ5 0.562 0.499 0.629 0.724 0.547 
+US1 0.630 0.534 0.626 0.641 0.831 
+US2 0.664 0.538 0.581 0.649 0.859 
+US3 0.675 0.575 0.569 0.690 0.862 
+US4 0.653 0.559 0.669 0.673 0.850 
+ 
+Berdasarkan hasil muatan silang yang diperoleh pada Tabel 6, terlihat pada sel yang diwarnai hijau, bahwa 
+seluruh indikator dalam konstruk memiliki nilai muatan silang terbesar dibanding nilai muatan silang indikator 
+tersebut terhadap variabel lain. Dari hasil ini dapat diketahui bahwa seluruh indikator yang digunakan sudah 
+valid untuk mengukur masing-masing variabel laten yang didukungnya. 
+Hasil muatan silang juga dipertimbangkan dalam penentuan eliminasi indikator. Terlihat bahwa indikator 
+SQ1 mendapat nilai muatan silang tertinggi pada variabel SQ, sehingga indikator SQ1 dapat dipertahankan 
+dalam model. Validitas SQ1 pada beberapa uji terlihat pada tabel 7. 
+Tabel 7. Validitas Indikator SQ1 
+Indikator Outer Loading AVE Cross Loading 
+SQ1 Tidak Valid Valid (berdasarkan hasil AVE variabel SQ) Valid 
+ 
+Selain mempertimbangkan hasil muatan silang, pengujian validitas diskriminan juga dapat dilihat dari nilai 
+fornell-larcker criterion (Setiaman, 2021). Nilai yang diharapkan adalah lebih tinggi dari perbandingan 
+konstruk terhadap konstruk lain. 
+Tabel 8. Nilai Fornell-Larcker Criterion (Korelasi Antar Variabel) 
+ IQ NB SEQ SQ US 
+IQ 0.779     
+NB 0.658 0.878    
+SEQ 0.695 0.638 0.799   
+SQ 0.763 0.654 0.715 0.741  
+US 0.771 0.649 0.719 0.780 0.851 
+ 
+Berdasarkan hasil pada Tabel 8, terlihat nilai Fornell-Larcker Criterion IQ-IQ, NB-NB, SEQ-SEQ, 
+SQ-SQ, serta US-US memiliki nilai paling tinggi diantara konstruk lain. Sehingga, dapat diketahui bahwa 
+nilai yang didapatkan telah sesuai dengan kaidah yang ada (Ghozali, 2006). 
+ 
+3. Uji Reliabilitas Konstruk 
+Nilai reliabilitas masing-masing konstruk dilihat melalui nilai Cronbach’s Alpha dan Composite 
+Reliability yang dihasilkan. Uji ini bertujuan untuk mengetahui apakah konstruk yang digunakan cukup 
+handal atau reliabel. Berdasarkan hasil pada Tabel 9, terlihat nilai Composite Reliability seluruh
+
+Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model Kesuksesan Sistem Informasi DeLone & McLean...(Yulinda, dkk ) 
+ 
+1291 
+variabel laten berada di atas 0.6, sehingga dapat ditarik kesimpulan bahwa pengukuran konsistensi 
+internal seluruh variabel telah berada di atas nilai standar yang telah ditetapkan. Nilai Cronbach’s Alpha 
+yang didapatkan juga telah memenuhi kaidah (di atas 0.7), sehingga dapat diketahui bahwa seluruh 
+variabel laten yang digunakan memiliki reliabilitas dan konsistensi internal yang ideal. 
+Tabel 9. Nilai Cronbach’s Alpha dan Composite Reliability 
+ Cronbach’s Alpha Composite Reliability 
+Kualitas Sistem 0.787 0.854 
+Kualitas Informasi 0.838 0.885 
+Kualitas Layanan 0.717 0.840 
+Kepuasan Pengguna 0.873 0.913 
+Manfaat Bersih 0.705 0.871 
+ 
+2. Model Struktural (Inner Model) 
+Model struktural atau pengujian inner model bertujuan untuk mengetahui hubungan antar variabel 
+laten.  
+1. Uji Koefisien Determinasi 
+Uji koefisien determinasi dilakukan untuk mengetahui seberapa jauh pengaruh variabel endogen. 
+Selain itu, nilai R2 juga dapat diartikan sebagai besarnya variability endogen yang dapat dijelaskan 
+oleh variabel eksogen. Berdasarkan hasil koefisien determinasi pada tabel 10, dapat disimpulkan 
+bahwa variabel Manfaat Bersih mendapatkan hasil koefisien determinasi dalam kategori moderate 
+yaitu 0.419, sedangkan variabel kepuasan pengguna mendapatkan hasil koefisien determinasi dalam 
+kategori substansial, yaitu 0.697. Variabilitas Manfaat Bersih dapat dijelaskan oleh Kepuasan 
+pengguna sebesar 41.9%, sisanya dijelaskan oleh variabel lain di luar cakupan penelitian ini. 
+Variabilitas Kepuasan Pengguna dapat dijelaskan oleh variabel kualitas sistem, kualitas informasi, 
+dan kualitas layanan sebesar 69.7%, sisanya dijelaskan oleh variabel di luar penelitian. 
+Tabel 10. Nilai Koefisien Determinasi Hasil Pengujian Inner Model 
+Variabel R Square R Square Adjusted 
+Kepuasan Pengguna 0.705 0.697 
+Manfaat Bersih 0.421 0.419 
+2. Uji Effect Size (f2) 
+Effect size menggambarkan apakah pengaruh variabel eksogen terhadap variabel endogen 
+merupakan pengaruh yang cukup besar. 
+Tabel 11. Nilai f-square Hasil Pengujian Inner Model 
+No. 
+Jalur 
+f square Dari Ke 
+1. Kualitas Sistem Kepuasan Pengguna 0.155 
+2. Kualitas Informasi Kepuasan Pengguna 0.148 
+  3 Kualitas Layanan Kepuasan Pengguna 0.075 
+4. Kepuasan Pengguna Manfaat Bersih 0.727 
+Hasil yang didapat pada Tabel 11, variabel Kualitas Sistem memiliki nilai f square 0.155, 
+berada dalam kategori sedang. Variabel Kualitas Informasi memiliki nilai f square 0.148 berada 
+dalam kategori sedang. Variabel Kualitas Layanan memiliki nilai f square 0.148 berada dalam 
+kategori lemah. Variabel Kepuasan Pengguna memiliki nilai f square 0.727 dalam kategori kuat 
+(Cohen, 1988). Berdasarkan hasil tersebut, kualitas sistem dan kualitas informasi memiliki 
+pengaruh nilai efek dan perbedaan dalam jumlah sedang terhadap kepuasan pengguna, Kualitas 
+layanan memiliki pengaruh nilai efek dan perbedaan dalam jumlah kecil (small) terhadap 
+kepuasan pengguna. Kepuasan pengguna memiliki pengaruh nilai efek dan perbedaan yang 
+cukup besar terhadap manfaat bersih. 
+3. Uji Predictive Relevance (q square)
+
+Seminar Nasional Official Statistics 2022 
+1292 
+Nilai q square menggambarkan keterikatan prediktif antar variabel dalam model dengan nilai 
+minimal 0 (Chin, 1998). 
+Tabel 12. Nilai q-square dengan Metode Blindfolding 
+Variabel Endogen Q2 
+Kepuasan Pengguna 0.500 
+Manfaat Bersih 0.317 
+ 
+ Berdasarkan hasil pada Tabel 12, terlihat bahwa kedua variabel endogen dalam penelitian ini 
+memiliki keterikatan prediktif dengan variabel endogennya. Sehingga, dapat disimpulkan bahwa variabel 
+endogen dan eksogen dalam penelitian ini memiliki keterikatan prediktif yang cukup. 
+ 
+4. Uji Hipotesis 
+Tabel 13. Nilai t-statistics dengan Metode Bootstrapping 
+ Original Sample (O) Sample Mean (M) Standard Deviation (STDEV) T Statistics (|O/STDEV|) P Values 
+Kualitas Sistem 
+-> Kepuasan 
+Pengguna 
+0,340 0,336 0,060 5,643 0,000 
+Kualitas 
+Informasi -> 
+Kepuasan 
+Pengguna 
+0,350 0,351 0,046 7,628 0,000 
+Kualitas 
+Layanan -> 
+Kepuasan 
+Pengguna 
+0,232 0,235 0,047 4,913 0,000 
+Kepuasan 
+Pengguna -> 
+Manfaat Bersih 
+0,649 0,650 0,036 17,902 0,000 
+Dengan tingkat signifikansi sebesar 5%, nilai T-Statistics yang diharapkan adalah diatas 1.96. 
+Berdasarkan hasil T-Statistics pada Tabel 13 untuk menguji hipotesis, terlihat bahwa seluruh hubungan 
+dalam variabel mendapat nilai T-Statistics di atas 1.96 (Hair, 2012). Sehingga dapat disimpulkan 
+seluruh variabel prediktor bernilai signifikan dan seluruh hipotesis statistik yang diajukan 
+menghasilkan Tolak H0. 
+Berdasarkan hasil pada tabel 13, kualitas sistem memiliki pengaruh positif (O=0,340) terhadap 
+kepuasan pengguna dengan p-value 0,00, dan t-statistics 5.643 (diatas 1.96), hal ini mendukung 
+hipotesis pertama. Sehingga hipotesis pertama penelitian dapat diterima. Kualitas informasi memiliki 
+pengaruh positif (O=0,350) terhadap Kepuasan Pengguna dengan p-value 0,00, dan t-statistics 7,628 
+(diatas 1.96), hal ini mendukung hipotesis kedua, sehingga hipotesis kedua dapat diterima. Kualitas 
+layanan memiliki pengaruh positif (O=2,32) dengan p-value 0,00, dan t-statistics 4,913, hal ini 
+mendukung hipotesis ketiga penelitian, sehingga hipotesis ketiga penelitian dapat diterima. Kepuasan 
+pengguna memiliki pengaruh positif (O=0,649) dengan p-value 0,00 dan t-statistics 17,902 (diatas 
+1.96), hal ini mendukung hipotesis keempat, sehingga hipotesis keempat dapat diterima.Hasil 
+penelitian yang diperoleh menunjang hasil-hasil pada penelitian sebelumnya serta memberikan validasi 
+pada Model Kesuksesan Sistem Informasi DeLone & McLean. 
+KESIMPULAN  
+Berdasarkan hasil analisis statistik yang telah dilakukan dapat ditarik kesimpulan sebagai berikut. 
+1. SIPADU Web Portal Mahasiswa tergolong Sangat Sukses diterapkan sebagai sistem informasi akademik 
+dengan persentase kesuksesan 82.06%. 
+2. Kualitas sistem terbukti berpengaruh positif dan signifikan terhadap Kepuasan Pengguna dengan nilai 
+koefisiensi jalur sebesar 0.340. Kualitas informasi terbukti berpengaruh positif  dan signifikan terhadap 
+Kepuasan Pengguna dengan nilai koefisien jalur sebesar 0.350. Kualitas layanan terbukti berpengaruh 
+positif dan signifikan terhadap Kepuasan Pengguna dengan nilai koefisien jalur sebesar 0.232. Kepuasan
+
+Analisis Kesuksesan Sistem Informasi dengan Pendekatan Model Kesuksesan Sistem Informasi DeLone & McLean...(Yulinda, dkk ) 
+ 
+1293 
+Pengguna terbukti berpengaruh positif dan signifikan terhadap Manfaat Bersih dengan nilai koefisien 
+jalur sebesar 0.649. 
+3. Dari hasil penelitian ini, peneliti memberikan rekomendasi yang dapat menjadi pertimbangan pada 
+pengembangan SIPADU yang baru yang saat ini sedang berlangsung. Dalam rangka meningkatkan 
+kesuksesan SIPADU Web Portal Mahasiswa, dapat dilakukan dengan meningkatkan Kualitas Sistem 
+melalui peningkatan keandalan sistem, meningkatkan Kualitas Informasi yang disajikan melalui 
+penyajian informasi yang lebih lengkap, serta  meningkatkan Kualitas Layanan melalui peningkatan 
+responsivitas pengelola SIPADU Web Portal Mahasiswa. 
+4. Saran bagi penelitian selanjutnya adalah dapat dilakukan peningkatan cakupan penelitian terhadap 
+SIPADU unit-unit yang lain serta melakukan segmentasi pengguna agar hasil penelitian menjadi lebih 
+detail. 
+DAFTAR PUSTAKA 
+Abdillah, Willy, Metode Penelitian Terpadu Sistem Informasi - Permodelan Teoretis, Pengukuran, Dan 
+Pengujian Statistis, 1st Ed. Yogyakarta: Andi, 2018. 
+Asra, Abuzar & Prasetyo, Achmad. (2015) Pengambilan Sampel : Dalam Penelitian Survei. Jakarta : 
+Rajagrafindo Persada. 
+Chin, Wynne & Marcoulides, G.. (1998). The Partial Least Squares Approach to Structural Equation 
+Modeling. Modern Methods for Business Research. 8.  
+Cohen, J. (1988). Statistical Power Analysis for the Behavioral Sciences (2nd ed.). Routledge. 
+https://doi.org/10.4324/9780203771587 
+DeLone, W. H., McLean, E.R., 1992. Information systems success: The quest for the dependent variable. 
+Information Systems Research 3(1), 60-95 
+DeLone, W. H., & McLean, E. R. (2003). The DeLone and McLean model of information systems success: A 
+ten-year update. Journal of Management Information Systems, 19(4), 9-30. 
+https://doi.org/10.1080/07421222.2003.11045748 
+Fransiskus, Eka Pratama (2016) MODEL KESUKSESAN SISTEM INFORMASI MANUAL PADA 
+RANTAI PASOK INDUSTRI UMKM HANDCRAFT DI DAERAH ISTIMEWA YOGYAKARTA. 
+Universitas Atma Jaya Yogyakarta. 
+Ghozali, I., Fuad. (2008). Structural Equation Modeling: Teori, Konsep dan Aplikasi Dengan Program Lisrel 
+8.0. Semarang, BP Undip. 
+Ghozali, I. (2015). Partial Least Square, Konsep, Teknik dan Aplikasi Menggunakan Program SmartPLS 3.0 
+untuk Penelitian Empiris. Semarang: Badan Penerbit Undip. 
+Google Scholar. (2022, 6) William H DeLone User Profile [Online]. Available: 
+https://scholar.google.com/citations?user=k4zMYE0AAAAJ&hl=en 
+Hair, J. F., Sarstedt, M., Pieper, T. M., & Ringle, C. M. (2012). The Use of Partial Least Squares Structural 
+Equation Modeling in Strategic Management Research: A Review of Past Practices and 
+Recommendations for Future Applications. Long Range Planning. 
+Hardjanto, Abialam K. & Anggorowati, Ari M., 2015. User Acceptance Terhadap SIPADU-STIS 
+Menggunakan Teori Technology Acceptance Model (TAM) dan Metode Analisis Structural Equation 
+Modeling (SEM). Jurnal Aplikasi Statistika dan Komputasi Statistik, Volume 7 No.1 
+Haryono, S. A. Fitriany, F., & Fatima, E. (2017). Pengaruh Struktur Modal dan Kepemilikan Terhadap Nilai 
+Perusahaan. Jurnal Akuntansi dan Keuangan Indonesia. 
+Iivari, J. (2005). An empirical test of the DeLone-McLean model of information system success. 
+Irfan, M. (2013). Pengaruh Kualitas Sistem, Kualitas Informasi, Dan Kualitas Pelayanan Terhadap Net 
+Benefits Pemakaian Sistem Pembayaran Briva Dengan Variabel Intervening Kepuasan Pengguna 
+(Validasi Model Kesuksesan Sistem Informasi Delone Dan Mclean). Journal of Chemical Information 
+and Modeling, 53(9), 1689-1699. 
+McGill, T., Hobbs, V., & Klobas, J. (2003). User-Developed Applications and Information Systems Success: 
+A Test of DeLone and McLean’s Model. Information Resources Management Journal. 
+Meilani, L., Imam Suroso, A., & Noor Yuliati, L. (2020). Evaluasi Keberhasilan Sistem Informasi Akademik 
+dengan Pendekatan Model DeLone dan McLean. Jurnal Sistem Informasi Bisnis, 02. 
+https://doi.org/10.21456/vol10iss2pp137-144 
+O'Brien, J. A., & Marakas, G. M. (2010). Management Information Systems. McGraw-Hill Education. 
+Pitt, L. F., Watson, R. T., & Kavan, C. B. (1995). Service Quality: A Measure of Information System 
+Effectiveness. MIS Quarterly.
+
+Seminar Nasional Official Statistics 2022 
+1294 
+Purwanto, Arie. (2008). RANCANGAN DAN IMPLEMENTASI MODEL PEMERIKSAAN KINERJA 
+BADAN PEMERIKSA KEUANGAN REPUBLIK INDONESIA ATAS APLIKASI E-GOVERNMENT 
+DI PEMERINTAH DAERAH: STUDI KASUS KABUPATEN SRAGEN. 
+Ramadhan, S., & Safitri, N. (2021). Model Kesuksesan Sistem Informasi Delone Dan Mclean Terhadap Sistem 
+Informasi Akademik Pada Universitas Bina Insani. INFORMATION MANAGEMENT FOR 
+EDUCATORS AND PROFESSIONALS : Journal of Information Management, 5(2), 85. 
+https://doi.org/10.51211/imbi.v5i2.1562 
+Ringle, Christian M./ Wende, Sven/  Beceker, Jan-Michael (2015): Smartpls 3. Bonningstedt: SmartPLS. 
+Retrieved from http://www.smartpls.com 
+Scott, G. M. (1997). Prinsip-Prinsip Sistem Informasi Manajemen. Jakarta: Rajagafindo Persada. 
+Seddon, P. B. (1997). A respesification and extension of the DeLone and McLean model of IS success. 
+Information Systems Research, 8. 
+Setiaman, S., (2021). Tutorial Analisa Parsial Model Persamaan Struktural Dengan Software SMART-PLS 
+Versi 3 
+Subiyakto, A. Ahlan, A.r., & Kartiwi, M. (2016). Assessing an Information System Project Success Model 
+Using Mixed Methods. https://doi.org/10.13140G.2.2.32243.84000 
+Sugiyono. (2017). Metode Penelitian Kuantitatif, Kualitatif, dan R&D. Bandung : Alfabeta, CV.

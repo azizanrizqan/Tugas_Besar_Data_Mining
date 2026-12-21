@@ -1,0 +1,7 @@
+Judul: PENGARUH KUALITAS SISTEM INFORMASI AKUNTANSI TERHADAP KUALITAS INFORMASI AKUNTANSI (Studi Emptiris di Indonesia)
+Penulis: Jufri Darma, Gaffar Hafiz Sagala
+Publikasi: Digital Repository Universitas Negeri Medan (Universitas Negeri Medan) (2020)
+Tautan: https://openalex.org/W3004880231
+
+Abstrak:
+Informasi akuntansi yang berkualitas merupakan harapan yang diinginkan pengguna agar dapat dijadikan dasar dalam proses pengambilan keputusan. Namun dalam kenyataannya kualitas informasi akuntansi sebagai produk dari sistem informasi akuntansi masih jauh dari harapan pengguna. Penelitian ini ditujukan untuk menguji pengaruh kualitas sistem informasi akuntansi terhadap kualitas informasi akuntansi. Survey dilakukan terhadap 172 pengguna sistem informasi akuntansi di pemerintahan Indonesia. Data dikumpulkan dengan menggunakan angket. Metode analisis yang digunakan adalah Structural Equation Modelling dengan pendekatan PLS. Hasil penelitian ini menemukan bukti bahwa kualitas sistem informasi akuntansi berpengaruh terhadap kualitas informasi akuntansi

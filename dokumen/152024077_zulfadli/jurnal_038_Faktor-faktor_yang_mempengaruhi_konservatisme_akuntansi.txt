@@ -1,0 +1,7 @@
+Judul: Faktor-faktor yang mempengaruhi konservatisme akuntansi
+Penulis: Maria Oktavia Elizabeth Sinambela, Luciana Spica Almilia
+Publikasi: Jurnal Ekonomi dan Bisnis (2018)
+Tautan: https://doi.org/10.24914/jeb.v21i2.1788
+
+Abstrak:
+Tujuan penelitian ini adalah menguji pengaruh faktor ukuran perusahaan, risiko perusahaan, intensitas modal, pajak, komite audit, kepemilikan manajerial dan risiko litigasi terhadap konservatisma akuntansi. Data penelitian ini adalah data sekunder dari Bursa Efek Indonesia dan data harga saham harian dari Yahoo Finance. Sampel penelitian ini adalah 192 data observasi. Pengujian penelitian menggunakan statistik deskriptif, asumsi klasik dan regresi linier berganda. Hasil penelitian menunjukkan bahwa ukuran perusahaan, risiko perusahaan, risiko perusahaan, risiko litigasi, debt covenant, komite audit, kepemilikan manajerial tidak memiliki pengaruh terhadap konservatisma akuntansi. Variabel pajak dan intensitas modal berpengaruh negative terhadap konservatisma akuntansi.

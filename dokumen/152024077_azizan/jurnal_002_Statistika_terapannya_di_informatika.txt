@@ -1,0 +1,7 @@
+Judul: Statistika terapannya di informatika
+Penulis: Bustami, Fadlisyah, Dahlan Abdullah
+Publikasi: Jurnal Ilmiah Indonesia (2014)
+Tautan: https://openalex.org/W2896989411
+
+Abstrak:
+bibliografi: hal. 217 Banyak buku yang membahas tentang statistika dan materi yang lazim ditemukan umumnya membahas statistika dan terapannya pada bidang-bidang umum saja. Namun, buku statistika yang Anda pegang ini merupakan hal baru yang mengkonsentrasikan statistika beserta penerapannya dalam bidang informatika (image processing). Buku ini menyajikan materi-materi statistika terapan untuk penelitian yang meliputi: uji normalitas, uji homogenitas, uji linieritas, uji t, uji z, korelasi, anova, dan regresi. Buku ini juga dilengkapi dengan beberapa pembahasan tentang penerapan statistika dalam pengolahan citra untuk pengimplementasian kategorisasi gender, pengenalan wajah, ekspresi wajah, dan sistem pengklasifikasi kecantikan wanita.

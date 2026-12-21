@@ -1,0 +1,3370 @@
+Sistem Informasi
+================
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 27 
+ 
+ 
+ 
+ 
+ 
+PENERAPAN DATA MINING UNTUK REKOMENDASI PEMILIHAN 
+PROGRAM STUDI PERGURUAN TINGGI PADA SISWA-SISWI SMA NEGERI 
+1 LAKBOK DENGAN METODE K-MEANS CLUSTERING 
+ 
+Fitri Ilham Handayani1*, Nana Yudi Permana2, Dadan Mulyana3 
+ 
+1,2,3
+Program Studi Sistem Informasi, Fakultas Teknik, Universitas Galuh 
+Email: 1fitriilhamhandayani@gmail.com, 2nana_yudi_permana@unigal.ac.id, 
+3dadan@unigal.ac.id 
+ 
+ABSTRACT 
+Many students at SMA Negeri 1 Lakbok often choose study programs in college because of the influence 
+of friends or others, without considering in depth whether the study program is in accordance with their 
+interests and talents. As a result, many students drop out of school midway because they feel they are 
+taking an unsuitable study program. Therefore, the author conducted a data mining analysis using class 
+data of class XII MIPA and IPS students. In the analysis, the author used Microsoft Excel and SPSS tools. 
+The method used is the K-Means Clustering method with a total of 242 MIPA student data and 92 IPS 
+student data, there are 19 attributes and 10 MIPA clusters and 10 IPS clusters. The number of MIPA 
+Microsoft Excel calculations is 2 large, namely cluster 3 there are 43 data recommended to enter 
+mathematics education, cluster 7 there are 53 data recommended to enter chemical engineering. The 
+number of IPS Microsoft Excel calculations is 2 large, namely cluster 3 there are 16 data recommended to 
+enter law science, cluster 5 there are 12 data recommended to enter geography education. And the 
+number of SPSS MIPA calculations is 2 large, namely cluster 1 contains 39 data recommended for 
+informatics engineering, cluster 5 contains 40 data recommended for Indonesian language education. The 
+number of SPSS IPS calculations is 2 large, namely cluster 2 contains 14 data recommended for 
+accounting, and cluster 7 contains 17 data recommended for Indonesian language education. 
+ 
+Keywords: Data Mining, K-Means Clustering, Recommendations, Study Programs, Universities, Micosoft 
+Excel, SPSS. 
+ 
+ABSTRAK 
+Banyak siswa-siswi di SMA Negeri 1 Lakbok sering memilih program studi di perguruan tinggi karena 
+pengaruh teman atau orang lain, tanpa mempertimbangkan secara mendalam apakah program studi 
+tersebut sesuai dengan minat dan bakat mereka. Akibatnya, banyak mahasiswa yang putus ditengah jalan 
+karena merasa mereka mengambil program studi yang tidak sesuai. Oleh karena itu, penulis melakukan 
+analisis data mining menggunakan data nilai siswa-siswi kelas XII MIPA dan IPS. Dalam analisis penulis 
+menggunakan alat bantu tools microsoft excel dan SPSS. Metode yang digunakan adalah metode K-
+Means Clustering dengan 242 data siswa-siswi MIPA dan 92 data siswa-siswi IPS, 19 atribut dan 10 
+cluster MIPA dan 10 cluster IPS. Jumlah perhitungan microsoft excel MIPA ada 2 besar yaitu cluster 3 
+terdapat 43 data direkomendasikan masuk pendidikan matematika, cluster 7 terdapat 53 data 
+direkomendasikan masuk teknik kimia. Jumlah perhitungan microsoft excel IPS ada 2 besar yaitu cluster 3 
+terdapat 16 data direkomendasikan masuk ilmu hukum, cluster 5 terdapat 12 data direkomendasikan 
+masuk pendidikan geografi. Dan jumlah perhitungan SPSS MIPA ada 2 besar yaitu cluster 1 terdapat 
+39 data direkomendasikan masuk Teknik informatika, cluster 5 terdapat 40 data direkomendasikan 
+masuk pendidikan bahasa indonesia. jumlah perhitungan SPSS IPS ada 2 besar yaitu cluster 2 terdapat 
+14 data direkomendasikan masuk akutansi, cluster 7 terdapat 17 data direkomendasikan masuk 
+pendidikan bahasa indonesia. 
+ 
+Kata Kunci: Data Mining, K-Means Clustering, Rekomendasi, Program Studi, Perguruan Tinggi, Micosoft 
+Excel,SPSS.
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 28 
+ 
+ 
+ 
+PENDAHULUAN 
+Siswa-Siswi yang telah lulus sekolah menegah atas (SMA) atau sederajat 
+menghadapi pilihan krusial dalam menentukan arah pendidikan. Pendidikan memiliki peran 
+yang sangat penting dalam membentuk karakter, pengetahuan dan keterampilan seseorang. 
+Pemilihan program studi di perguruan tinggi adalah tahapan penting dalam pendidikan. 
+Siswa-siswi yang telah lulus dari SMA/SMK/sederajat lainnya biasanya akan melanjutkan ke 
+perguruan tinggi, baik Perguruan Tinggi Negeri (PTN) maupun Perguruan Tinggi Swasta 
+(PTS) (Informatika et al., 2022). Pemilihan program studi di perguruan tinggi merupakan 
+keputusan penting yang sering kali membingungkan bagi siswa-siswi SMA. Banyak siswa- 
+siswi merasa ragu dan akhirnya memilih program studi yang tidak sesuai dengan minat dan 
+bakat mereka, dapat mengakibatkan pembelajaran yang ridak efektif dan bahkan putus 
+sekolah. Penelitian ini mengusulkan solusi menggunakan metode K-Means Clustering untuk 
+membantu siswa-siswi. 
+Secara  sederhana  data mining biasa  dikatakan  sebagai proses penyaring  atau 
+<menambang= dari sejumlah data yang besar (Armayani et al., 2021). Beberapa tahapan 
+yang dimiliki data mining berdasarkan tugas yang dilakukan yaitu: pertama pembersihan 
+data merupakan proses menghilangkan data yang dipilih atau memvalidasi dari data mentah 
+atau asli, kedua integrasi data merupakan penggabungan data dari berbagai data, ketiga 
+seleksi data yang ada sering kali tidak semuanya dipakai hanya data yang sesuai untuk 
+dianalisis, keempat transformasi data merupakan diubah atau digabung ke dalam format 
+yang sesuai untuk diproses dalam data mining, kelima proses mining merupakan suatu 
+proses utama saat metode diterapkan untuk menemukan pengetahuan berharga dan 
+tersembunyi dari data, evaluasi (Informatika et al., 2022). 
+K-Means merupakan salah satu metode data clustering non hirarki yang mempartisi data 
+yang ada ke dalam bentuk satu atau lebih cluster (Kristianto & Rudianto, 2022). Clustering 
+adalah proses menempatkan data atau objek ke dalam kelas atau cluster berdasarkan 
+seberapa mirip atributnya (Pii et al., 2023). Metode K-Means Clustering membagi data 
+menjadi beberapa kelompok sehingga data dengan karakteristik yang sama berada pada 
+cluster yang sama dan data dengan karakteristik yang berbeda berapa pada cluster yang 
+berbeda. 
+Tujuan utama penelitian ini adalah mengelompokkan siswa-siswi berdasarkan nilai 
+akademik dan memberikan rekomendasi program studi yang sesuai. Oleh karena itu, 
+penelitian ini diharapkan dapat membantu siswa-siswi di SMA Negeri 1 Lakbok dalam 
+membuat keputusan yang lebih tepat dan mengurangi tingkat kesalahan dalam memilih 
+program studi. Hasil penelitian ini diharapkan bermanfaat dapat membantu siswa-siswi 
+memilih jurusan yang lebih sesuai. 
+ 
+METODE 
+Penelitian ini dilakukan pada bulan mei-juli 2025 yang dilaksanakan di SMA Negeri 1 
+Lakbok.
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 29 
+ 
+ 
+ 
+Bagan Alir 
+ 
+Gambar 1 Bagan Alir Penelitian 
+ 
+Berikut penjelasan dari bagan alir penelitian diatas adalah sebagai berikut: 
+Identifikasi Masalah, tahapan pertama dalam penelitian ialah mengidentifikasi 
+masalah yang dihadapi siswa-siswi SMA Negeri 1 Lakbok adalah kebingungan siswa-siswi 
+tentang memilih bidang studi apa yang akan mereka ambil di perguruan tinggi. 
+Studi Literatur, tahapan kedua dalam penelitian ini ialah studi literatur tentang data 
+mining yang dikumpulkan dari berbagai referensi, terutama tentang cara Algoritma K-Means 
+dapat digunakan untuk merekomendasikan keputusan. 
+Pengumpulan Data, penulis melakukan observasi pengamatan langsung ke lapangan 
+dan melakukan wawancara kepada pihak sekolah SMA Negeri 1 Lakbok. 
+Proses Data Mining, dalam tahap ini data yang terkumpul tidak langsung bisa 
+digunakan, perlu melalui beberapa tahapan yaitu pembersih data, integrasi data, seleksi 
+data, transformasi data, proses mining dan evaluasi. 
+Perhitungan dan Analisis hasil menggunakan metode K-Means Clustering, tahap 
+ini dilakukanlah analisa data dari hasil observasi, wawancara yang telah dilakukan 
+sebelumnya. penulis akan menghitung dan menganalisis data yang telah dikumpulkan 
+secara manual dengan metode K-Means Clustering, perhitungan dengan menggunakan 
+microsoft excel dan menggunakan tools SPSS (Statistical Product for Service Solutions) 
+Pembuatan Laporan, tahapan ini adalah tahapan terakhir dari proses penelitian ialah 
+dengan penyusunan laporan penelitian dibuat menggunakan teknik pengumpulan data 
+primer (hasil observasi, wawancara dan data leger nilai rapor siswa-siswi) dan data sekunder 
+(studi sebelumnya yang relavan dengan penelitian ini).
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 30 
+ 
+ 
+ 
+Bahan dan Alat 
+Dalam penelitian ini bahan yang digunakan meliputi data-data yang didapatkan dari 
+hasil observasi pengamatan langsung dan wawacara pada pihak sekolah SMA Negeri 1 
+Lakbok. Adapun alat yang digunakan dalam penelitian ini terdiri dari perangkat keras yaitu: 
+komputer atau laptop, printer, kertas HVS. Dan perangkat lunak yaitu microsoft office word, 
+microsoft office excel dan SPSS (Statistical Product for Service Solutions). 
+Metode Penelitian 
+Metode yang digunakan dalam penelitian ini adalah metode K-Means Clustering 
+membagi data mengelompokkannya kedalam beberapa cluster/kelompok memiliki 
+karakteristik yang sama dikelompokkan dalam satu cluster yang sama dan memisahkan 
+setiap cluster berdasarkan perbedaan antar masing-masing cluster. Proses pengolahan data 
+mining ada beberapa tahapan yaitu pembersih data, integrasi data, seleksi data, transformasi 
+data, proses mining dan evaluasi. Dan proses perhitungan menggunakan K-means yaitu 
+Langkah 1 menetapkan K sebagai jumlah cluster yang diinginkan (misalkan: C=3), Langkah 2 
+: pilih centroid awal secara acak, Langkah 3 : hitung jarak dengan centroid menggunakan 
+rumus jarak Euclidean (Euclidean Distance) rumusnya: 𝑑(𝑥, 𝑦) = √∑𝑛 (𝑥𝑖 2 𝑦𝑖 )2 Langkah 4 : 
+𝑖=1 
+pembaruan centroid dengan menghitung rata-rata nilai pada masing-masing cluster, maka 
+didapatkan centroid baru, Langkah 5 : (iterasi 2) kembali kelangkah 3, jika masih ada data 
+yang berpindah maka perhitungan dilanjutkan, jika tidak ada data yang berpindah maka 
+perhitungan iterasi dihentikan (Informatika et al., 2022). 
+Input berupa data nilai akademik dan non akademik. Menghasilkan rekomendasi 
+program studi sesuai dengan kemampuan siswa dengan perhitungan excel. 
+ 
+HASIL DAN PEMBAHASAN 
+Proses Data Mining 
+Dalam penelitian ini menggunakan data siswa-siswi kelas XII SMA Negeri 1 Lakbok 
+tahun ajaran 2024/2025. Terdapat kelas MIPA 1-7 dan IPS 1-3 total 334 data terkumpul yang 
+terdiri dari 242 data siswa-siswi MIPA dan 92 data siswa-siswi IPS. 
+Pembersihan Data, data yang dipilh atau memvalidasi dari data mentah atau asli. 
+Integrasi Data yang berisi dari leger nilai rapor tahun pelajaran 2024/2025 SMA Negeri 1 
+Lakbok. 
+ 
+Tabel 1 Leger Nilai Rapor MIPA
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 31 
+ 
+ 
+Tabel 2 Leger Nilai Rapor IPS 
+ 
+Seleksi Data, dalam penelitian ini data yang diambil adalah nama dan nilai mata 
+pelajaran baik keseluruhan MIPA dan IPS. 
+Transformasi Data, data siswa-siswi di SMA Negeri 1 Lakbok penulis menggunakan 
+19 atribut yang akan dipakai yaitu: nilai rata-rata dari mata pelajaran yaitu: Pendidikan 
+Agama Islam (PAI), Pendidikan Kewarganegaraan (PKN), Bahasa Indonesia, Bahasa 
+Inggris, Matematika, Sejarah Indonesia, Seni Budaya, Pendidikan Jasmani (Penjas), 
+Prakarya, Bahasa Sunda, Matematika Peminatan, Fisika, Kimia, Biologi, Inggris lintas minat, 
+Geografi, Ekonomi, Sosiologi, Sejarah Peminatan. 
+Proses Mining, dalam penelitian ini penulis menggunakan 10 cluster MIPA dan 10 
+IPS sesuai rekomendasi sekolahan. 
+Tabel 3 Cluster MIPA 
+Cluster Keterangan 
+1 Teknik Informatika 
+2 Pendidikan Bahasa Inggris 
+3 Pendidikan Matematika 
+4 Pendidikan Biologi 
+5 Pendidikan Bahasa Indonesia 
+6 Pendidikan Fisika 
+7 Teknik Kimia 
+8 Farmasi 
+9 Kedokteran 
+10 Peternakan 
+ 
+Tabel 4 Cluster IPS 
+Cluster Keterangan 
+1 Manajemen 
+2 Akutansi 
+3 Ilmu Hukum 
+4 Ilmu Komunikasi 
+5 Pendidikan Geografi 
+6 Administrasi Bisnis 
+7 Pendidikan Bahasa Indonesia 
+8 Pendidikan Sejarah 
+9 Pendidikan Bahasa Inggris 
+10 Pariwisata atau Perhotelan
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 32 
+ 
+ 
+ 
+Evaluasi, proses meninjau kembali tindakan sebelumnya untuk mengevaluasi 
+keberhasilannya. 
+Analisis dan Perhitungan Data mining menggunakan Metode K-Means Clustering 
+Microsoft Excel 
+Pada tahap awal, menentukan jumlah cluster yang diinginkan adalan cluster 10 MIPA 
+dan 10 IPS. 
+Tahap kedua yaitu memilih centroid secara acak. Pada langkah ini akan dipilih secara 
+acak 10 buah data dari siswa-siswi MIPA dan 10 buah data dari siswa-siswi IPS. 
+Tabel 5 Centroid Awal MIPA 
+ 
+NAMA 
+SISWA 
+      MA TA 
+PE
+LA
+JA 
+RA
+N 
+       
+Cen
+troi
+d 
+ 
+P
+AI 
+ 
+P
+K
+N 
+ 
+B. 
+Ind
+o 
+ 
+B. 
+Ing
+gri
+s 
+Ma
+te
+m
+at 
+ik
+a 
+ 
+Sej
+. 
+Ind
+o 
+ 
+Se
+ni 
+B. 
+ 
+Pe
+nja
+s 
+ 
+Pra
+kar
+ya 
+B
+as
+a 
+S
+u
+n
+d
+a 
+ 
+Mt
+k 
+P 
+ 
+Fi
+si
+ka 
+ 
+Ki
+mi
+a 
+ 
+Bi
+ol
+og
+i 
+In
+g
+g
+ri
+s 
+L
+M 
+Aa 
+Yogaswar
+a 
+89 85 91 90 92 88 91 82 87 90 88 88 92 86 92 Centr
+oid 1 
+Agis 
+Susan 
+82 84 87 90 87 86 90 84 85 88 85 81 86 86 92 Centr
+oid 2 
+Agnes Nur 
+Alfani 
+87 85 91 85 88 87 90 85 86 87 85 82 86 85 87 Centr
+oid 3 
+Ahmad 
+Fauzi As 
+Sidiq 
+89 85 91 88 85 89 94 75 87 88 82 86 91 86 91 Centr
+oid 4 
+Alya Echa 
+Septyana 
+84 85 87 85 86 82 89 75 86 84 80 80 82 81 82 Centr
+oid 5 
+Anggun 
+Nuraeni 
+89 85 91 88 87 85 90 82 86 85 88 86 91 82 90 Centr
+oid 6 
+ANISA 
+YOGI 
+NOVIANA 
+85 85 87 85 86 85 90 83 86 86 82 82 82 82 83 Centr
+oid 7 
+DAFFA 
+GALIH 
+RAMADA
+N 
+79 82 80 80 81 82 90 85 84 79 80 79 78 79 80 Centr
+oid 8 
+DENIS 
+ADIRANG
+GA 
+86 82 85 83 84 80 85 77 81 80 80 80 80 80 84 Centr
+oid 9 
+DEVAN 
+AGUS 
+FIRMANSY
+AH 
+81 82 80 82 82 79 85 82 81 78 80 78 78 78 80 Centr
+oid 10
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 33 
+ 
+ 
+Tabel 6 Centroid Awal IPS 
+ 
+NAMA 
+SISWA 
+      MA TA 
+PE
+LA
+JA 
+RA
+N 
+       
+Cen
+troi
+d 
+ 
+P
+AI 
+ 
+P
+K
+N 
+ 
+B. 
+Ind
+o 
+ 
+B. 
+Ing
+gri
+s 
+Ma
+te
+m
+at 
+ik
+a 
+ 
+Sej
+. 
+Ind
+o 
+ 
+Se
+ni 
+B. 
+ 
+Pe
+nja
+s 
+ 
+Pra
+kar
+ya 
+B
+as
+a 
+S
+u
+n
+d
+a 
+ 
+Ge
+ogr
+afi 
+ 
+Ek
+on
+om
+i 
+ 
+So
+sio
+log
+i 
+ 
+Sej
+ara
+h P 
+In
+g
+g
+ri
+s 
+L
+M 
+ADITIA NUR 
+AZIZ 
+80 83 85 80 83 80 78 72 80 80 82 82 79 79 80 Centr
+oid 1 
+Agung Bastiar 
+Sasongko 
+81 83 90 80 83 85 92 84 87 86 85 85 86 86 86 Centr
+oid 2 
+AHMAD 
+SYAIFUL 
+MUNAWAR 
+81 83 85 84 80 81 80 83 81 82 80 84 79 80 80 Centr
+oid 3 
+Aliya Nurul 
+Aini 
+85 84 86 85 79 80 88 80 86 86 82 82 82 81 84 Centr
+oid 4 
+Astri Agustin 80 84 91 88 81 87 93 83 88 88 88 85 88 87 89 Centr
+oid 5 
+CANDRA 
+PERMANA 
+78 82 84 83 78 79 77 72 79 80 80 81 80 78 78 Centr
+oid 6 
+CHELSEA 78 85 92 87 84 84 93 81 88 86 87 84 86 85 90 Centr
+oid 7 
+DHEVINA 
+ZHASKYA 
+PRATAMA 
+78 85 84 84 78 79 88 80 84 82 81 81 83 79 82 Centr
+oid 8 
+DHYKA 
+RAMDHANI 
+RIZKI 
+78 83 79 82 78 78 77 72 79 80 80 80 78 78 78 Centr
+oid 9 
+INTARI 82 85 87 85 79 80 93 83 86 81 88 81 83 81 80 Centr
+oid 10 
+Lalu langkah selanjutnya hitung jarak dengan centroid terdekatnya dan data tersebut 
+akan diterapkan sebagai anggota kelompok yang terdekat dengan centroid. Untuk 
+menghitung jarak ke centroid masing-masing dimulai pada siswa-siswi No.1 dari kelas MIPA 
+untuk mengukur jarak dengan pusat cluster digunakan Rumus Euclidan Distance sebagai 
+berikut: 
+𝑑(𝑥, 𝑦) = √∑𝑛  (𝑥𝑖 2 𝑦𝑖 ) 
+𝑖=1 
+Keterangan x merupakan data siswa, y merupakan centroid 
+𝑑1,1 = √(80 2 80)2 + (83 2 83)2 + (85 2 85)2 + (80 2 80)2 + 
+(83 2 83)2 + (80 2 80)2 + (78 2 78)2 + (72 2 72)2 + 
+(80 2 80)2 + (80 2 80)2 + (82 2 82)2 + (82 2 82)2 + 
+(79 2 79)2 + (79 2 79)2 + (80 2 80)2 = 0 
+𝑑2,1 = √(80 2 81)2 + (83 2 83)2 + (85 2 90)2 + (80 2 80)2 + 
+ 
+(83 2 83)2 + (80 2 85)2 + (78 2 92)2 + (72 2 84)2 +
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 34 
+ 
+ 
+(80 2 87)2 + (80 2 86)2 + (82 2 85)2 + (82 2 85)2 + 
+(79 2 86)2 + (79 2 86)2 + (80 2 86)2 = 25,06 
+Dilanjutkan d3,1 – d10,1 
+Untuk menghitung jarak ke centroid masing-masing dimulai pada siswa-siswi No.1 dari 
+kelas IPS untuk mengukur jarak dengan pusat cluster digunakan Rumus Euclidan Distance 
+sebagai berikut: 
+𝑑(𝑥, 𝑦) = √∑𝑛  (𝑥𝑖 2 𝑦𝑖 ) 
+𝑖=1 
+Keterangan x merupakan data siswa, y merupakan centroid 
+𝑑1,1 = √(80 2 80)2 + (83 2 83)2 + (85 2 85)2 + (80 2 80)2 + 
+(83 2 83)2 + (80 2 80)2 + (78 2 78)2 + (72 2 72)2 + 
+(80 2 80)2 + (80 2 80)2 + (82 2 82)2 + (82 2 82)2 + 
+(79 2 79)2 + (79 2 79)2 + (80 2 80)2 = 0 
+𝑑2,1 = √(80 2 81)2 + (83 2 83)2 + (85 2 90)2 + (80 2 80)2 + 
+(83 2 83)2 + (80 2 85)2 + (78 2 92)2 + (72 2 84)2 + 
+(80 2 87)2 + (80 2 86)2 + (82 2 85)2 + (82 2 85)2 + 
+(79 2 86)2 + (79 2 86)2 + (80 2 86)2 = 25,06 
+Dilanjutkan d3,1 – d8,1 
+Perhitungan jarak ke centroid masing-masing dilanjutkan pada data siswa-siswi No. 2- 
+242 MIPA, perhitungan jarak ke centroid masing-masing dilanjutkan. Dan untuk perhitungan 
+jarak ke centroid masing-masing dilanjutkan pada data siswa-siswi No. 2-92 IPS, perhitungan 
+jarak ke centroid masing-masing dilanjutkan. Jarak antara semua nama yang menjadi sampel 
+dan centroid yang sudah ditetapkan dapat dilihat pada tabel berikut: 
+Tabel 7 Hasil Perhitungan Jarak Antar Data Dengan Centroid (iterasi 1) MIPA 
+ 
+Hasil dalam perhitungan (Iterasi 1) terdapat hasil cluster 1 ada 15 siswa-siswi, cluster 2 ada 5 
+siswa-siswi, cluster 3 ada 58 siswa-siswi, cluster 4 ada 1 siswa-siswi, cluster 5 ada 21 siswa- 
+siswi, cluster 6 ada 5 siswa-siswi, cluster 7 ada 72 siswa-siswi, cluster 8 ada 11 siswa-siswi, 
+cluster 9 ada 36 siswa-siswi dan cluster 10 ada 18 siswa-siswi. 
+Tabel 8 Hasil Perhitungan Jarak Antar Data Dengan Centroid (iterasi1) IPS 
+ 
+Hasil dalam perhitungan (Iterasi 1) terdapat hasil cluster 1 ada 11 siswa-siswi, cluster 2 ada 9 
+siswa-siswi, cluster 3 ada 14 siswa-siswi, cluster 4 ada 15 siswa-siswi, cluster 5 ada 13 
+siswa-siswi, cluster 6 ada 9 siswa-siswi, cluster 7 ada 5 siswa-siswi, cluster 8 ada 12 siswa- 
+siswi, cluster 9 ada 3 siswa-siswi dan cluster 10 ada 1 siswa-siswi. 
+Sehingga tabel 9 dan tabel 10 didapatkan centroid baru diambil dari nilai rata-rata masing-masing 
+cluster yaitu pada tabel berikut:
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 35 
+ 
+ 
+Tabel 9 Centroid Baru (untuk perhitungan iterasi 2) MIPA 
+MATA PELAJARAN  
+Centro
+id 
+ 
+PAI 
+ 
+PK
+N 
+ 
+B. 
+Indo 
+ 
+B. 
+Inggr
+is 
+Mate
+ma
+t 
+ika 
+ 
+Sej. 
+Indo 
+ 
+Seni 
+B. 
+ 
+Penj
+as 
+ 
+Prak
+arya 
+Ba
+sa 
+Su
+nd
+a 
+ 
+Mtk 
+P 
+ 
+Fisi
+ka 
+ 
+Kim
+ia 
+ 
+Biol
+ogi 
+Ingg
+ris 
+LM 
+87,93
+333 
+85,06
+667 
+93 89,2 90,66
+667 
+91,4 91,2 84,2 86,86
+667 
+88,66
+667 
+91,8 89,53
+333 
+87,13
+333 
+87,26
+667 
+91,66
+667 
+Centroid 
+1 
+82,4 84,4 90 89,4 88,2 89,2 90,8 84,6 85,4 86,6 84,6 84,8 83,8 86,2 91,4 Centroid 
+2 
+87,56
+897 
+84,77
+586 
+91,34
+483 
+87,29
+31 
+86,06
+897 
+88,15
+517 
+90,70
+69 
+84,48
+276 
+85,62
+069 
+85,98
+276 
+84,62
+069 
+85,46
+552 
+82,15
+517 
+84,87
+931 
+88,77
+586 
+Centroid 
+3 
+89 85 91 88 85 89 94 75 87 88 82 86 91 86 91 Centroid 
+4 
+83,09
+524 
+84,09
+524 
+89,09
+524 
+85 83,95
+238 
+85,09
+524 
+89,28
+571 
+75,33
+333 
+84,19
+048 
+82,57
+143 
+81,33
+333 
+81,19
+048 
+81,61
+905 
+80,90
+476 
+83,66
+667 
+Centroid 
+5 
+88,8 84,6 91,2 87,4 87,8 85,8 90,6 82,8 86,2 85,2 89 88 87 85,2 90,8 Centroid 
+6 
+85,43
+056 
+83,93
+056 
+89,38
+889 
+85,11
+111 
+83,33
+333 
+85,40
+278 
+89,2
+9167 
+83,54
+167 
+84,5 84,19
+444 
+81,51
+389 
+81,80
+556 
+80,26
+389 
+82,25 85,09
+722 
+Centroid 
+7 
+81 82,63
+636 
+85,27
+273 
+82,18
+182 
+80,63
+636 
+83 88,1
+8182 
+84,09
+091 
+82,45
+455 
+80,27
+273 
+80,54
+545 
+79,54
+545 
+79,18
+182 
+79,4
+5455 
+80,63
+636 
+Centroid 
+8 
+84,94
+444 
+82 87,61
+111 
+82,86
+111 
+80,72
+222 
+81,75 85,6
+9444 
+78,30
+556 
+82 80,11
+111 
+80,25 79,63
+889 
+78,83
+333 
+79,1
+6667 
+81,33
+333 
+Centroid 
+9 
+80,94
+444 
+81,83
+333 
+82,61
+111 
+81,83
+333 
+79,66
+667 
+79,55
+556 
+85,16
+667 
+81,38
+889 
+80,72
+222 
+79,38
+889 
+79,77
+778 
+78,88
+889 
+78,33
+333 
+78,3
+8889 
+80,16
+667 
+Centroid 
+10 
+Sehingga dari perhitungan iterasi 1 didapatkan centroid baru diambil dari nilai rata- 
+rata masing-masing cluster. 
+Tabel 10 Centroid Baru (untuk perhitungan iterasi 2) IPS 
+MATA PELAJARAN  
+Centro
+id 
+ 
+PAI 
+ 
+PK
+N 
+ 
+B. 
+Indo 
+ 
+B. 
+Inggr
+is 
+Mate
+ma
+t 
+ika 
+ 
+Sej. 
+Indo 
+ 
+Seni 
+B. 
+ 
+Penj
+as 
+ 
+Prak
+arya 
+Ba
+sa 
+Su
+nd
+a 
+ 
+Geog
+rafi 
+ 
+Ekon
+omi 
+ 
+Sosi
+ologi 
+ 
+Sej 
+P 
+Ingg
+ris 
+LM 
+80,63
+636 
+81,36
+364 
+84,45
+455 
+80,36
+364 
+82,27
+273 
+80,63
+636 
+78,18
+182 
+75,81
+818 
+79,54
+545 
+79,72
+727 
+82,36
+364 
+81 79,45
+455 
+80,81
+818 
+82,63
+636 
+Centroid 
+1 
+84,77
+778 
+84 89,33
+333 
+84,66
+667 
+84,66
+667 
+85,55
+556 
+88,77
+778 
+82,5
+5556 
+86,33
+333 
+85,11
+111 
+85,22
+222 
+84,33
+333 
+84 85,77
+778 
+85,33
+333 
+Centroid 
+2 
+80,78
+571 
+82,85
+714 
+85,5 82,71
+429 
+80,64
+286 
+82,07
+143 
+80,14
+286 
+81,14
+286 
+82,78
+571 
+81,64
+286 
+82,78
+571 
+81,57
+143 
+80,21
+429 
+82,42
+857 
+83,07
+143 
+Centroid 
+3 
+84,4 84,13
+333 
+87,4 85,4 82,13
+333 
+83,53
+333 
+85,33
+333 
+78,8 85,8 83,53
+333 
+84,93
+333 
+83,4 82,86
+667 
+83,66
+667 
+85,4 Centroid 
+4 
+85,23
+077 
+85,07
+692 
+91,15
+385 
+88,46
+154 
+84,38
+462 
+88,07
+692 
+91 80,92
+308 
+89,23
+077 
+87,84
+615 
+89,38
+462 
+86 86,69
+231 
+89,15
+385 
+90,23
+077 
+Centroid 
+5 
+78,88
+889 
+82,11
+111 
+83,44
+444 
+81,22
+222 
+78 78,88
+889 
+79 73,66
+667 
+79,66
+667 
+79,44
+444 
+80,66
+667 
+79,88
+889 
+79 78,77
+778 
+81,66
+667 
+Centroid 
+6 
+81,8 84,6 89,4 87,4 83,2 85,2 89,8 79,6 87,2 84 87,2 83,8 84,6 85,2 88,4 Centroid 
+7 
+79,75 83,16
+667 
+84,41
+667 
+82 80,16
+667 
+80,83
+333 
+86,16
+667 
+78,75 83,5 81 81,66
+667 
+80,66
+667 
+80,25 81 82,16
+667 
+Centroid 
+8 
+78 79,66
+667 
+79 81,33
+333 
+78 77,33
+333 
+77,66
+667 
+68 79,33
+333 
+79 79,33
+333 
+76 78 78 80,33
+333 
+Centroid 
+9 
+82 85 87 85 79 80 93 83 86 81 88 81 83 81 80 Centroid 
+10
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 36 
+ 
+ 
+ 
+Sehingga dari perhitungan iterasi 1 didapatkan centroid baru diambil dari nilai rata- rata 
+masing-masing cluster. 
+Selanjutnya perhitungan kembali ke langkah menghitung jarak ke centroid menggunakan 
+centroid baru (iterasi 2), jika masih ada data yang berpindah iterasi dilanjutkan, jika data sudah tidak 
+berpindah lagi maka iterasi dihentikan (dikarenakan pada iterasi 1 masih perhitungan awal, jadi belum 
+ada data yang berpindah). Selanjutnya pada langkah ini dilakukan penempatan lagi data dalam 
+centroid terdekat sama seperti yang dilakukan dilangkah sebelumnya. Untuk menghitung jarak ke 
+centroid masing-masing pada data siswa-siswi No. 1-242 MIPA dan 1-92 IPS SMA Negeri 1 Lakbok. 
+Untuk langkah perhitungan MIPA dilakukan sampai iterasi ke-10. Untuk langkah perhitungan IPS 
+dilakukan sampai iterasi ke-8. Maka didapatkan perbandingan jumlah pengelompokkan pada setiap 
+iterasi, centroid akhir dan hasil akhir perhitungan manual sebagai berikut 
+Tabel 11 Jumlah Pengelompokkan Setiap Iterasi MIPA 
+Pengelomp
+okkan 
+C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 Juml
+ah 
+Iterasi 1 15 5 58 1 21 5 72 11 36 18 242 
+Iterasi 2 15 8 56 1 24 8 63 19 32 16 242 
+Iterasi 3 14 14 50 1 22 10 61 24 31 15 242 
+Iterasi 4 13 22 42 1 23 11 60 25 30 15 242 
+Iterasi 5 13 24 40 1 23 11 59 27 29 15 242 
+Iterasi 6 13 26 40 1 23 10 57 28 29 15 242 
+Iterasi 7 13 26 41 1 23 10 55 29 29 15 242 
+Iterasi 8 13 26 43 1 23 10 53 28 29 16 242 
+Iterasi 9 13 26 43 1 23 10 53 29 28 16 242 
+Iterasi 10 13 26 43 1 23 10 53 29 28 16 242 
+Hasil dari setiap perhitungan iterasi, dalam perhitungan ini dapat dihentikan sampai ke 
+iterasi ke 10 yang sudah tidak berpindah lagi. 
+ 
+Tabel 12 Centroid Akhir MIPA 
+MATA PELAJARAN  
+Centro
+id 
+ 
+PAI 
+ 
+PKN 
+ 
+B. 
+Indo 
+ 
+B. 
+Inggri
+s 
+Matem
+at 
+ika 
+ 
+Sej. 
+Indo 
+ 
+Seni 
+B. 
+ 
+Penj
+as 
+ 
+Praka
+rya 
+Bas
+a 
+Sund
+a 
+ 
+Mtk 
+P 
+ 
+Fisik
+a 
+ 
+Kimi
+a 
+ 
+Biol
+ogi 
+Inggri
+s 
+LM 
+88,923
+08 
+85,153
+85 
+93,153
+85 
+89,076
+92 
+90,923
+08 
+91,615
+38 
+91,153
+85 
+84,153
+85 
+86,615
+38 
+89,153
+85 
+91,923
+08 
+89,538
+46 
+87,615
+38 
+87,307
+69 
+91,615
+38 
+Centroid 
+1 
+83,884
+62 
+84,884
+62 
+91,346
+15 
+87,923
+08 
+86,769
+23 
+89,461
+54 
+91,230
+77 
+84,692
+31 
+85,807
+69 
+85,730
+77 
+85,423
+08 
+86,846
+15 
+81,884
+62 
+85,576
+92 
+90,038
+46 
+Centroid 
+2 
+89,488
+37 
+84,581
+4 
+90,906
+98 
+87,186
+05 
+85,651
+16 
+87,209
+3 
+90,395
+35 
+84,139
+53 
+85,465
+12 
+86,209
+3 
+83,069
+77 
+84,139
+53 
+82,139
+53 
+84,279
+07 
+88 Centroid 
+3 
+89 85 91 88 85 89 94 75 87 88 82 86 91 86 91 Centroid 
+4 
+83,652
+17 
+84,043
+48 
+89,304
+35 
+84,913
+04 
+83,956
+52 
+85,260
+87 
+89,521
+74 
+75,695
+65 
+84,260
+87 
+83,391
+3 
+81,956
+52 
+81,695
+65 
+81,739
+13 
+81,043
+48 
+84,478
+26 
+Centroid 
+5 
+88,2 84,8 91,2 86,8 87,4 87 90,4 82,8 86,3 84,5 89,8 87,2 85 85,2 89,6 Centroid 
+6 
+85,132
+08 
+83,867
+92 
+89,358
+49 
+85,169
+81 
+83,245
+28 
+85,264
+15 
+89,207
+55 
+84,132
+08 
+84,320
+75 
+84,358
+49 
+81,452
+83 
+81,584
+91 
+80,207
+55 
+82,283
+02 
+85,056
+6 
+Centroid 
+7 
+82,275
+86 
+82,896
+55 
+87,310
+34 
+83,103
+45 
+81,344
+83 
+83,586
+21 
+87,241
+38 
+83,241
+38 
+82,724
+14 
+80,379
+31 
+80,448
+28 
+80,103
+45 
+79,482
+76 
+80,137
+93 
+81,448
+28 
+Centroid 
+8 
+84,678
+57 
+81,892
+86 
+87,357
+14 
+82,785
+71 
+80,464
+29 
+81,214
+29 
+85,607
+14 
+76,428
+57 
+82,107
+14 
+79,964
+29 
+80,142
+86 
+79,392
+86 
+78,571
+43 
+78,892
+86 
+81,107
+14 
+Centroid 
+9 
+81 81,687
+5 
+81,875 81,375 79,5 79,25 85,375 81,875 80,687
+5 
+79,312
+5 
+79,75 78,75 78,25 78,18
+75 
+80,062
+5 
+Centroid 
+10
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 37 
+ 
+ 
+ 
+Tabel 12 merupakan hasil akhir dari proses perhitungan centroid dalam metode 
+pengelompokan atau clustering. Algoritma K-Means juga dapat digunakan dalam metode ini. 
+Tabel ini menampilkan centroid (nilai rata-rata) dari masing-masing cluster untuk berbagai 
+mata pelajaran: PAI, PKN, Bahasa Indonesia, Bahasa Inggris, Matematika, Sejarah 
+Indonesia, Seni Budaya, Penjas, Prakarya, Bahasa Sunda, Matematika Peminatan, Fisika, 
+Kimia, Biologi, dan Bahasa Inggris Lintas Minat. Setiap centroid menunjukkan karakterisasi 
+dari masing-masing cluster. 
+Tabel 13 Hasil Akhir MIPA 
+ 
+NAMA 
+SISWA 
+ 
+JUR
+USA
+N 
+MATA PELAJARAN  
+C1 
+ 
+C2 
+ 
+C3 
+ 
+C4 
+ 
+C5 
+ 
+C6 
+ 
+C7 
+ 
+C8 
+ 
+C9 
+ 
+C1
+0 
+Jar
+ak 
+Centr
+oid 
+Terde
+kat 
+Jara
+k 
+Cent
+roid 
+Terd
+ekat 
+^2 
+ 
+Clu
+ster 
+ 
+Program 
+Studi 
+ 
+PA
+I 
+ 
+P
+K
+N 
+B
+. 
+In
+do 
+B
+. 
+In
+g
+g
+r 
+is 
+Ma
+te 
+ma
+ti
+k 
+a 
+S
+ej. 
+In
+do 
+Se
+ni 
+B
+. 
+Pe
+nj 
+a
+s 
+Pr
+ak 
+ar
+ya 
+Ba
+sa 
+Su
+n
+d 
+a 
+Mt
+k 
+P 
+ 
+Fis
+ika 
+ 
+Ki
+mi
+a 
+Bio
+lo
+g 
+i 
+Ing
+gri 
+s 
+L
+M 
+Aa Yogaswara MIPA 8
+9 
+8
+5 
+9
+1 
+90 9
+2 
+88 91 8
+2 
+8
+7 
+9
+0 
+8
+8 
+88 92 8
+6 
+9
+2 
+8,007
+393 
+14,19
+085 
+15,0
+447 
+12,56
+981 
+22,05
+158 
+11,14
+181 
+21,40
+721 
+28,14
+437 
+30,70
+592 
+34,60
+339 
+8,007
+393 
+64,11
+834 
+1 Teknik Informatika 
+Rahma Anjani MIPA 9
+1 
+8
+6 
+9
+4 
+90 9
+2 
+90 91 8
+5 
+8
+7 
+9
+0 
+9
+6 
+90 92 8
+8 
+9
+3 
+7,101
+129 
+18,69
+377 
+20,62
+328 
+20,04
+994 
+28,72
+831 
+14,42
+706 
+27,26
+123 
+33,94
+878 
+36,8
+665 
+40,62
+812 
+7,101
+129 
+50,42
+604 
+1 Teknik Informatika 
+RATNA 
+RAHMAWATI 
+MIPA 8
+6 
+8
+6 
+9
+3 
+90 9
+2 
+93 90 8
+4 
+8
+7 
+9
+0 
+9
+3 
+86 91 8
+6 
+9
+2 
+6,513
+527 
+14,81
+668 
+17,79
+779 
+17,49
+286 
+24,51
+997 
+12,78
+045 
+23,4
+385 
+29,9
+212 
+33,29
+194 
+36,89
+539 
+6,513
+527 
+42,42
+604 
+1 Teknik Informatika 
+ANDRIANO 
+RAFFAEL 
+MIPA 9
+0 
+8
+6 
+9
+4 
+92 9
+0 
+91 90 8
+5 
+8
+7 
+9
+0 
+9
+3 
+92 91 8
+8 
+9
+3 
+6,029
+023 
+16,67
+551 
+19,07
+009 
+18,46
+619 
+27,54
+543 
+13,66
+528 
+25,87
+315 
+32,73
+513 
+35,79
+699 
+39,6
+282 
+6,029
+023 
+36,34
+911 
+1 Teknik Informatika 
+Imas Lestari MIPA 8
+7 
+8
+4 
+9
+2 
+88 9
+0 
+91 90 8
+1 
+8
+5 
+9
+1 
+8
+8 
+90 90 8
+6 
+8
+7 
+8,387
+438 
+12,61
+544 
+14,11
+559 
+13 19,72
+117 
+10,85
+081 
+19,47
+289 
+25,70
+527 
+28,38
+504 
+32,48
+491 
+8,387
+438 
+70,34
+911 
+1 Teknik Informatika 
+PUJI SETYA 
+RAHAYU 
+MIPA 9
+2 
+8
+2 
+9
+3 
+87 9
+0 
+91 91 8
+4 
+8
+4 
+8
+8 
+9
+0 
+90 87 8
+8 
+9
+0 
+6,370
+234 
+12,74
+587 
+13,42
+572 
+15,87
+451 
+22,22
+637 
+9,356
+281 
+20,23
+645 
+26,97
+832 
+29,78
+608 
+33,92
+115 
+6,370
+234 
+40,57
+988 
+1 Teknik Informatika 
+SYARIFATUL 
+HAYATI 
+MIPA 9
+1 
+8
+6 
+9
+4 
+90 9
+0 
+94 93 8
+5 
+8
+7 
+9
+0 
+9
+2 
+90 87 8
+8 
+9
+2 
+4,398
+763 
+14,36
+058 
+16,69
+197 
+17,60
+682 
+25,90
+305 
+12,47
+958 
+23,85
+421 
+31,13
+766 
+34,43
+726 
+38,49
+376 
+4,398
+763 
+19,34
+911 
+1 Teknik Informatika 
+Ade Irpan MIPA 8
+5 
+8
+3 
+9
+4 
+88 9
+1 
+93 90 8
+4 
+8
+7 
+8
+9 
+9
+4 
+92 87 8
+7 
+9
+3 
+6,174
+005 
+13,90
+889 
+18,51
+005 
+19,49
+359 
+25,28
+125 
+12,39
+113 
+24,0
+221 
+30,34
+802 
+33,6
+738 
+37,27
+961 
+6,174
+005 
+38,11
+834 
+1 Teknik Informatika 
+Andini Shakiena 
+Rahma 
+MIPA 9
+0 
+8
+7 
+9
+3 
+90 9
+4 
+93 92 8
+5 
+8
+6 
+8
+8 
+9
+2 
+89 87 8
+9 
+9
+2 
+4,863
+826 
+14,46
+466 
+17,13
+879 
+18,70
+829 
+25,8
+476 
+12,37
+497 
+23,99
+852 
+30,96
+331 
+34,33
+963 
+38,14
+636 
+4,863
+826 
+23,6
+568 
+1 Teknik Informatika 
+Devina Tri Puspita MIPA 8
+0 
+8
+7 
+9
+3 
+85 9
+3 
+95 92 8
+5 
+8
+5 
+9
+0 
+9
+3 
+90 85 8
+8 
+9
+3 
+11,43
+725 
+14,54
+685 
+20,4
+358 
+22,15
+852 
+25,92
+067 
+15,83
+477 
+24,55
+846 
+30,47
+558 
+34,62
+446 
+37,33
+992 
+11,43
+725 
+130,8
+107 
+1 Teknik Informatika 
+Indri Eka Azzahra MIPA 9
+0 
+8
+6 
+9
+4 
+90 8
+7 
+93 90 8
+4 
+8
+9 
+8
+7 
+9
+3 
+88 82 8
+7 
+9
+1 
+8,244
+058 
+11,75
+042 
+14,08
+343 
+18,54
+724 
+22,48
+696 
+9,956
+907 
+20,29
+418 
+27,16
+937 
+30,18
+863 
+34,53
+831 
+8,244
+058 
+67,9
+645 
+1 Teknik Informatika 
+RAHMAH NUR 
+AZIZAH 
+MIPA 9
+5 
+8
+4 
+9
+4 
+88 9
+0 
+89 93 8
+5 
+8
+7 
+8
+9 
+9
+0 
+90 83 8
+8 
+9
+3 
+8,929
+374 
+14,28
+809 
+14,23
+698 
+18,02
+776 
+24,59
+167 
+11,42
+541 
+21,85
+943 
+29,35
+518 
+31,95
+638 
+36,29
+076 
+8,929
+374 
+79,73
+373 
+1 Teknik Informatika 
+YUNI WIJIARSIH MIPA 9
+0 
+8
+5 
+9
+2 
+90 9
+1 
+90 92 8
+5 
+8
+8 
+8
+7 
+9
+3 
+89 85 8
+6 
+9
+0 
+5,155
+568 
+11,80
+594 
+13,91
+732 
+17,77
+639 
+22,51
+981 
+8,181
+687 
+20,40
+729 
+27,20
+362 
+30,44
+427 
+34,1
+891 
+5,155
+568 
+26,57
+988 
+1 Teknik Informatika 
+Agis Susan MIPA 8
+2 
+8
+4 
+8
+7 
+90 8
+7 
+86 90 8
+4 
+8
+5 
+8
+8 
+8
+5 
+81 86 8
+6 
+9
+2 
+16,29
+426 
+10,1
+335 
+11,57
+257 
+15,6
+205 
+15,61
+251 
+12,35
+071 
+13,2
+752 
+19,18
+069 
+23,01
+078 
+25,00
+039 
+10,1
+335 
+102,6
+879 
+2 Pendidikan Bahasa 
+Inggris 
+Laila Nur Fadhilah MIPA 8
+0 
+8
+4 
+9
+3 
+90 8
+8 
+90 91 8
+4 
+8
+9 
+8
+5 
+9
+2 
+90 85 8
+7 
+9
+2 
+11,1
+028 
+10,23
+547 
+16,61
+307 
+18,89
+444 
+21,4
+57 
+11,03
+359 
+20,22
+386 
+25,83
+507 
+29,70
+323 
+32,74
+553 
+10,23
+547 
+104,7
+648 
+2 Pendidikan Bahasa 
+Inggris 
+Dari 242 Data siswa-siwi MIPA sekolah SMA Negeri 1 Lakbok, dalam proses 
+perhitungan dan pengelompokan siswa menggunakan metode K-Means Clustering dengan 
+menggunakan excel terdapat hasil yaitu: cluster 1 ada 13 siswa-siswi direkomendasikan 
+untuk masuk ke program studi Teknik Informatika. cluster 2 ada 26 siswa-siswi 
+direkomendasikan untuk masuk ke program studi Pendidikan Bahasa Inggris. cluster 3 ada 
+43 siswa-siswi direkomendasikan untuk masuk ke program studi Pendidikan Matematika. 
+cluster 4 ada 1 siswa-siswi direkomendasikan untuk masuk ke program studi Pendidikan 
+Biologi. cluster 5 ada 23 siswa-siswi direkomendasikan untuk masuk ke program studi
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 38 
+ 
+ 
+Pendidikan Bahasa Indonesia. cluster 6 ada 10 siswa-siswi direkomendasikan untuk masuk program 
+studi Pendidikan Fisika. cluster 7 ada 53 siswa-siswi direkomendasikan untuk masuk ke program 
+studi Teknik Kimia. Cluster 8 ada 29 siswa-siswi direkomendasikan untuk masuk ke program studi 
+Farmasi. cluster 9 ada 28 siswa-siswi direkomendasikan untuk masuk ke program studi Kedokteran. 
+cluster 10 ada 28 siswa-siswi direkomendasikan untuk masuk ke program studi Peternakan. 
+ 
+Tabel 14 Jumlah Pengelompokkan Setiap Iterasi IPS 
+Pengelomp
+okkan 
+C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 Juml
+ah 
+Iterasi 1 11 9 14 15 13 9 5 12 3 1 92 
+Iterasi 2 9 10 13 13 12 15 6 11 2 1 92 
+Iterasi 3 9 10 11 13 12 17 6 11 2 1 92 
+Iterasi 4 9 10 13 12 12 17 6 10 2 1 92 
+Iterasi 5 9 10 14 11 12 16 6 11 2 1 92 
+Iterasi 6 9 10 15 10 12 14 6 13 2 1 92 
+Iterasi 7 9 10 16 10 12 13 6 13 2 1 92 
+Iterasi 8 9 10 16 10 12 13 6 13 2 1 92 
+Hasil dari setiap perhitungan iterasi, dalam perhitungan ini dapat dihentikan sampai ke 
+iterasi ke 8 yang sudah tidak berpindah lagi. 
+ 
+Tabel 15 Centroid Akhir IPS 
+MATA PELAJARAN  
+Centr
+oid 
+ 
+PAI 
+ 
+PK
+N 
+ 
+B. 
+Indo 
+ 
+B. 
+Inggr
+is 
+Mate
+mat 
+ika 
+ 
+Sej. 
+Indo 
+ 
+Seni 
+B. 
+ 
+Penj
+as 
+ 
+Praka
+rya 
+Ba
+sa 
+Su
+nda 
+ 
+Geog
+rafi 
+ 
+Ekon
+omi 
+ 
+Sosi
+ologi 
+ 
+Sej 
+P 
+Ing
+gri
+s 
+L
+M 
+82 81,88
+889 
+85 80,55
+556 
+82,77
+778 
+81,44
+444 
+77,55
+556 
+75,66
+667 
+79,66
+667 
+80,11
+111 
+83 81,33
+333 
+79,55
+556 
+81,44
+444 
+82,33
+33 
+Centroid 
+1 
+85,8 84 89,8 84,8 85 85,6 87,9 82,6 86,6 85,2 84,9 84,6 84,4 85,6 85,4 Centroid 
+2 
+80,68
+75 
+83,5 86,12
+5 
+83,5 81,75 83,06
+25 
+82,5 82,56
+25 
+84,68
+75 
+82,25 83,87
+5 
+82,06
+25 
+81,31
+25 
+83,25 84,31
+25 
+Centroid 
+3 
+84,7 84,1 87,1 85,7 81,9 83,5 86,7 76,8 85,9 84 85,1 83,5 82,7 84 85,6 Centroid 
+4 
+84,83
+333 
+85,16
+667 
+91,33
+333 
+88,66
+667 
+84,41
+667 
+88,16
+667 
+91,25 80,83
+333 
+89,25 88 89,58
+333 
+86,08
+333 
+86,75 89,41
+667 
+90,41
+67 
+Centroid 
+5 
+78,76
+923 
+82,07
+692 
+83,15
+385 
+81,23
+077 
+78,53
+846 
+78,92
+308 
+77,53
+846 
+76 79,23
+077 
+79,38
+462 
+80,30
+769 
+80 79,07
+692 
+79 82,69
+23 
+Centroid 
+6 
+81,83
+333 
+84,66
+667 
+88,83
+333 
+87,16
+667 
+83,16
+667 
+85,16
+667 
+90 80 87 84,16
+667 
+87,66
+667 
+84 84,16
+667 
+85,33
+333 
+87,83
+33 
+Centroid 
+7 
+80,15
+385 
+82,38
+462 
+84,15
+385 
+81,53
+846 
+79,07
+692 
+80 85,23
+077 
+76,23
+077 
+82,46
+154 
+80,46
+154 
+81,23
+077 
+80,30
+769 
+79,69
+231 
+80,07
+692 
+80,61
+54 
+Centroid 
+8 
+78 78 79 81 78 77 78 66 79,5 78,5 79 74 78 78 81,5 Centroid 
+9 
+82 85 87 85 79 80 93 83 86 81 88 81 83 81 80 Centroid 
+10 
+Tabel 15 merupakan hasil akhir dari proses perhitungan centroid dalam metode 
+pengelompokan atau clustering. Algoritma K-Means juga dapat digunakan dalam metode ini. Tabel ini 
+menampilkan centroid (nilai rata-rata) dari masing-masing cluster untuk berbagai mata pelajaran: PAI, 
+PKN, Bahasa Indonesia, Bahasa Inggris, Matematika, Sejarah Indonesia, Seni Budaya, Penjas, 
+Prakarya, Bahasa Sunda, Geografi, Ekonomi, Sosiologi, Sejarah Peminatan dan Bahasa Inggris 
+Lintas Minat. Setiap centroid menunjukkan karakterisasi dari masing-masing cluster.
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 39 
+ 
+ 
+ 
+Tabel 16 Hasil Akhir IPS 
+ 
+NAMA 
+SISWA 
+ 
+JURU
+SAN 
+MATA PELAJARAN  
+C1 
+ 
+C2 
+ 
+C3 
+ 
+C4 
+ 
+C5 
+ 
+C6 
+ 
+C7 
+ 
+C8 
+ 
+C9 
+ 
+C1
+0 
+Jar
+ak 
+Centr
+oid 
+Terde
+kat 
+Jara
+k 
+Cent
+roid 
+Terd
+ekat 
+^2 
+ 
+Clus
+ter 
+ 
+Program 
+Studi 
+ 
+PAI 
+ 
+PK
+N 
+B. 
+Ind
+o 
+B. 
+Ing
+gri 
+s 
+Ma
+te 
+ma
+ti
+k 
+a 
+S
+ej. 
+In
+do 
+Se
+ni 
+B
+. 
+Pe
+nj
+a 
+s 
+Pra
+ka
+r 
+ya 
+Ba
+sa 
+Su
+nda 
+Ge
+og
+r 
+af
+i 
+Eko
+no 
+mi 
+So
+si
+ol 
+o
+gi 
+ 
+Sej 
+P 
+Ing
+gri
+s 
+L
+M 
+ADITIA NUR AZIZ IPS 8
+0 
+83 85 8
+0 
+83 8
+0 
+7
+8 
+7
+2 
+80 80 8
+2 
+8
+2 
+79 79 8
+0 
+5,883
+645 
+22,67
+377 
+15,15
+119 
+17,4
+674 
+31,0
+868 
+7,723
+782 
+23,18
+524 
+10,04
+016 
+14,68
+843 
+22,2
+036 
+5,883
+645 
+34,61
+728 
+1 Manajemen 
+RIZKI MUBAROK IPS 8
+0 
+83 85 8
+0 
+81 8
+0 
+7
+7 
+7
+8 
+78 80 8
+6 
+8
+0 
+80 81 8
+1 
+5,681
+897 
+21,24
+382 
+12,31
+091 
+17,25
+427 
+29,63
+481 
+7,798
+118 
+21,83
+015 
+11,05
+045 
+18,21
+401 
+20,04
+994 
+5,681
+897 
+32,28
+395 
+1 Manajemen 
+AFDAL RAHMADI IPS 8
+5 
+80 85 8
+0 
+86 8
+3 
+7
+9 
+7
+8 
+80 80 8
+7 
+8
+2 
+79 82 8
+4 
+7,291
+971 
+17,22
+498 
+11,80
+291 
+14,43
+988 
+25,65
+909 
+13,6
+735 
+18,94
+436 
+13,75
+461 
+22,10
+769 
+20,34
+699 
+7,291
+971 
+53,17
+284 
+1 Manajemen 
+SUKRON HIDAYAT IPS 7
+8 
+82 84 8
+0 
+82 8
+0 
+7
+7 
+7
+8 
+79 80 8
+6 
+8
+2 
+80 79 8
+3 
+6,502
+611 
+21,5
+244 
+12,25
+494 
+17,46
+167 
+29,61
+231 
+7,618
+492 
+21,5
+999 
+11,46
+051 
+18,29
+617 
+20,63
+977 
+6,502
+611 
+42,28
+395 
+1 Manajemen 
+ADING FADIL 
+YUSUP 
+IPS 8
+5 
+80 83 8
+0 
+81 8
+0 
+7
+7 
+7
+5 
+80 80 8
+0 
+8
+0 
+79 80 8
+2 
+6,023
+616 
+22,30
+919 
+14,75
+834 
+17,55
+876 
+31,38
+028 
+7,465
+503 
+23,9
+351 
+10,77
+555 
+14,65
+435 
+22,84
+732 
+6,023
+616 
+36,28
+395 
+1 Manajemen 
+Fazar Sustiawan IPS 8
+2 
+82 84 8
+0 
+83 8
+1 
+7
+8 
+7
+2 
+79 79 8
+0 
+8
+0 
+79 80 8
+3 
+5,523
+239 
+22,7
+662 
+15,4
+332 
+17,53
+026 
+31,18
+582 
+7,382
+612 
+23,47
+812 
+10,69
+673 
+13,40
+709 
+23,45
+208 
+5,523
+239 
+30,50
+617 
+1 Manajemen 
+KEVIN YUNANDA 
+PUTRA 
+IPS 7
+8 
+82 87 8
+0 
+80 8
+4 
+7
+7 
+7
+5 
+80 80 8
+5 
+8
+3 
+82 86 8
+4 
+8,469
+262 
+19,51
+666 
+12,29
+567 
+15,52
+772 
+26,07
+787 
+11,7
+196 
+19,39
+645 
+13,45
+208 
+20,53
+655 
+21,88
+607 
+8,469
+262 
+71,7
+284 
+1 Manajemen 
+MOH FACHRI 
+RAMDANI 
+IPS 8
+5 
+83 87 8
+5 
+84 8
+2 
+7
+7 
+7
+8 
+82 83 8
+1 
+8
+1 
+79 82 8
+0 
+8,093
+588 
+16,99
+706 
+11,03
+669 
+13,86
+759 
+26,20
+857 
+12,27
+737 
+19,58
+457 
+12,44
+206 
+21,41
+845 
+20,22
+375 
+8,093
+588 
+65,50
+617 
+1 Manajemen 
+MUHAMAD ANDRE 
+FAUZI 
+IPS 8
+5 
+82 85 8
+0 
+85 8
+3 
+7
+8 
+7
+5 
+79 79 8
+0 
+8
+2 
+79 84 8
+4 
+6,169
+419 
+19,33
+649 
+13,64
+949 
+15,72
+609 
+28,05
+451 
+11,59
+091 
+21,37
+496 
+13,05
+451 
+19,41
+005 
+23,2
+379 
+6,169
+419 
+38,06
+173 
+1 Manajemen 
+FITRI PUJI LESTARI IPS 8
+5 
+85 91 8
+5 
+88 8
+5 
+8
+7 
+8
+3 
+86 84 8
+3 
+8
+3 
+82 85 8
+2 
+18,27
+736 
+6,252
+999 
+11,19
+971 
+10,66
+349 
+15,8
+605 
+22,7
+267 
+11,11
+555 
+17,5
+969 
+32,04
+294 
+15,0
+333 
+6,252
+999 
+39,1 2 Akutansi 
+Agung Bastiar 
+Sasongko 
+IPS 8
+1 
+83 90 8
+0 
+83 8
+5 
+9
+2 
+8
+4 
+87 86 8
+5 
+8
+5 
+86 86 8
+6 
+22,35
+958 
+8,619
+745 
+13,67
+237 
+12,71
+652 
+13,48
+662 
+25,36
+129 
+9,741
+093 
+19,37
+973 
+34,39
+113 
+14,24
+781 
+8,619
+745 
+74,3 2 Akutansi 
+Ayuni Restiani IPS 8
+2 
+85 89 8
+6 
+84 8
+5 
+9
+0 
+8
+3 
+88 86 8
+2 
+8
+5 
+85 87 8
+8 
+22,11
+976 
+6,610
+598 
+12,73
+513 
+10,3
+976 
+10,77
+291 
+24,95
+463 
+7,226
+494 
+19,64
+779 
+33,9
+669 
+15,77
+973 
+6,610
+598 
+43,7 2 Akutansi 
+Asep Dena Qurota 
+A'yun 
+IPS 8
+5 
+82 91 8
+7 
+83 8
+6 
+8
+8 
+8
+4 
+86 84 8
+8 
+8
+4 
+82 85 8
+8 
+20,59
+006 
+6,457
+554 
+11,91
+883 
+9,91
+514 
+11,02
+522 
+24,33
+348 
+6,968
+182 
+19,70
+643 
+33,70
+089 
+14,66
+288 
+6,457
+554 
+41,7 2 Akutansi 
+AZKA AZIZAH IPS 9
+2 
+85 94 8
+5 
+87 8
+6 
+9
+1 
+7
+5 
+86 88 8
+3 
+8
+6 
+86 85 8
+4 
+24,72
+416 
+12,13
+672 
+20,
+888 
+14,04
+671 
+15,24
+977 
+29,46
+646 
+15,35
+867 
+23,87
+542 
+36,19
+047 
+21,37
+756 
+12,13
+672 
+147,
+3 
+2 Akutansi 
+Sinta Septiani IPS 8
+2 
+85 90 8
+2 
+88 8
+4 
+8
+9 
+8
+5 
+87 86 9
+0 
+8
+4 
+81 83 8
+5 
+21,09
+122 
+9,354
+143 
+13,06
+459 
+13,18
+749 
+14,96
+849 
+25,16
+337 
+10,54
+619 
+20,06
+616 
+34,60
+852 
+14,38
+749 
+9,354
+143 
+87,5 2 Akutansi 
+Dari 92 Data siswa-siwi IPS sekolah SMA Negeri 1 Lakbok, dalam proses perhitungan 
+dan pengelompokan siswa menggunakan metode K-Means Clustering dengan 
+menggunakan excel terdapat hasil yaitu: cluster 1 ada 9 siswa-siswi direkomendasikan 
+untuk masuk ke program studi Manajemen. cluster 2 ada 10 siswa-siswi direkomendasikan 
+untuk masuk ke program studi Akutansi. cluster 3 ada 16 siswa-siswi direkomendasikan 
+untuk masuk ke program studi Ilmu Hukum. cluster 4 ada 10 siswa-siswi direkomendasikan 
+untuk masuk ke program studi Ilmu Komunikasi. cluster 5 ada 12 siswa-siswi 
+direkomendasikan untuk masuk ke program studi Pendidikan Geografi. cluster 6 ada 13 
+siswa-siswi direkomendasikan untuk masuk program studi Administrasi Bisnis. cluster 7 ada 
+6 siswa-siswi direkomendasikan untuk masuk ke program studi Pendidikan Bahasa 
+Indonesia. cluster 8 ada 13 siswa-siswi direkomendasikan untuk masuk ke program studi 
+Pendidikan Sejarah. cluster 9 ada 2 siswa-siswi direkomendasikan untuk masuk ke program 
+studi Pendidikan Bahasa Inggris. cluster 10 ada 1 siswa-siswi direkomendasikan untuk 
+masuk ke program studi Pariwisata atau Perhotelan.
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 40 
+ 
+ 
+SPSS (Statistical Product for Service Solutions) 
+MIPA 
+Tabel 17 Nilai Rata-Rata Centroid MIPA 
+ 
+Tabel 17 menunjukkan nilai rata-rata (centroid untuk setiap mata pelajaran dimasing-masing 
+cluster, ada 10 cluster dan tiap cluster mewakili pola nilai yang mirip. 
+ 
+Tabel 18 Uji Anova MIPA 
+ 
+Tabel 18 menunjukkan hasil uji Anova disimpulkan bahwa untuk seluruh subjek yang dikaji 
+terdapat perbedaan nilai yang signifikan antara kelompok memiliki nilai (Sig.) 0.000. 
+Tabel 19 Hasil Akhir Keanggotaan 
+ 
+ 
+Tabel 19 menunjukkan hasil akhir keanggotaan yang tergabung dalam setiap cluster dari 
+total 242 siswa-siswi yang valid, dengan jumlah siswa-siswi terbanyak adalah cluster 9 yang 
+berisi 41 siswa-siswi, diikuti oleh cluster 5 dengan 40 siswa-siswi. Sementara itu terdapat dua 
+cluster yang hanya terdiri dari satu siswa-siswi saja yaitu cluster 3 dan cluster 7.
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 41 
+ 
+ 
+ 
+Tabel 20 Keanggotaan Cluster dan Jarak ke Pusat Cluster MIPA 
+ 
+Dari 242 Data siswa-siwi MIPA sekolah SMA Negeri 1 Lakbok, dalam proses perhitungan dan 
+pengelompokan siswa menggunakan metode K-Means Clustering dengan menggunakan SPSS 
+terdapat hasil yaitu: cluster 1 ada 39 siswa-siswi direkomendasikan untuk masuk ke program studi 
+Teknik Informatika. cluster 2 ada 22 siswa-siswi direkomendasikan untuk masuk ke program studi 
+Pendidikan Bahasa Inggris. cluster 3 ada 1 siswa-siswi direkomendasikan untuk masuk ke program 
+studi Pendidikan Matematika. cluster 4 ada 27 siswa-siswi direkomendasikan untuk masuk ke 
+program studi Pendidikan Biologi. cluster 5 ada 40 siswa-siswi direkomendasikan untuk masuk ke 
+program studi Pendidikan Bahasa Indonesia. cluster 6 ada 29 siswa-siswi direkomendasikan untuk 
+masuk program studi Pendidikan Fisika. cluster 7 ada 1 siswa-siswi direkomendasikan untuk masuk 
+ke program studi Teknik Kimia. Cluster 8 ada 22 siswa-siswi direkomendasikan untuk masuk ke 
+program studi Farmasi. cluster 9 ada 41 siswa-siswi direkomendasikan untuk masuk ke program studi 
+Kedokteran. cluster 10 ada 20 siswa-siswi direkomendasikan untuk masuk ke program studi 
+Peternakan. 
+ 
+IPS 
+Tabel 21 Nilai Rata-Rata Centroid IPS 
+ 
+Tabel 21 menunjukkan nilai rata-rata (centroid untuk setiap mata pelajaran dimasing-masing 
+cluster, ada 10 cluster dan tiap cluster mewakili pola nilai yang mirip. 
+ 
+Tabel 22 Uji Anova MIPA 
+ 
+Tabel 22 menunjukkan hasil uji Anova disimpulkan bahwa untuk seluruh subjek yang dikaji 
+terdapat perbedaan nilai yang signifikan antara kelompok memiliki nilai (Sig.) 0.000.
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 42 
+ 
+ 
+ 
+Tabel 23 Hasil Akhir Keanggotaan 
+ 
+ 
+Tabel 23 menunjukkan hasil akhir keanggotaan yang tergabung dalam setiap cluster dari 
+total 92 siswa-siswi yang valid, dengan jumlah siswa-siswi terbanyak adalah cluster 7 yang 
+berisi 17 siswa-siswi, diikuti oleh cluster 8 dan cluster 2 dengan 14 siswa-siswi. Sementara 
+itu terdapat satu cluster yang hanya terdiri dari dua siswa-siswi saja yaitu cluster 1. 
+ 
+Tabel 24 Keanggotaan Cluster dan Jarak ke Pusat Cluster IPS 
+ 
+ 
+Dari 92 Data siswa-siwi IPS sekolah SMA Negeri 1 Lakbok, dalam proses perhitungan dan 
+pengelompokan siswa menggunakan metode K-Means Clustering dengan menggunakan SPSS 
+terdapat hasil yaitu: cluster 1 ada 2 siswa-siswi direkomendasikan untuk masuk ke program studi 
+Manajemen. cluster 2 ada 14 siswa-siswi direkomendasikan untuk masuk ke program studi Akutansi. 
+cluster 3 ada 8 siswa-siswi direkomendasikan untuk masuk ke program studi Ilmu Hukum. cluster 4 
+ada 12 siswa-siswi direkomendasikan untuk masuk ke program studi Ilmu Komunikasi. cluster 5 ada 6 
+siswa-siswi direkomendasikan untuk masuk ke program studi Pendidikan Geografi. cluster 6 ada 8 
+siswa-siswi direkomendasikan untuk masuk program studi Administrasi Bisnis. cluster 7 ada 17 siswa- 
+siswi direkomendasikan untuk masuk ke program studi Pendidikan Bahasa Indonesia. cluster 8 ada 
+14 siswa-siswi direkomendasikan untuk masuk ke program studi Pendidikan Sejarah. cluster 9 ada 2 
+siswa-siswi direkomendasikan untuk masuk ke program studi Pendidikan 
+Bahasa Inggris. cluster 10 ada 9 siswa-siswi direkomendasikan untuk masuk ke program studi 
+Pariwisata atau Perhotelan. 
+ 
+SIMPULAN 
+Hasil penelitian ini menerapkan metode K-Means Clustering untuk mengelompokkan siswa-
+siswi SMA berdasarkan nilai akademik mereka. Pengelompokkan berdasarkan nilai- nilai seperti nilai 
+mata pelajaran jurusan MIPA dan IPS dapat membentuk cluster-cluster yang merepresentasikan 
+karakteristik akademik siswa secara objektif. Dalam Penelitian ini terdapat 20 Program Studi, 
+berdasarkan jurusan MIPA ada 10 yaitu : Teknik Informatika, Pendidikan Bahasa Inggris, Pendidikan 
+Matematika, Pendidikan Biologi, Pendidikan Bahasa Indonesia, Pendidikan Fisika, Teknik Kimia, 
+Farmasi, Kedokteran, Peternakan. Berdasarkan jurusan IPS ada 10 yaitu : Manajemen, Akutansi, 
+Ilmu Hukum, Ilmu Komunikasi, Pendidikan Geografi, Administrasi Bisnis, Pendidikan Bahasa 
+Indonesia, Pendidikan Sejarah, Pendidikan Bahasa Inggris, Pariwisata atau Perhotelan. Pemanfaatan 
+metode data mining dapat membantu mengurangi tingkat kesalahan dalam pemilihan program studi 
+berdasarkan data nilai mereka sendiri.
+
+JURNAL MAHASISWA 
+SISTEM INFORMASI GALUH (JMSIG) 
+Volume 2. Nomor 1, Oktober 2025 
+              ISSN : 3089-3577 
+https://ojs.unigal.ac.id/index.php/jmsig/ 43 
+ 
+ 
+Diharapkan penelitian selanjutnya disarankan agar tidak hanya merekomendasikan program 
+studi, tetapi juga memberikan gambaran yang sesuai dengan bakat dan minat siswa-siswi, selain nilai 
+akademik juga masukkan data seperti minat, hobi dan hasil tes psikologi, karena pilihan jurusan tidak 
+hanya ditentukan oleh nilai tetapi juga oleh minat dan latar belakang siswa-siswi, disarankan untuk 
+tidak hanya menggunakan metode K-Means Clustering, tetapi juga membandingkannya dengan 
+metode lain seperti Decision Tree, Naive Bayes maupun Apriori agar dapat diperoleh hasil yang lebih 
+akurat dan efektif dan selanjutnya disarankan untuk dikembangkan menjadi aplikasi sederhana untuk 
+menguji hasil secara langsung. 
+ 
+DAFTAR PUSTAKA 
+Armayani, C., Fauzi, A., & Sembiring, H. (2021). IMPLEMENTASI DATA MINING 
+PENGELOMPOKAN JUMLAH DATA PRODUKTIVITAS UBINAN TANAMAN PANGAN 
+CLUSTERING DIKAB LANGKAT ( STUDI KASUS : BADAN PUSAT STATISTIK LANGKAT ). 
+5(1). 
+ 
+Informatika, J., Rekayasa, D., Jakakom, K., Darsono, V., Andrianti, A., & Darsono, V. (2022). 
+Penerapan Data Mining Algoritma K-Means Untuk Rekomendasi Pemilihan Bidang Studi 
+Perguruan Tinggi Pada Siswa SMKN 1 Kota Jambi Jurnal Informatika Dan Rekayasa Komputer ( 
+JAKAKOM ). 2(September), 161–171. 
+ 
+Kristianto, W. W., & Rudianto, C. (2022). Penerapan Data Mining Pada Penjualan Produk 
+Menggunakan Metode K- Means Clustering ( Studi Kasus Toko Sepatu Kakikaki ). 5, 90–98. 
+ 
+Pii, I., Suarna, N., & Rahaningsih, N. (2023). PENERAPAN DATA MINING PADA PENJUALAN 
+PRODUK PAKAIAN DAMEYRA FASHION MENGGUNAKAN METODE K- MEANS 
+CLUSTERING. 7(1).

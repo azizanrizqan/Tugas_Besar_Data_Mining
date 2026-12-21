@@ -1,0 +1,503 @@
+KAJIAN PERUBAHAN IKLIM TERHADAP KETAHANAN PANGAN
+
+Seminar Nasional Official Statistics 2019: Pengembangan Official Statistics dalam mendukung Implementasi SDG’s 
+1052 
+KAJIAN PERUBAHAN IKLIM TERHADAP KETAHANAN 
+PANGAN 
+(The Impact of Climate Change on Food Security) 
+Khalista Arkania Harvian1, Risni Julaeni Yuhan2  
+Politeknik Statistika STIS1  
+Politeknik Statistika STIS2  
+Jl. Otto Iskandardinata No.64C Jakarta 13330 
+E-mail: 16.9220@stis.ac.id  
+ABSTRAK  
+Ketahanan pangan di Indonesia dapat dikatakan masih rentan, salah satunya ditandai dengan masih 
+adanya angka kelaparan. Kondisi ini disebabkan oleh upaya pemenuhan kebutuhan dan permintaan pangan 
+di Indonesia yang masih terkendala berbagai faktor salah satunya faktor alam yaitu perubahan iklim. 
+Dampak dari perubahan iklim memengaruhi sistem pangan termasuk produksi, penyimpanan, akses dan 
+stabilitas harga pangan. Indonesia termasuk negara yang memiliki ketahanan pangan paling rawan terkena 
+dampak perubahan iklim di wilayah Asia Tenggara. Karena itu, penelitian ini dilakukan untuk mengkaji 
+pengaruh perubahan iklim terhadap ketahanan pangan dengan menggunakan metode structural equation 
+modelling partial least square (SEM-PLS). Data yang digunakan bersumber dari Badan Pusat Statistik (BPS), 
+Kementrian Perikanan dan Kelautan, Kementrian Lingkungan Hidup dan Kementrian Pekerjaan Umum. Hasil 
+penelitian menunjukkan bahwa perubahan iklim berpengaruh negatif terhadap ketahanan pangan. Sehingga, 
+dibutuhkan kebijakan untuk menangani perubahan iklim agar kerentanan dalam ketahanan pangan dapat 
+diatasi. 
+Kata kunci: Perubahan iklim, ketahanan pangan, SEM-PLS, Two Stage Approach  
+ABSTRACT 
+Food security in Indonesia can remain vulnerable, one of the sign there is still contains numbers of 
+hunger. This condition is caused by meeting the needs and demand for food in Indonesia is still constrained 
+by various factors, one of which is natural factors, namely climate change. The impact of climate changes 
+affecting the food security system including production, storage, access and security of food prices. 
+Indonesia is one of the countries with the highest food conservation areas in Southeast Asia. Therefore, this 
+study was conducted to examine the effect of climate change on food security by using a partial least square 
+structural equation modelling (SEM-PLS) method. The data sourc is from Badan Pusat Statistik (BPS), the 
+Ministry of Fisheries and Maritime Affairs, the Ministry of the Environment and the Ministry of Public Works. 
+The results showed climate change has a negative impact on food security. Therefore, a policy is required to 
+be issued. 
+Keywords: Climate Change, Food Security, SEM-PLS, Two Step Approach  
+PENDAHULUAN 
+ 
+Ketahanan pangan menjadi salah satu isu global yang tercantum dalam agenda Sustainable 
+Development Goals (SDGs) 2030 yaitu untuk mengakhiri kelaparan, mencapai ketahanan pangan 
+dan nutrisi yang lebih baik serta mendukung pertanian berkelanjutan. Menurut Badan Ketahanan 
+Pangan pada tahun 2018, ketahanan pangan merupakan kondisi terpenuhinya pangan bagi negara 
+sampai dengan perseorangan tercermin dari tersedianya pangan yang cukup, baik jumlah maupun 
+mutunya, aman, beragam, bergizi, merata, dan terjangkau untuk dapat hidup sehat, aktif, dan 
+produktif secara berkelanjutan. Ketahanan pangan di Indonesia diukur menggunakan Indeks 
+Ketahanan Pangan (IKP) yang merupakan indeks komposit. Indeks ini menilai situasi ketahanan 
+pangan dari tiga aspek yaitu ketersediaan, keterjangkauan dan pemanfaatan pangan. Hasil 
+laporan dari Indeks Ketahanan Pangan tahun 2018 yaitu nilai Indeks Ketahanan Pangan (IKP) 
+sebanyak 81 dari 416 kabupaten serta sebanyak 7 kota masih memiliki skor IKP yang rendah 
+menunjukkan bahwa kondisi ketahanan pangan di Indonesia masih rentan. 
+Upaya mencapai ketahanan pangan yang diinginkan masih menjadi pekerjaan rumah bagi 
+Indonesia. Kondisi ketahanan pangan yang kuat salah satunya ditandai dengan angka kelaparan
+
+Kajian Perubahan Ilkim Terhadap Ketahanan Pangan ................................................................................................ (Khalista Arkania) 
+1053 
+yang rendah atau bahkan tidak ada lagi kelaparan, hal ini dapat dilihat dari Global Hunger Index 
+(GHI). Hasil perhitungan Global Hunger Index (GHI) tahun 2018 menunjukkan bahwa kelaparan di 
+Indonesia saat ini berada pada kondisi serius dengan nilai indeks sebesar 21.9 dan berada pada 
+peringkat ke-72 dari 119 negara. Selain itu, dibandingkan dengan ketujuh negara ASEAN lainnya 
+yaitu Thailand, Malaysia, Vietnam, Myanmar, Filipina, Kamboja, dan Laos, kondisi kelaparan di 
+Indonesia berada pada peringkat kedua tertinggi setelah Laos.  
+Kondisi buruk dalam ketahanan pangan ini disebabkan oleh upaya pemenuhan kebutuhan dan 
+permintaan pangan di Indonesia yang masih terkendala oleh berbagai faktor salah satunya adalah 
+faktor alam yaitu perubahan iklim. Padahal, kebutuhan dan permintaan pangan bagi masyarakat 
+akan semakin meningkat seiring dengan meningkatnya jumlah penduduk. Laporan dari United 
+Nations Office for the Coordination of Humanitarian Affairs (UNOCHA) mengindikasikan bahwa 
+Indonesia merupakan salah satu negara yang rentan terhadap bencana akibat perubahan iklim 
+(Elza Sumarini, dkk., 2010). Selain itu menurut The Economist Intelligence Unit (EIU) tahun 2018, 
+Indonesia termasuk negara yang memiliki ketahanan pangan paling rawan untuk terkena dampak 
+perubahan iklim di Asia Tenggara. EIU pada tahun 2018 menggunakan dimensi natural resources 
+and resilience untuk menilai paparan suatu negara terhadap perubahan iklim, kerentanannya 
+terhadap risiko sumber daya alam serta bagaimana negara beradaptasi dengan risiko tersebut. 
+Nilai dimensi natural resource and resilience Indonesia sebesar 43,9 yang termasuk dalam kategori 
+kondisi berisiko. Hal ini diperkuat dengan adanya bukti bahwa nilai ketahanan pangan Indonesia 
+menurun setelah ada adjustment dari faktor perubahan iklim yaitu dari 54,8 menjadi 47,10 (The 
+Economic Intelligence Unit, 2018).  
+Perubahan iklim berpengaruh terhadap berbagai sektor. Salah satu sektor yang berisiko tinggi 
+sebagai dampak dari perubahan iklim adalah sektor pertanian. Di Indonesia, pertanian memegang 
+peranan penting yang dibuktikan dengan banyaknya penduduk bekerja pada sektor pertanian 
+(Mubyarto, 1989). Menurut Nurdin (2011), sektor pertanian sangat rentan terhadap perubahan 
+iklim karena dapat memengaruhi pola tanam, waktu tanam, produksi, dan kualitas hasil. Produksi 
+hasil pertanian dipengaruhi oleh variabel perubahan iklim yaitu kenaikan temperatur, perubahan 
+curah hujan, penguapan limpasan air dan kelembapan tanah yang akan memengaruhi 
+produktivitas (Godfray et al., 2011). Dampak dari perubahan iklim ini memengaruhi sistem pangan 
+termasuk produksi, penyimpanan, akses dan stabilitas harga pangan (M. Burke and D. Lobell, 
+2010). Oleh karena itu, kajian ketahanan pangan dan perubahan iklim menjadi menarik untuk di 
+bahas, mengingat kondisi iklim di Indonesia saat ini pun mengalami perubahan iklim yang cukup 
+signifikan. Variabel ketahanan pangan dan perubahan iklim merupakan variable laten, sehingga 
+dalam penelitian ini menggunakan metode Structural Equation Modelling Partial Least Square 
+(SEM-PLS). 
+METODE 
+Structural Equation Modelling Partial Least Square (SEM-PLS) 
+Dalam Structural Equation Modelling (SEM) terdapat dua pendekatan yaitu SEM berbasis 
+kovarian (CB-SEM) dan SEM berbasis varian atau yang biasa disebut dengan partial least squares 
+(PLS). Partial least squares atau disebut juga pemodelan jalur merupakan analisis SEM yang 
+digunakan untuk mengatasi keterbatasan analisis regresi dengan menggunakan OLS ketika ukuran 
+data yang digunakan kecil, terdapat missing value, sebaran datanya tidak normal, serta adanya 
+gejala multikolinearitas. Partial Least Square (PLS) juga dapat digunakan untuk melihat pengaruh 
+terhadap variabel dependen dengan melibatkan banyak variabel independen.  
+Model pada SEM-PLS terdapat dua jenis, yaitu outer model atau model bagian luar dan inner 
+model atau model bagian dalam. Model bagian luar atau model pengukuran merupakan model 
+yang menghubungkan antara indikator pengukuran dengan variabel latennya yang dapat 
+ditunjukkan dengan persamaan sebagai berikut: 
+𝑥 = 𝜦𝒙𝝃 +
+𝜀𝑥 ...........................................................................................................................................(
+1)
+
+Seminar Nasional Official Statistics 2019: Pengembangan Official Statistics dalam mendukung Implementasi SDG’s 
+1054 
+𝑦 = 𝜦𝒚𝜼 +
+𝜀𝑦 ...........................................................................................................................................(
+2) 
+dimana, 
+x  :indikator pada variabel laten eksogen 
+y  :indikator pada variabel laten endogen 
+𝜦𝒙  : matriks loading yang menggambarkan koefisien regresi sederhana antara variabel 
+eksogen dan indikatornya berukuran p x m 
+𝜦𝒚  : matriks loading yang menggambarkan koefisien regresi sederhana antara variabel 
+endogen dan indikatornya berukuran q x n 
+ξ(ksi) :vektor variabel laten eksogen 
+η (eta) :vektor variabel laten endogen 
+𝜀𝑥 dan 𝜀𝑦 :vektor pengukuran error 
+ 
+Model bagian dalam (inner model) atau model struktural, yaitu model yang menghubungkan 
+semua variabel laten dengan berdasarkan pada teori yang ada ditunjukkan dengan persamaan 
+sebagai berikut: 
+𝜼 = 𝜷𝜼 + 𝜞𝝃 + 𝜻..............................................................................................................(3) 
+Dimana, 
+η (eta)  :vektor variabel laten dependen (endogen) berukuran m x 1 
+β   :matriks koefisien variabel laten endogen berukuran m x m 
+Γ   :matriks koefisien jalur variabel laten eksogen menunjukkan hubungan 
+variabel endogen dengan variabel laten eksogen 
+ξ(ksi)  :vektor variabel laten eksogen berukura n x 1 
+ζ(zeta)  :vektor variabel residual berukuran m x 1 
+ 
+Evaluasi Outer Model 
+Penilaian pada model bagian luar atau outer model dilakukan dengan menilai validitas dan 
+reliabilitas model.  
+1. Validitas Konvergen 
+Validitas diskriminan menunjukkan perbedaan antara konstruk yang satu dengan yang 
+lainnya. Pengujian validitas diskriminan ini dilakukan dengan melihat nilai dari cross loading antar 
+konstruk. Hasil yang diharapkan adalah apabila nilai cross loading lebih besar saat mengukur 
+konstruknya dibandingkan dengan ketika mengukur konstruk lain.  
+2. Validitas Diskriminan 
+Validitas konvergen menunjukkan bahwa variabel laten diwakili oleh beberapa indikator, dan 
+inikator indikator tersebut menjadi dasar bagi variabel laten. Keterwakilan tersebut dapat diukur 
+dengan menggunakan nilai rata- rata varian yang diekstraksi atau disebut Average Variance 
+Extracted (AVE). Nilai AVE lebih dari 0,5 dapat dikatakan bahwa model tersebut sudah memenuhi 
+validitas konvergen. (Khine, M. S. (Ed.), 2013) 
+AVE = 
+(∑ 𝜆𝑖 2𝑛 𝑖=1 )
+(∑ 𝜆𝑖 2𝑛 𝑖=1 )+∑ 𝑣𝑎𝑟(𝑒𝑖)𝑛 𝑖=1 .........................................................................................................(
+4) 
+Dimana,  
+𝜆𝑖 : component loading 
+3. Composite Reliability
+
+Kajian Perubahan Ilkim Terhadap Ketahanan Pangan ................................................................................................ (Khalista Arkania) 
+1055 
+Composite reliability digunakan untuk mengevaluasi konsistensi internal dan reliabilitas dari 
+masing-masing indikator yang digunakan. Nilai dari composite reliability berkisar pada nilai 0 
+hingga 1, semakin tinggi nilai composite reliability menunjukkan bahwa tingkat reliabilitasnya juga 
+semakin baik. 
+𝜌𝑐 =
+(∑ 𝜆𝑖)𝑛 𝑖=1 2
+(∑ 𝜆𝑖)𝑛 𝑖=1 2+∑ 𝑣𝑎𝑟(𝑒𝑖)𝑛 𝑖=1  .................................................................................................(5) 
+ 
+Dimana, 
+𝑙𝑖  : standardized outer loading dari indikator variabel ke-i 
+𝑒𝑖    : measurement error dari variabel ke-i 
+var(ei)  : varian dari measurement error 
+Nilai reliabilitas 0,6 hingga 0,7 dianggap sudah dapat diterima dalam penelitian dan nilai yang 
+berkisar pada rentang 0,7 hingga 0,9 dapat dianggap memuaskan. Sedangkan nilai composite 
+reliability dibawah 0,6 menunjukkan kurangnya keandalan dalam konsistensi internal (Hair Jr.,et 
+al.,2016). 
+ 
+Evaluasi Inner Model 
+Evaluasi pada inner model dilakukan untuk mengetahui hubungan antar variabel laten 
+(Jonathan Sarwono, 2012). Pengukuran dilakukan dengan uji t menggunakan bootstrapping, 
+besarnya nilai R square serta stone-Geisser test (Q2).  
+1. Uji t  
+Uji ini dilakukan untuk mengetahui signifikansi dari koefisien jalur pada inner model. 
+𝐻0: 𝛾𝑖 = 0 
+𝐻1: 𝛾𝑖 ≠ 0 
+Keputusannya akan tolak H0 jika |t|>𝑡(𝛼 2,𝑛−𝑝) dengan kesimpulan bahwa terdapat hubungan 
+antara variabel laten eksogen dengan variabel laten endogen. 
+2. Koefisien determinasi (R square) 
+Dengan melihat besarnya nilai R square variabel laten endogen. Semakin besar nilai R square 
+maka semakin tinggi akurasinya dan semakin kuat hubungannya. Nilai R square lebih besar dari 
+0,7 dapat dikategorikan sebagai hubungan yang kuat. 
+3. Stone-Geisser test (Q square) 
+Pengujian ini dilakukan untuk melihat apakah model memiliki predictive relevance atau tidak. 
+Jika nilai Q square lebih dari 0 maka dapat dikatakan bahwa model yang terbentuk memiliki 
+predictive relevance. 
+ 
+Bootstraping 
+Bootstrap merupakan pendekatan untuk menangani adanya data multivariate tidak normal 
+(West et al., 1995; Yung & Bentler, 1996; Zhu, 1997). Metode bootstrap ini digunakan pada 
+metode SEM-PLS karena data yang digunakan pada metode SEM-PLS tidak bergantung pada 
+asumsi distribusi normal sehingga tidak dapat dilakukan pengujian parametrik. Prosedur bootstrap 
+merupakan teknik resampling dimana sampel asli dianggap mewakili populasi. Pengambilan 
+sampel dilakukan secara acak namun dengan pengembalian dari data aslinya (Byrne, B. M.,2010).  
+Hierarchical Component Model (HCM) 
+Dalam hierarchical component model terdapat dua elemen yaitu higher-order component 
+(HOC) dan lower-order component (LOC). Tipe HCM berbeda-beda dilihat dari hubungan antara 
+LOC dengan HOC. Dalam merepresentasikan HOC, biasanya menggunakan semua indikator pada 
+LOC untuk digunakan pada HOC yang dapat disebut sebagai repeated indicators apporach. 
+Penggunaan repeated indicator approach dalam pemodelan menyebabkan hampir semua variasi 
+dalam HOC dapat dijelaskan oleh LOC sehingga nilai R square HOC mendekati 1 atau bahkan
+
+Seminar Nasional Official Statistics 2019: Pengembangan Official Statistics dalam mendukung Implementasi SDG’s 
+1056 
+bernilai 1, sehingga koefisien yang mengarah ke HOC selain dari LOC akan sangat kecil atau 
+bahkan bernilai 0 dan tidak signifikan (Ringle et al., 2012). 
+Two Stage HCM Analisis 
+Digunakan untuk menyelesaikan permasalahan yang muncul karena repeated indicators 
+approach dengan menggunakan nilai latent variabel. Pada tahap pertama, pendekatan dengan 
+repeated indicator digunakan untuk mengukur nilai latent variabel dari LOC. Pada tahap kedua, 
+nilai LOC digunakan sebagai manifest variabel pada pengukuran model HOC. 
+HASIL DAN PEMBAHASAN 
+Penelitian ini dilakukan untuk mengkaji pengaruh dari perubahan iklim terhadap ketahanan 
+pangan. Terdapat tujuh variabel laten eksogen yang digunakan untuk mengukur perubahan iklim 
+yaitu exposure, kondisi air, kondisi tanah, kondisi laut, sensitivitas, adaptive capacity dan 
+demographic stresses, serta terdapat tiga variabel laten eksogen pada ketahanan pangan yaitu 
+Ketersediaan (Rasio konsumsi normatif per kapita terhadap ketersediaan bersih pangan), 
+Keterjangkauan (Persentase penduduk dibawah garis kemiskinan, persentase penduduk tanpa 
+akses listrik, persentase penduduk dengan pengeluaran >65%) dan Pemanfaatan Pangan (Angka 
+harapan hidup, rata-rata lama sekolah, persentase balita stunting, persentase rumah tangga tanpa 
+akses air bersih dan rasio jumlah penduduk per tenaga kesehatan). 
+Variabel laten yang menjadi higher order component dalam penelitian ini adalah perubahan 
+iklim dan ketahanan pangan. Pada model bagian luar (outer model) digunakan model hubungan  
+reflektif untuk melihat hubungan antara variabel laten eksogen dengan indikatornya, sedangkan 
+pada inner model menggunakan hubungan formatif untuk melihat hubungan variabel laten 
+eksogen dengan variabel laten endogennya.  
+Dalam melihat hubungan perubahan iklim dengan ketahanan pangan, dilakukan beberapa 
+tahapan untuk menilai model. Pertama, dilakukan spesifikasi pada model kemudian dilakukan 
+pembentukan diagram jalur, setelah itu dilakukan evaluasi pada outer model dan inner model, 
+selanjutnya dilakukan tahapan two step-approach untuk melihat pengaruh dari perubahan iklim 
+terhadap ketahanan pangan. Evaluasi pada outer model dilakukan dengan melihat beberapa 
+kriteria antara lain convergent validity, discriminant validity dan composite reliability. Sedangkan 
+evaluasi pada inner model dilakukan dengan melihat nilai signifikansi koefisien jalur, R square dan 
+juga Q square. 
+Pada spesifikasi model, model pertama yang dibentuk mencakup seluruh indikator yang 
+digunakan dari setiap variabel laten yaitu 6 indikator pada variabel laten exposure, 2 indikator 
+pada variabel laten kondisi air, 3 indikator pada variabel laten kondisi tanah, 3 indikator pada 
+variabel laten kondisi laut, 2 indikator pada variabel laten adaptive capacity, 3 indikator pada 
+variabel laten sensitivitas dan 2 indikator pada variabel laten demographic stresses. Sedangkan 
+pada perubahan iklim, digunakan 1 indikator pada variabel laten ketersediaan, 3 indikator pada 
+variabel laten keterjangkauan dan 5 indikator pada variabel laten pemanfaatan pangan. 
+Kemudian dilakukan evaluasi outer model dengan convergent validity yang dapat dilihat dari 
+nilai loading factornya. Indikator dapat dikatakan reliabel jika loading factornya bernilai  lebih dari 
+0,5. Pada gambar 1 dapat dilihat bahwa masih terdapat indikator dengan loading factor kurang 
+dari 0,5 sehingga pada evaluasi selanjutnya, indikator tersebut dihapus atau tidak digunakan lagi 
+pada model.
+
+Kajian Perubahan Ilkim Terhadap Ketahanan Pangan ................................................................................................ (Khalista Arkania) 
+1057 
+ 
+Gambar 1. Diagram Jalur Model Awal 
+ 
+Setelah indikator yang tidak memenuhi syarat loading factor lebih dari 0,5 tersebut 
+dihilangkan, diperoleh diagram jalur seperti pada gambar 2 yang merupakan gambar diagram jalur 
+model akhir. Pada gambar diagram jalur tersebut dapat dilihat bahwa dari 21 indikator awal yang 
+digunakan pada perubahan iklim tersisa 16 indikator. Indikator yang dihilangkan antara lain 
+indikator anomali suhu dan rehabilitasi hutan mangrove, rawa dan gambut pada variabel laten 
+exposure, indikator indeks kualitas air pada variabel laten air, indikator persetase desa dengan 
+pencemaran tanah pada variabel laten tanah, serta indikator volume impor perikanan pada 
+variabel laten sensitivitas. Sedangkan pada ketahanan pangan, dari 9 indikator yang digunakan 
+tersisa 7 indikator. Indikator yang dihilangkan yaitu indikator rata-rata lamanya sekolah bagi 
+perempuan berusia diatas 15 tahun, persentase rumah tangga yang tidak mempunyai akses 
+terhadap air bersih dan sasio jumlah penduduk per tenaga kesehatan terhadap tingkat kepadatan 
+penduduk pada variabel laten pemanfaatan pangan. 
+ 
+ 
+Gambar 2. Diagram Jalur Model Akhir
+
+Seminar Nasional Official Statistics 2019: Pengembangan Official Statistics dalam mendukung Implementasi SDG’s 
+1058 
+Evaluasi model selanjutnya adalah discriminant validity dapat dilihat dari nilai AVE (Average 
+Varians Extracted). Model dapat dikatakan memiliki validitas diskriminan yang baik jika nilai akar 
+AVE (Average Varians Extracted) tiap variabel laten lebih besar dari korelasi antar variabel laten 
+dalam model. Berdasarkan tabel 1, dapat dilihat bahwa model sudah mempunyai validitas 
+diskriminan yang baik karena nilai akar AVE nya lebih besar dari korelasi antar variabel laten. 
+Tabel 1. Perbandingan korelasi antar variabel laten dengan akar AVE 
+  Adaptive 
+Capacity 
+Kondisi Air Demograph
+ic Stresses 
+Exposure Keterjangka
+uan 
+Ketersedi
+aan 
+Kondisi 
+Laut 
+Pemanfaa
+tan 
+Sensitivit
+as 
+Kondisi 
+Tanah 
+Adaptive 
+Capacity 
+0,734 
+       
+    
+Kondisi Air -0,292 1,000 
+      
+    
+Demogra 
+phic Stresses 
+0,130 -0,656 0,782 
+     
+    
+Exposure 0,430 -0,696 0,683 0,843 
+    
+    
+Keterjang 
+kauan 
+0,022 0,176 -0,183 -0,212 0,776 
+   
+    
+Ketersediaan 0,084 0,136 -0,105 -0,133 0,186 1,000 
+  
+    
+Kondisi Laut 0,231 -0,204 0,225 0,416 0,030 -0,128 0,651 
+ 
+    
+Pemanfaatan -0,184 0,057 0,041 -0,228 0,499 -0,030 -0,009 0,792     
+Sensitivi 
+tas 
+-0,362 0,527 -0,604 -0,812 0,013 0,056 -0,175 0,114 0,787 
+ 
+Kondisi 
+Tanah 
+0,488 -0,629 0,637 0,837 0,089 -0,055 0,360 0,028 -0,856 0,747 
+ 
+Evaluasi outer model selanjutnya yaitu composite reliability yang digunakan untuk menguji 
+apakah variabel laten yang digunakan sudah reliabel atau belum, dapat dilihat dari nilai composite 
+reliabilitynya. Berdasarkan tabel 2, nilai composite reliability setiap variabel laten bernilai lebih dari 
+0,5 menandakan bahwa variabel laten sudah cukup reliabel. 
+ 
+Tabel 2. Composite Reliability 
+Variabel Composite Reliability 
+Exposure 0,907 
+Kondisi Air 1,000 
+Kondisi Tanah 0,682 
+Kondisi Laut 0,680 
+Sensitivitas 0,700 
+Adaptive Capacity 0,755 
+Demographic Stresses 0,758 
+Ketersediaan Pangan 1,000 
+Keterjangkauan Pangan 0,818 
+Pemanfaatan Pangan 0,769
+
+Kajian Perubahan Ilkim Terhadap Ketahanan Pangan ................................................................................................ (Khalista Arkania) 
+1059 
+ 
+Selanjutnya dilakukan evaluasi pada inner model perubahan iklim dan ketahanan pangan 
+dengan melihat nilai R square, Q square serta hasil bootstrapping untuk melihat signifikansi 
+koefisien jalurnya. Berdasarkan hasil bootstrapping pada tabel 3, terdapat satu variabel yang tidak 
+signifikan pada ketahanan pangan yaitu variabel ketersediaan pangan.  
+ 
+Tabel 3. Hasil Bootstrapping 
+  Koefisien 
+Jalur 
+T Statistics P Values Keterangan 
+Exposure-> Perubahan Iklim 0,456 9,559 0,000 Signifikan 
+Kondisi Air -> Perubahan Iklim -0,122 5,034 0,000 Signifikan 
+Kondisi Tanah -> Perubahan Iklim 0,139 3,221 0,001 Signifikan 
+Kondisi Laut-> Perubahan Iklim 0,079 1,860 0,064 Signifikan 
+Sensitivitas SDA -> Ketahanan 
+Pangan 
+0,089 3,132 0,002 Signifikan 
+Adaptive Capacity -> Ketahanan 
+Pangan 
+-0,168 3,512 0,000 Signifikan 
+Demographic Stresses -> 
+Perubahan Iklim 
+0,153 3,888 0,000 Signifikan 
+Ketersediaan -> Ketahanan Pangan 0,090 0,747 0,455 Tidak Signifikan 
+Keterjangkauan -> Ketahanan 
+Pangan 
+0,720 8,307 0,000 Signifikan 
+Pemanfaatan -> Ketahanan Pangan 0,403 4,645 0,000 Signifikan 
+Setelah dilakukan evaluasi, persamaan inner model atau model struktural yang terbentuk 
+adalah sebagai berikut:  
+ 
+Perubahan Iklim = 0,456 Exposure* - 0,122 Kondisi Air* + 0,139 Kondisi Tanah* + 0,079 Kondisi 
+Laut* + 0,089 Sensitivitas SDA* - 0,168 Adaptive Capacity* + 0,153 Demographic 
+Stresses*..............................................................................................................................(6) 
+Ketahanan Pangan = 0,090 Ketersediaan + 0,720 Keterjangkauan* + 0,403 Pemanfaatan*.......(7)  
+*signifkan pada α=0,10 
+  
+Dari koefisien jalur pada tabel 3, terdapat dua variabel laten yang berpengaruh negatif 
+terhadap perubahan iklim yaitu kondisi air dan Adaptive Capacity. Ini berarti, setiap penurunan 
+yang terjadi pada variabel tersebut akan meningkatkan perubahan iklim. Serta terdapat lima 
+variable laten yang berpengaruh postitif terhadap perubahan iklim yaitu variable laten exposure, 
+kondisi tanah, kondisi laut, sensitivitas dan demographic stresses yang berarti ketika peningkatan 
+pada variabel laten tersebut terjadi maka akan meningkatkan juga perubahan iklim. Sedangkan 
+pada ketahanan pangan, tiga variabel yang digunakan yaitu keterjangkauan, ketersediaan dan 
+pemanfaatan pangan dengan semua variabelnya mempunyai hubungan positif terhadap ketahanan 
+pangan dengan variabel ketersediaan tidak berpengaruh signifikan pada ketahanan pangan. Dari 
+persamaan model structural diatas dapat diketahui bahwa setiap variabel laten yang digunakan 
+dalam perubahan iklim berpengaruh signifikan terhadap perubahan iklim. Sedangkan pada 
+ketahanan pangan, terdapat 1 variabel laten yang tidak berpengaruh signifikan yaitu variabel laten 
+ketersediaan pangan. 
+Berdasarkan hasil pengolahan, R-square dari variabel perubahan iklim dan ketahanan pangan 
+bernilai 1 yang berarti hampir seluruh varians dalam variabel laten endogen perubahan iklim dan 
+ketahanan pangan dapat dijelaskan oleh variabel-variabel laten eksogennya. Evaluasi inner model
+
+Seminar Nasional Official Statistics 2019: Pengembangan Official Statistics dalam mendukung Implementasi SDG’s 
+1060 
+selanjutnya adalah dengan melihat nilai Q square. Dari hasil pengolahan didapatkan nilai Q square 
+perubahan iklim sebesar 0,326 dan nilai Q square ketahanan pangan sebesar 0,184. Nilai Q square 
+tersebut sudah lebih dari 0, sehingga model yang terbentuk sudah memiliki nilai predictive 
+relevance. 
+Tahap selanjutnya, setelah didapatkan hasil signifikansi jalur hasil bootstrapping, dilakukan 
+two step approach. Two step approach dilakukan untuk melihat pengaruh dari perubahan iklim 
+terhadap ketahanan pangan dengan menggunakan nilai dari setiap laten variabel digunakan 
+sebagai indikator dalam variabel laten perubahan iklim (Latent Variable 1) dan ketahanan pangan 
+(Latent Variable 2) seperti pada gambar 3. Indikator yang digunakan dalam variabel perubahan 
+iklim yaitu exposure, kondisi air, kondisi tanah, kondisi laut, sensitivitas, adaptive capacity dan 
+demographic stresses. Sedangkan indikator yang digunakan pada variabel laten ketahanan pangan 
+yaitu keterseiaan, keterjangkauan dan pemanfaatan pangan. Tahapan ini dilakukan dengan 
+membuat jalur dari perubahan iklim mengarah ke ketahanan pangan dengan hubungan antara 
+variabel laten dengan indikatornya berbentuk formatif. 
+ 
+ 
+Gambar 3. Model Two Step Approach 
+Dari gambar 3, hasil pengolahan data menghasilkan koefisien jalur yang semakin mendekati -
+1 atau +1 menandakan semakin besarnya pengaruh dari perubahan iklim terhadap ketahanan 
+pangan. Tanda negatif pada koefisien jalur perubahan iklim ke ketahanan pangan menandakan 
+bahwa semakin buruk perubahan iklim yang terjadi akan mengakibatkan ketahanan pangan di 
+suatu wilayah menurun. Kemudian dilakukan evaluasi pada model tersebut dengan menggunakan 
+nilai f square untuk melihat apakah variabel laten endogen (perubahan iklim) memiliki pengaruh 
+besar terhadap variabel laten eksogen (ketahanan pangan). Setelah dilakukan pengolahan 
+didapatkan nilai f square sebesar 0,750. Ini berati, variabel perubahan iklim mempunyai pengaruh 
+yang kuat terhadap variabel ketahanan pangan. 
+KESIMPULAN 
+Perubahan iklim dapat dilihat dari tujuh variabel laten dengan menggunakan 21 indikator. 
+Setelah dilakukan penghapusan bagi indikator yang tidak memenuhi syarat, tersisa 16 indikator 
+yang signifikan. Variabel laten exposure merupakan variabel yang mempunyai pengaruh paling 
+besar terhadap perubahan iklim dengan koefisien jalur bernilai positif dan signifikan sebesar 0,456, 
+artinya perubahan iklim akan meningkat seiring dengan meningkatnya exposure. Terdapat juga 
+variabel laten yang mempunyai koefisien jalur negatif dan signifikan yaitu kondisi air dan adaptive 
+capacity. Semakin meningkat nilai pada variabel laten dengan koefisien jalur negatif ini, akan 
+menyebabkan perubahan iklim semakin kecil. Sedangkan Ketahanan pangan dilihat dari 3 aspek 
+yang menjadi variable laten yaitu ketersediaan, keterjangkauan dan pemanfaatan pangan. Dari 
+ketiga variabel laten tersebut terdapat 1 variabel yang tidak sigifikan yaitu ketersediaan pangan.  
+Dari hasil pengolahan, dapat dilihat koefisien jalur bernilai negatif yang menujukkan bahwa 
+semakin buruk perubahan iklim yang terjadi akan mengakibatkan ketahanan pangan di suatu 
+wilayah menurun. Selain itu dari hasil evaluasi model dengan nilai f square diketahui bahwa 
+perubahan iklim mempunyai pengaruh yang kuat terhadap ketahanan pangan.
+
+Kajian Perubahan Ilkim Terhadap Ketahanan Pangan ................................................................................................ (Khalista Arkania) 
+1061 
+DAFTAR PUSTAKA 
+Amien, I., Runtunuwu, E., Susanti, E., & Surmaini, E. (2011). Goncangan iklim mengancam 
+ketahanan pangan nasional. Jurnal Pangan, 20(2), 121-132. 
+Badan Ketahanan Pangan Kementrian Pertanian. Indeks Ketahanan Pangan Indonesia 2019. 
+Jakarta: Badan Ketahanan Pangan 
+Badan Ketahanan Pangan Kementrian Pertanian. Peta Ketahanan Dan Kerentanan Pangan (Food 
+Security And Vulnerability Atlas) 2019. Jakarta: Badan Ketahanan Pangan 
+Badan Pusat Statistik (2019). Statistik Infrastruktur Indonesia 2019 (Hasil Pemutakhiran Data 
+Perkembanga Desa 2019). Jakarta: Badan Pusat Statistik. 
+Badan Pusat Statistik (2019). Statistik Lingkungan Hidup Indonesia 2019. Jakarta: Badan Pusat 
+Statistik. 
+Badan Pusat Statistik (2019). Statistik Mobilitas Penduduk dan Tenaga Kerja. Jakarta: Badan Pusat 
+Statistik. 
+Badan Pusat Statistik (2019). Statistik Produk Domestik Regional Bruto Provinsi-Provinsi di 
+Indonesia Menurut Lapangan Usaha 2014-2018. Jakarta: Badan Pusat Statistik. 
+Badan Pusat Statistik (2019). Statistik Sumber Daya Laut dan Pesisir (Sampah Laut di Indonesia) 
+2019. Jakarta: Badan Pusat Statistik. 
+Becker, J. M., Klein, K., & Wetzels, M. (2012). Hierarchical latent variable models in PLS-SEM: 
+guidelines for using reflective-formative type models. Long Range Planning, 45(5-6), 359-394 
+Burke, M., & Lobell, D. (2010). Food security and adaptation to climate change: What do we 
+know?. In Climate change and food security (pp. 133-153). Springer, Dordrecht. 
+Byrne, B. M. (1996). Structural equation modelling with EQS and EQS/Windows. Journal of the 
+Royal Statistical Society-Series A Statistics in Society, 159(2), 343. 
+Garson, G. D. (2016). Partial least squares: Regression and structural equation models. Asheboro, 
+NC: Statistical Associates Publishers. 
+Hair Jr, J. F., Hult, G. T. M., Ringle, C., & Sarstedt, M. (2016). A primer on partial least squares 
+structural equation modeling (PLS-SEM). Sage publications. 
+Lobell, D. B., & Burke, M. B. (2010). On the use of statistical models to predict crop yield 
+responses to climate change. Agricultural and forest meteorology, 150(11), 1443-1452. 
+Mubyarto, M. (1989). Introduction to Agricultural Economics. 
+Murtiati, S., & Norma, M. (2019). Respon Penyuluh pada Dampak Perubahan Iklim terhadap 
+Produksi Pertanian Tanaman Pangan di Kabupaten Boyolali. 
+Nurdin, N. (2011). Penggunaan Lahan Kering di DAS Limboto Provinsi Gorontalo untuk Pertanian 
+Berkelanjutan. Jurnal Penelitian dan Pengembangan Pertanian, 30(3), 98-107. 
+Rohmah, F. (2014). Pengaruh Penyimpangan Iklim Terhadap Ketahanan Pangan Di Kabupaten 
+Kebumen. Depok. Skripsi Departemen Geografi, Fakultas Matematika dan Ilmu Pengetahuan 
+Alam, Universitas Indonesia. 
+Sholiha, E. U. N. (2015). Structural Equation Modeling-Partial Least Square untuk Pemodelan 
+Derajat Kesehatan Kabupaten/Kota di Jawa Timur (Studi Kasus Data Indeks Pembangunan 
+Kesehatan Masyarakat Jawa Timur 2013) (Doctoral dissertation, Institut Technology Sepuluh 
+Nopember). 
+Surmaini, E., Runtunuwu, E., & Las, I. (2015). Upaya sektor pertanian dalam menghadapi 
+perubahan iklim. Jurnal Penelitian dan Pengembangan Pertanian, 30(1), 1-7. 
+The Economist Intelligence Unit (2018). Global Food Security Index 2018 Building Resilience In 
+The Face Of Rising Food-Security Risks.Corteva Agriscience.

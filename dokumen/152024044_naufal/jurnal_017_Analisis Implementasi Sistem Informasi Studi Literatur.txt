@@ -1,0 +1,810 @@
+Analisis Implementasi Sistem Informasi: Studi Literatur
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+264 
+Analisis Implementasi Sistem Informasi: Studi Literatur  
+Analysis Of Information System Implementation: Literature Review 
+ 
+Muhammad Fahmi Adham  
+Manajemen Teknologi Keimigrasian, Politeknik Imigrasi 
+E-mail: adhamfahmi.af@gmail.com 
+ 
+ 
+Abstrak 
+Sistem Informasi adalah serangkaian komponen yang bekerja bersama untuk 
+mengumpulkan, mengelola, menyimpan, memproses, dan menyebarkan informasi yang 
+diperlukan untuk mendukung pengambilan keputusan dalam suatu organisasi atau entitas. Salah 
+satu komponen utama dalam sistem informasi adalah pemanfaatan teknologi berbasis perangkat 
+keras ( hardware ) dan perangkat lunak ( software ). Implementasi sistem informasi memiliki 
+kekurangan yang masih harus diperbaiki. Untuk mengetahui kekurangan sistem tersebut 
+diperlukan suatu analisis yang tepat dan akurat. Analisis Sistem Informasi adalah suatu proses 
+pengumpulan dan interpretasi data tentang sistem informasi yang ada dalam suatu organisasi 
+yang bertujuan untuk memahami bagaimana sistem bekerja, mengidentifikasi masalah dan 
+peluang, serta merekomendasikan solusi untuk meningkatkan kinerja sistem. Penelitian ini 
+menggunakan pendekatan studi literatur terhadap jurnal yang diterbitkan selama tahun 2019-
+2024. Penelitian ini bertujuan untuk mengetahui media/platform yang paling sering digunakan 
+dalam pemanfaatan sistem informasi dan metode yang tepat untuk digunakan pada topik 
+penelitian serupa. Aplikasi berbasis mobile  merupakan media yang paling banyak digunakan 
+dalam pemanfaatan sistem informasi. Metode yang paling populer digunakan berdasarkan 
+penelitian ini adalah metode Technology Acceptance Model (TAM).  
+ 
+Kata kunci : analisis sistem informasi, teknologi informasi, aplikasi, Technology Acceptance 
+Model (TAM).  
+ 
+Abstract 
+Information system is a group of components that work together to collect, manage, 
+store, process, and disseminate information needed to support decision making in an 
+organization or entity. One of the main components in the information system is the utilization 
+of technology based on hardware and software. The implementation of information systems has 
+limitations that still need to be corrected. To find out the limitations of the system, a precise and 
+accurate analysis is needed. Information System Analysis is a process of collecting and 
+interpreting data about existing information systems in an organization that aims to understand 
+how the system works, identify problems and opportunities, and recommend solutions to 
+improve system performance. This research uses a literature study approach to journals 
+published during 2019-2024. This research aims to find out the media/platform that is most 
+often used in the utilization of information systems and the appropriate methods to be used on 
+similar research topics. Mobile-based applications are the most widely used media in the 
+utilization of information systems. The most popular method used based on this research is the 
+Technology Acceptance Model (TAM) method. 
+ 
+Keywords : information system analysis, information technology, application, Technology 
+Acceptance Model (TAM).
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+265 
+1.  PENDAHULUAN 
+ 
+Pemanfaatan akan sistem informasi sangat diperlukan untuk memudahkan segala 
+kegiatan yang dilakukan oleh manusia. Sebelum ada sistem informasi, banyak pekerjaan dan 
+tugas yang dikerjakan secara manual serta memerlukan waktu yang cukup lama sehingga 
+memungkinkan terjadi kesalahan yang bisa berakibatkan fatal. Adanya sistem informasi disaat 
+sekarang ini dapat mempermudah pekerjaan secara cepat dan akurat karena sistem informasi 
+dapat dimanfaatkan dalam bentuk software atau perangkat lunak yang digunakan, sehingga 
+dapat memudahkan dalam melaksanakan pekerjaan [1]. Pada era digital saat ini penggunaan 
+sistem informasi telah menjadi elemen penting bagi berbagai aspek kehidupan, baik dalam 
+dunia bisnis, pemerintahan, maupun individu. Sistem informasi membantu dalam pengumpulan, 
+pengolahan, penyimpanan, dan penyebaran informasi secara efektif dan efisien. Komponen 
+Sistem Informasi terdiri dari perangkat keras, perangkat lunak, jaringan, data, orang, dan 
+prosedur penggunaan. Sistem informasi merupakan sebuah sistem yang digunakan untuk 
+mengumpulkan, mengolah, menyimpan, dan menyebarkan informasi dalam suatu organisasi. 
+Sistem informasi dapat membantu organisasi untuk meningkatkan efisiensi dan efektivitas 
+operasionalnya, meningkatkan kualitas produk dan layanan, meningkatkan komunikasi serta 
+kolaborasi antar pengelola dan pengguna layanan. Sistem informasi merupakan alat penting 
+yang digunakan untuk mencapai tujuan organisasi dan individu di era digital. Memahami 
+konsep dasar dan manfaatnya merupakan langkah awal untuk memanfaatkannya secara optimal. 
+Teknologi secara garis besar bertujuan untuk membantu dan memudahkan pekerjaan 
+manusia agar bisa terselesaikan dengan waktu yang singkat, sehingga keinginan seseorang 
+untuk menggunakan dan mengembangkan teknologi menjadi semakin banyak. Di era sekarang 
+ini penggunaan teknologi menjadi hal yang wajib dalam membantu pekerjaan manusia, seperti 
+mencari informasi, berkomunikasi, keperluan pribadi, bisnis, dan pengambilan keputusan. 
+Informasi didefinisikan sebagai pengolahan dan pemanfaatan data sehingga informasi yang 
+didapatkan itu dapat disimpan di dalam suatu database dengan resiko yang lebih sedikit melalui 
+suatu jaringan komunikasi, selain itu informasi juga didapat dari beberapa sumber seperti halnya 
+informan, dan informasi berupa tempat, benda dan beberapa hal lainnya. Adanya teknologi 
+dapat mempercepat kita dalam mencari informasi secara akurat dan efektif. Pada pemerintahan 
+kita mengenal adanya e-government dimana teknologi dan sistem informasi menjadi penunjang 
+dalam menjalankan fungsi fungsi [2] 
+Analisis implementasi sistem informasi menjadi penting untuk dilakukan agar lebih 
+memperjelas dengan mengkaji pemanfaatan teknologi informasi dan komunikasi dalam 
+berbagai bidang kehidupan manusia. Hal ini dimaksudkan agar keberadaan teknologi informasi 
+dan komunikasi benar-benar dapat diwujudkan dan dirasakan oleh masyarakat luas, dan pada 
+saat bersamaan diharapkan dapat meminimalisir akibat negatif dari keberadaan teknologi 
+informasi dan komunikasi [3]. Pemanfaatan sistem informasi juga digunakan dalam 
+pemerintahan untuk memberikan pelayanan kepada masyarakat. Menghadapi reformasi 
+birokrasi yang semakin modern dibutuhkan inovasi teknologi untuk mempermudah dalam 
+memberikan pelayanan publik. Aparatur Sipil Negara (ASN) perlu mewujudkan birokrasi yang 
+efektif dan efisien di instansi pemerintah sehingga terwujudnya good governance. Dengan 
+berkembanganya birokrasi yang ada di Indonesia serta pertumbuhan tuntutan pelayanan 
+penyelenggara negara yang cepat dan tepat maka ASN harus memiliki inovasi demi tercapainya 
+tujuan bernegara [4]. Kemajuan teknologi informasi dan komunikasi telah menjadi sarana yang 
+penting dalam mewujudkan pelayanan publik yang berbasis pada good governance. Teknologi 
+telah menjadi suatu kebutuhan penting bagi manusia dalam mempermudah berbagai aktivitas, 
+termasuk mencari informasi, berkomunikasi, memenuhi kebutuhan pribadi, mengelola bisnis, 
+dan mengambil keputusan [5]  
+Tingginya intensitas penggunaan sistem informasi dalam berbagai bidang kehidupan 
+manusia menyebabkan perlunya dilakukan suatu analisis agar dalam pemanfaatannya dapat 
+digunakan secara tepat guna. Penelitian ini bertujuan untuk mengetahui media/platform yang 
+paling populer untuk digunakan dalam pemanfaatan sistem informasi dan metode yang tepat
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+266 
+untuk melakukan analisis implementasi sistem informasi. Pada akhirnya dapat diketahui media 
+yang paling banyak digunakan dan metode yang paling populer dan akurat untuk digunakan 
+dalam menganalisis sistem informasi. 
+ 
+ 
+2.  METODE PENELITIAN 
+ 
+Penelitian ini melakukan survei menyeluruh terhadap penelitian tentang analisis sistem 
+informasi dan menggunakan metode PRISMA ( Preferred Reporting Items for Systematic 
+Review and Meta-Analyses ) [1]. Proses ini diklasifikasi menjadi lima tahap, yaitu: Penetapan 
+Kriteria Kelayakan, Penetapan Sumber Informasi, Seleksi Literatur, Pengumpulan Data, dan 
+Seleksi Item Data.    
+A.  Tahap 1: Menentukan Kriteria Kelayakan Artikel 
+Ditentukan oleh Inclusion Criteria (IC) , yaitu: 
+B.  IC1: artikel harus merupakan penelitian asli yang telah dipelajari dan ditulis dalam bahasa 
+Inggris dan Indonesia. 
+1)  IC2: artikel diterbitkan antara tahun 2019 sampai 2024. 
+2)  IC3: artikel bertujuan untuk menganalisis metode dan media / platform  yang digunakan 
+peneliti lain dalam melakukan analisis implementasi sistem informasi. 
+C.  Tahap 2: Mendefinisikan Sumber Informasi 
+1)  Literatur dapat dicari di database online dengan repositori signifikan untuk studi 
+akademis seperti Google Scholar, IEEE Xplore dan ScienceDirect. 
+2)  Pada artikel-artikel yang memenuhi syarat untuk IC, dicari juga penelitian lain yang 
+berhubungan dengan penelitian ini.  
+D.  Tahap 3: Seleksi Sastra 
+1)  Penentuan kata kunci pertama adalah “analysis system” dan kedua adalah “analysis 
+application”. 
+2)  Untuk menelusuri dan memilih judul, abstrak dan kata kunci artikel yang diperoleh dari 
+hasil pencarian berdasarkan kriteria kelayakan yang telah ditentukan sebelumnya. 
+3)  Membaca artikel yang tidak tereliminasi dari tahap sebelumnya, seluruhnya atau 
+sebagian, untuk menentukan bahwa item tersebut memenuhi syarat untuk tinjauan 
+berikutnya. 
+4)  Artikel terpilih dinilai kembali untuk menemukan penelitian terkait. Artikel-artikel yang 
+dicantumkan referensi dan dikaitkan dengan penelitian ini akan dinilai kembali dengan 
+melakukan tahap 3 hingga tahap 4.  
+E.  Tahap 4: Pengumpulan Data 
+Data dikumpulkan secara manual dengan mencari artikel yang memiliki keterkaitan 
+dan kesamaan dengan tujuan penelitian ini. Penelitian ini menilai 127.706 artikel 
+berdasarkan kata kunci “analysis system” dan 141.949 artikel berdasarkan kata kunci 
+“analysis application” dari Google Scholar, IEEE-Xplore dan ScienceDirect, 230 artikel 
+layak menjadi calon referensi berdasarkan judul dan abstrak karena memiliki korelasi untuk 
+menunjang data penelitian terkait dengan analisis sistem informasi. Setelah dilakukan kajian 
+lanjutan atau review  terhadap calon artikel untuk referensi, hanya terdapat 30 artikel terpilih 
+yang memenuhi syarat untuk penelitian ini yang didasarkan pada tahun penerbitan artikel. 
+Peneliti memberikan batasan tahun terbit artikel sebagai referensi dengan penerbitan 
+maksimal 5 (Lima) tahun terakhir untuk menjamin relevansi data yang dianalisis yaitu 
+rentang tahun 2019 sampai 2024. Tabel 1 menunjukkan data yang telah dikumpulkan sebagai 
+referensi.
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+267 
+Tabel 1. Pengumpulan Data 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+F.  Tahap 5: Pemilihan Item Data 
+Data diperoleh dari artikel-artikel terpilih yang terdiri dari media atau metode yang 
+digunakan untuk menganalisis suatu implementasi sistem informasi. 
+ 
+ 
+3.  HASIL DAN PEMBAHASAN 
+ 
+Penelitian ini bertujuan untuk mengetahui media / platform  dan metode analisis yang 
+digunakan oleh peneliti lain untuk menganalisis sistem informasi. Berdasarkan tujuan tersebut, 
+penelitian ini mengidentifikasi item-item yang dapat digunakan dan memberikan karakteristik 
+demografis dan tren literatur “Studi Terpilih” seperti sumber publikasi, tahun penerbitan, item 
+klasifikasi variabel, pemetaan metode analisis dan pembelajaran sosial dari literatur. Tabel 2 
+menunjukkan sumber publikasi. 
+ 
+Tabel 2. Sumber Publikasi 
+No  Judul Tahun Tipe 
+1 Applying…[2] 2022 Jurnal 
+2 A Systematic…[3] 2020 Jurnal 
+3 End User…[4] 2020 Jurnal 
+4 A Regional Scale…[5] 2020 Jurnal 
+5 The Analysis…[6] 2019 Jurnal 
+6 Assessment…[7] 2022 Jurnal 
+7 Comparison…[8] 2019 Jurnal 
+8 Metode Task…[9] 2024 Jurnal 
+9 Analysis Of…[10] 2023 Jurnal 
+10 Analisis…[11] 2023 Jurnal 
+11 Evaluasi…[12] 2023 Jurnal 
+12 Analysis of…[13] 2024 Jurnal 
+13 Analisis…[14] 2023 Jurnal 
+14 Evaluasi…[15] 2021 Jurnal 
+15 Acceptance…[16] 2020 Jurnal 
+16 Technology…[17] 2023 Jurnal 
+17 Partial…[18] 2023 Jurnal 
+18 Analisis…[19] 2023 Jurnal 
+19 Analisis…[20] 2023 Jurnal 
+20 Analisis…[21] 2021 Jurnal 
+21 Analysis…[22] 2019 Jurnal 
+22 Analysis…[23] 2020 Jurnal 
+23 Analyzing…[24] 2021 Jurnal 
+24 Analysis…[25] 2019 Jurnal 
+Sumber 
+Studi yang Ditemukan 
+(Berdasarkan Judul dan 
+kata kunci) Kandidat Terpilih 
+Analysis 
+System  
+Analysis 
+Application  
+Google Scholar 87.200 121.000 200 19 
+IEEE-Xplore 28.902 15.126 15 5 
+ScienceDirect 11.604 5.823 15 6 
+Total 127.706 141.949 230 30
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+268 
+25 Acceptance…[26] 2020 Jurnal 
+26 Acceptance…[27] 2021 Jurnal 
+27 Acceptance…[28] 2023 Jurnal 
+28 An Analysis…[29] 2020 Jurnal 
+29 Medical…[30] 2024 Jurnal 
+30 The Analysis…[31] 2021 Jurnal 
+ 
+Tabel 3 menunjukkan fokus, kontribusi, pendekatan dan metode yang dikaji oleh 
+peneliti sebelumnya untuk menganalisis sistem informasi. Teknik klasifikasi ini akan sangat 
+berkembang pada penelitian selanjutnya jika dipelajari untuk menemukan variasi secara efektif. 
+Dengan pendekatan ini, peneliti ingin menganalisis sistem informasi secara profesional 
+ 
+Tabel 3. Kontribusi, Metode, Dan Media 
+Penelitian Instrumen Kontribusi Metode Media / Platform  
+[2] Kuesioner  Penerimaan teknologi 
+dalam Pendidikan. 
+Structural 
+Equation 
+Modeling (SEM) 
+Aplikasi Berbasis 
+Mobile 
+[3] Preferred 
+Reporting Items 
+for Systematic 
+Reviews and 
+Meta-Analyses 
+(PRISMA) 
+Adopsi teknologi 
+inovatif 
+DeLone and 
+McLean(D&M) 
+Aplikasi Berbasis 
+Mobile 
+[4] Kuesioner Pemanfaatan dan 
+peningkatan aplikasi 
+Task Technology 
+Fit (TTF) 
+Aplikas Berbasis 
+Mobile  
+[5] Observasi dan 
+Analisis Data 
+Pengembangan dan 
+analisis sistem 
+peringatan dini 
+Sequential 
+Evaluation Method 
+Aplikasi Berbasis 
+Mobile 
+[6] Kuesioner  Perilaku penggunaan 
+teknologi berdasarkan 
+Model Penerimaan 
+Teknologi 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+[7] Wawancara, 
+Observasi, Studi 
+Literatur, dan 
+Kuesioner 
+Evaluasi efektivitas 
+sistem pembelajaran 
+online menggunakan 
+Google Forms 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+[8] Systematic 
+Literature Review 
+Evaluasi penerimaan 
+pengguna terhadap 
+sistem manajemen 
+konferensi 
+TAM, EUCS, TTF Aplikasi Berbasis 
+Website 
+[9] Kuesioner Implementasi Sistem 
+Informasi Perpustakaan 
+Task Technology 
+Fit (TTF) 
+Aplikasi Berbasis 
+Website 
+[10] Survei Learning Management 
+System, Task 
+Technology 
+Fit,EndUser 
+Computing 
+System,Online 
+Learning 
+EUCS and Task 
+Technology Fit 
+(TTF) 
+Aplikasi Berbasis 
+Website 
+[11] Kuesioner Kesuksesan 
+penggunaan Sistem 
+Informasi Akademik  
+UTAUT, 
+DeLone&McLean, 
+Task Technologi 
+Fit (TTF) 
+Aplikasi Berbasis 
+Website 
+[12] Observasi, 
+Wawancara, 
+Kuesioner 
+Evaluasi sistem 
+informasi akademik 
+Task Tecnology 
+Fit (TTF) 
+Aplikasi Berbasis 
+Mobile
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+269 
+[13] Survei Analisis kepuasan 
+pengguna terhadap 
+aplikasi 
+End User 
+Computing 
+Satisfaction 
+(EUCS) 
+Aplikasi Berbasis 
+Mobile 
+[14] Observasi dan 
+Kuesioner 
+Analisis kepuasan 
+pengguna terhadap 
+sistem 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Website 
+[15] Wawancara dan 
+Observasi 
+Evaluasi dan analisis 
+sistem informasi  
+Task Technology 
+Fit (TTF) 
+Aplikasi Berbasis 
+Mobile 
+[16] Kuesioner Analisis sistem 
+informasi pemerintahan 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+[17] Kuesioner Analisis aplikasi  
+informasi 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+[18] Kuesioner Penerimaan pengguna 
+terhadap Sistem 
+Informasi 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+[19] Survei Analisis penerimaan 
+teknologi informasi 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Website 
+[20] Kuesioner Analisis penerimaan 
+teknologi 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Website 
+[21] Kuesioner Analisis penerimaan 
+sistem informasi 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+[22] Kuesioner Teknologi informasi 
+dan perilaku pengguna 
+Task Technology 
+Fit (TTF) 
+Aplikasi Berbasis 
+Mobile 
+[23] Kuesioner dan 
+Observasi 
+Analisis penerimaan 
+pengguna terhadap 
+aplikasi Mobile 
+Technology 
+Acceptance Model 
+(TAM) dan 
+DeLone&McLean 
+(D&M) 
+Aplikasi Berbasis 
+Mobile 
+[24] Kuesioner Penggunaan teknologi 
+dalam pendidikan 
+tinggi melalui e-
+learning 
+Task Technology 
+Fit (TTF) 
+Aplikasi Berbasis 
+Website 
+[25] Kuesioner Penerimaan pengguna 
+terhadap aplikasi 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+[26] Kuesioner Penerimaan aplikasi 
+mobile 
+Unified Theory of 
+Acceptance and 
+Use of Technology 
+(UTAUT) 
+Aplikasi Berbasis 
+Mobile 
+[27] Kuesioner Penerimaan pengguna 
+terhadap platform e-
+learning 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+[28] Kuesioner  Penerimaan dan adopsi 
+teknologi kesehatan 
+oleh profesional medis. 
+Unified Theory of 
+Acceptance and 
+Use of Technology 
+(UTAUT) 
+Aplikasi Berbasis 
+Mobile 
+[29] Survei 
+ 
+ 
+Penerimaan platform 
+cloud Internet of 
+Things (IoT) 
+UTAUT  
+dan TAM 
+Aplikasi Berbasis 
+Mobile 
+[30] Kuesioner Penggunaan Sistem 
+Manajemen Dokumen 
+Unified Theory of 
+Acceptance and 
+Aplikasi Berbasis 
+Mobile
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+270 
+Elektronik (EDMS) Use of Technology 
+(UTAUT) 
+[31] Kuesioner Analisis tingkat 
+penggunaan aktual 
+teknologi Sistem 
+Pemosisi Global (GPS) 
+Technology 
+Acceptance Model 
+(TAM) 
+Aplikasi Berbasis 
+Mobile 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Gambar 1. Grafik Penggunaan Media Dalam Pemanfaatan Sistem Informasi pada Tahun 2019-
+2024 
+ 
+ Berdasarkan tabel 3 di atas, penggunaan media / platform  sistem informasi yang paling 
+populer adalah pada aplikasi berbasis mobile. Aplikasi Sistem Informasi adalah perangkat lunak 
+yang dirancang untuk membantu pengguna dalam mengelola dan memproses informasi dalam 
+suatu organisasi atau bidang tertentu. Perbadingan penggunaan media dalam implementasi 
+sistem informasi persentasenya dirinci seperti yang ditunjukkan pada Gambar 1. Aplikasi 
+berbasis mobile merupakan media terpopuler selama 2019-2024 (sedang berjalan).
+Aplikasi 
+Berbasis 
+Mobile
+73%
+Aplikasi 
+Berbasis 
+[CATEGORY 
+NAME]
+[PERCENTAG
+E]
+MEDIA
+Aplikasi Website
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+271 
+ 
+Tabel 4. Kombinasi Metode Untuk Penelitian Analisis Implementasi Sistem Informasi Tahun 
+2019-2024 
+PENELITIAN  METODE A B C D E F 
+[2]     ✔  
+[3]    ✔   
+[4]  ✔     
+[5]      ✔ 
+[6] ✔      
+[7] ✔      
+[8] ✔ ✔ ✔    
+[9]  ✔     
+[10]  ✔ ✔    
+[11]  ✔  ✔ ✔  
+[12]  ✔     
+[13]   ✔    
+[14] ✔      
+[15]  ✔     
+[16] ✔      
+[17] ✔      
+[18] ✔      
+[19] ✔      
+[20] ✔      
+[21] ✔      
+[22]  ✔     
+[23] ✔   ✔   
+[24] ✔    ✔  
+[25] ✔      
+[26]     ✔  
+[27] ✔      
+[28]  ✔     
+[29]     ✔  
+[30]     ✔  
+[31] ✔      
+ 
+Berdasarkan Tabel 4 di atas, penjelasannya Adalah A: Task Acceptance Model (TAM) ; 
+B: Task Technology Fit (TTF); C: End User Computing Satisfaction (EUCS); D: Delone And 
+Mclean (D&M); E: Unified Theory Of Acceptance And Use Of Technology (UTAUT); 
+F:Sequential Evaluation Method (SEM). Kesimpulan Dari Tabel 4 ditunjukkan pada Gambar 2.
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+272 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Gambar 2. Penggunaan Metode Analisis Sistem Informasi 
+ 
+Penelitian ini menunjukkan metode analisis yang paling banyak digunakan untuk 
+menganalisis implementasi sistem informasi dari tahun 2019 sampai 2024 (sedang berlangsung) 
+adalah Metode Task Acceptance Model (TAM). Persentasenya dirinci seperti yang ditunjukkan 
+pada Diagram 2, Task Acceptance Model (TAM)  menjadi metode terpopuler selama 2019-2024 
+(sedang berjalan). 
+Banyak model evaluasi yang dapat digunakan untuk mengevaluasi tingkat penerimaan 
+pengguna terhadap suatu sistem informasi. Tidak ada model yang sempurna, semua metode 
+bergantung pada subjek, objek, dan faktor lainnya. Task Acceptance Model (TAM)  adalah model 
+yang kuat dan populer. Task Acceptance Model (TAM)  berfokus pada faktor yang paling 
+penting, yaitu Persepsi Kegunaan (Perceived Usefulness)  dan Persepsi Kemudahan Penggunaan 
+(Perceived Ease of Use) . End User Computing Satisfaction (EUCS)  menjadi metode yang valid 
+digunakan untuk mengetahui kepuasan pengguna terhadap sistem informasi. Task Technology 
+Fit (TTF)  juga merupakan model yang baik untuk mengevaluasi tingkat penerimaan pengguna. 
+Namun, hal ini dapat bervariasi tergantung pada kemampuan seorang individu. Hasil dari 
+penelitian ini adalah Task Acceptance Model (TAM)  merupakan model terbaik untuk 
+menganalisis implementasi sistem informasi dan dapat digunakan sebagai model utama dalam 
+analisis implementasi sistem informasi. 
+ 
+ 
+4.  KESIMPULAN DAN SARAN 
+ 
+Hasil penelitian ini dapat menjadi referensi untuk penelitian selanjutnya mengenai 
+analisis sistem informasi serta dapat mengidentifikasi media / Platform dan metode yang tepat 
+untuk menganalisis dan evaluasi sistem informasi. Aplikasi berbasis mobile merupakan media 
+yang paling sering digunakan dalam pemanfaatan sistem informasi. Beberapa metode telah 
+dikembangkan untuk menganalisis sistem informasi. Metode analisis sistem informasi yang 
+paling populer menurut penelitian ini adalah model Task Acceptance Model (TAM) . Dengan 
+efektivitas dan keakuratannya Task Acceptance Model (TAM)  menjadi sangat berguna untuk 
+digunakan dalam klasifikasi data berdimensi tinggi. 
+Keterbatasan dari penelitian ini adalah metode studi literatur yang dilakukan pada jurnal 
+antara tahun 2019 sampai dengan tahun 2024 (sedang berjalan), sehingga pada penelitian 
+selanjutnya peneliti dapat menambahkan durasi untuk meningkatkan akurasi dan kualitas serta 
+menguraikan beberapa metode untuk digabungkan agar mendapatkan penelitian yang lebih kuat 
+dan bermanfaat. 
+  
+TAM
+TTF
+EUCS
+D&M
+UTAUT
+SEM
+0% 5% 10% 15% 20% 25% 30% 35% 40% 45%
+METODE ANALISIS SISTEM INFORMASI
+PERSENTASE PENGGUNAAN METODE ANALISIS
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+273 
+DAFTAR PUSTAKA 
+ 
+[1] A. Prilatama and Sopiah, “Keselamatan Kerja: Systematic Literature Review (Slr) dan 
+Analisa Bibliometrik,” Transekonomika Akuntansi, Bisnis Dan Keuang. , Vol. 3, No. 1, 
+pp. 12–22, 2022, doi: 10.55047/transekonomika.v3i1.330. 
+ 
+[2] J. E. Raffaghelli, M. E. Rodríguez, A. E. Guerrero-Roldán, and D. Bañeres, “Applying 
+the UTAUT Model to Explain The Students’ Acceptance of An Early Warning System in 
+Higher Education,”  Comput. Educ. , Vol. 182, No. February, 2022, doi: 
+10.1016/j.compedu.2022.104468. 
+ 
+[3] W. A. Hammood, R. A. Arshah, S. M. Asmara, H. Al Halbusi, O. A. Hammood, and S. 
+Al Abri, “A Systematic Review on Flood Early Warning and Response System (FEWRS): 
+A Deep Review and Analysis,”  Sustain., Vol. 13, No. 1, pp. 1–24, 2021, doi: 
+10.3390/su13010440. 
+ 
+[4] L. P. Wanti, H. F. M. Insan, and N. W. A. Prasetya, “End User Satisfaction for Location 
+Health Service Application with Analysis of Task Technology Fit,”  Lontar Komput.  J. 
+Ilm. Teknol. Inf. , Vol. 11, No. 2, p. 76, 2020, doi: 10.24843/lkjiti.2020.v11.i02.p02. 
+ 
+[5] J. Y. Park, S. R. Lee, Y. T. Kim, S. Kang, and D. H. Lee, “A Regional-Scale Landslide 
+Early Warning System Based on The Sequential Evaluation Method: Development and 
+Performance Analysis,” Appl. Sci. , Vol. 10, No. 17, 2020, doi: 10.3390/APP10175788. 
+ 
+[6] I. P. Julianto and I. N. P. Yasa , “The Analysis of Technology Acceptance Model (TAM) 
+on The Use of Accounting Information System,”  Vol. 69, No. Teams 2018, pp. 276–280, 
+2019, doi: 10.2991/teams-18.2019.48. 
+ 
+[7] A. Sani, A. Budiyantara, R. Khair, and S. Aisyah , “Assessment Effectiveness Analysis 
+System Using G-Form With Tam Method At Sd Galatia3 Jakarta Barat,”  J. Ris. Inform. , 
+Vol. 4, No. 4, pp. 421–428, 2022, doi: 10.34288/jri.v4i4.439. 
+ 
+[8] R. Anggara, C. W. Budiyanto, and P. Hatta, “Comparison Between TAM, EUCS, TTF 
+Analysis to Evaluate User Acceptance for Conference Management System,”  AIP Conf. 
+Proc. , Vol. 2194, No. 1, 2019, doi: 10.1063/1.5139737. 
+ 
+[9] I. Laeni, Nurfaizah, and A. D. Pritama, “Metode Task Technology Fit pada Penilian 
+Tingkat Kepuasan Pengguna Sistem Informasi Perpustakaan,”  J. Inform. Komputer, 
+Bisnis dan Manaj. , Vol. 22, No. 1, pp. 31–39, 2024, doi: 10.61805/fahma.v22i1.108. 
+ 
+[10] Y. Shintya and R. Darmadi, “Analysis of Satisfaction and Usefulness of Learning 
+Management System (LMS) Using Eucs and Ttf Methods,”  Vol. 9, No. 2, pp. 113–122, 
+2023. 
+ 
+[11] Asep Hilmi Mutakin, “Analisis Kesuksesan Penggunaan Sistem Informasi Akademik 
+Menggunakan Unified Theory of Acceptance and Use of The Technology 
+Delone&Mclean dan Task Technology Fit (Studi Kasus: Sekolah Tinggi Teknologi 
+Mandala)”. 
+ 
+[12] D. Kardha et al. , “Evaluasi Kinerja & Analisa Sistem Informasi Akademik 
+Menggunakan Model Task Technology Fit,”  Vol. 10, No. 2, pp. 626–637, 2023.
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+274 
+[13] Achmad Nurul Mujahidin, “Analysis of The Implementation of The Sisrute Application 
+(Integrated Referral Information System) Using The end User Computing Satisfaction 
+(EUCS) Method in Lamongan District Health Facilities”.  
+ 
+[14] F. W. Dewati, A. D. Setiawan, Y. Z. Arief, S. Wilyanti, A. Jaenul, and A. Pangestu, 
+“Analisis Kepuasan Pelanggan Terhadap Layanan Aplikasi Sistem Informasi PTSP 
+Online pada Bmkg Pusat Menggunakan Technology Acceptance Model (TAM),”  J. 
+Pendidik. Sains dan Komput. , Vol. 3, No. 02, pp. 161–170, 2023, doi: 
+10.47709/jpsk.v3i02.2934. 
+ 
+[15] Icha Melia Afianty, Nur Maimun, and Liva Maita, “Evaluasi Implementasi Sistem 
+Informasi Manajemen Rumah Sakit (Simrs) Dengan Metode Task Technology Fit (Ttf)  
+Di Rumah Sakit Ibu dan Anak Annisa Pekanbaru Tahun 2021,”  J. Rekam Medis 
+(Medical Rec. Journal) , Vol. 02, pp. 1–14, 2021. 
+ 
+[16] M. Odi and E. Suryani, “Acceptance Analysis of The East Java Province E-Procurement 
+System Using TAM Method,”  IPTEK J. Technol. Sci. , Vol. 31, No. 2, p. 127, 2020, doi: 
+10.12962/j20882033.v31i2.5641. 
+ 
+[17] F. W. Hutomo, “Technology Acceptance Model (TAM) Methodology System Analysis On 
+Mobile Banking Users,”  J. Earth Kingdom , Vol. 1, No. 1, 2023, doi: 
+10.61511/jek.v1i1.2023.32. 
+ 
+[18] S. M. Mulyono, W. A. Syafei, and R. Kusumaningrum, “Partial Least Square Algorithm 
+(PLS) with Technology Acceptance Model (TAM) in User Analysis of Public Health 
+Center Management Information System (SIMPUS) Applications,”  Sci. J. Informatics , 
+Vol. 10, No. 2, pp. 199–204, 2023, doi: 10.15294/sji.v10i2.44148. 
+ 
+[19] A. Christiani and A. Karlinda, “Analisis Penerimaan Mahasiswa Uph Terhadap Uph 
+Moodle Learning Management System Menggunakan Metode Tam,”  J. Ilm. Tek. Ind. , 
+Vol. 11, No. 2, pp. 116–127, 2023, doi: 10.24912/jitiuntar.v11i2.22664. 
+ 
+[20] G. G. Fitriadi Nurdin, Teguh Nur Santoso , “Analisis Penerimaan Learning Management 
+System di Perguruan Tinggi Menggunakan Technology Acceptance Model (TAM)”. 
+ 
+[21] Y. Yogi, D. Yudha, and R. Sulistiyowati, “Analisis Penerimaan Sistem Informasi Famos 
+(Facility Manajemen Operational System) Dengan Menggunakan Metode Technology 
+Acceptance Model (Tam) Studi Kasus PT Dana Purna Investama Cabang BCA Wisma 
+Asia 1,”  J. Inform. dan Komputasi Media Bahasan, Anal. dan Apl. , Vol. 15, No. 02, pp. 
+94–98, 2021, doi: 10.56956/jiki.v15i02.92. 
+ 
+[22] I. Khalil and Suharjito, “Analysis of Factors That Affect The Re-Use of Carsharing 
+Mobile Application,”  Proc. 2019 Int. Conf. Inf. Manag. Technol. ICIMTech 2019 , pp. 
+18–23, 2019, doi: 10.1109/ICIMTech.2019.8843791. 
+ 
+[23] N. Aeni Hidayah, N. Hasanati, R. Novela Putri, K. Fiqry Musa, Z. Nihayah, and A. 
+Muin, “Analysis Using the Technology Acceptance Model (TAM) and DeLone McLean 
+Information System (DM IS) Success Model of AIS Mobile User Acceptance,” 2020 8th 
+Int. Conf. Cyber IT Serv. Manag. CITSM 2020 , 2020, doi: 
+10.1109/CITSM50537.2020.9268859
+
+JTSI, Vol. 5, No. 1, April 2024: 264-275  
+ 
+275 
+[24] A. Robles-gómez and S. Member, “Analyzing the Users ’ Acceptance of an IoT Cloud 
+Platform Using the UTAUT / TAM Model,”  Vol. 9, 2021, doi: 
+10.1109/ACCESS.2021.3125497. 
+ 
+[25] Natalia, S. Bianca, and I. A. Pradipta, “Analysis User Acceptance of Wonderful 
+Indonesia Application Using Technology Acceptance Model (Case Study: Indonesian 
+Ministry of Tourism),” Proc. 2019 Int. Conf. Inf. Manag. Technol. ICIMTech 2019 , pp. 
+234–238, 2019, doi: 10.1109/ICIMTech.2019.8843785. 
+ 
+[26] R. M. Hernandez and A. A. Hernandez , “Acceptance Analysis of Mobile Application for 
+Nile Tilapia Classification using Unified Theory of Acceptance and use of Technology,”  
+Proc. - 2020 16th IEEE Int. Colloq. Signal Process. its Appl. CSPA 2020 , No. April, pp. 
+266–271, 2020, doi: 10.1109/CSPA48992.2020.9068727. 
+ 
+[27] S. R. Natasia, Y. T. Wiranti, and A. Parastika, “Acceptance Analysis of NUADU As E-
+Learning Platform Using The Technology Acceptance Model (TAM) Approach,”  
+Procedia Comput. Sci. , Vol. 197, No. 2021, pp. 512–520, 2021, doi: 
+10.1016/j.procs.2021.12.168. 
+ 
+[28] I. Y. Alyoussef, “Acceptance of E-Learning In Higher Education: The Role of Task-
+Technology Fit With The Information Systems Success Model,”  Heliyon , Vol. 9, No. 3, 
+p. e13751, 2023, doi: 10.1016/j.heliyon.2023.e13751. 
+ 
+[29] A. Ayaz and M. Yanartas, “Computers in Human Behavior Reports An Analysis On The 
+Uni Fi Ed Theory of Acceptance and Use of technology theory (UTAUT):  Acceptance of 
+Electronic Document Management System (EDMS),” Vol. 2, No. March, 2020, doi: 
+10.1016/j.chbr.2020.100032. 
+ 
+[30] Y. Joon, J. Hee, G. Major, and N. Fotso, “Journal of Open Innovation  : Technology , 
+Market, and Complexity Medical Professionals’ Adoption of AI-Based Medical Devices  : 
+UTAUT Model with Trust Mediation,”  J. Open Innov. Technol. Mark. Complex. , Vol. 
+10, No. 1, p. 100220, 2024, doi: 10.1016/j.joitmc.2024.100220. 
+ 
+[31] T. J. Habibie, R. Yasirandi, D. Oktaria, T. J. Habibie, R. Yasirandi, and D. Oktaria, 
+“Science Direct Science Direct The analysis of Pangandaran  fisherman ’ sisherman ’ s 
+Actual Actual Usage Level of The Analysis of Pangandaran Usage Level of GPS GPS 
+Based On Model Based on TAM Model,”  Procedia Comput. Sci. , Vol. 197, No. 2021, 
+pp. 34–41, 2022, doi: 10.1016/j.procs.2021.12.115

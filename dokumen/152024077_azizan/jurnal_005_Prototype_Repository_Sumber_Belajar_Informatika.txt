@@ -1,0 +1,7 @@
+Judul: Prototype Repository Sumber Belajar Informatika
+Penulis: Muhamad Afif Effindi, Laili Cahyani, Saffana Assani’, Taufiqur Rohman
+Publikasi: Jurnal Ilmiah Edutic: Pendidikan dan Informatika (2025)
+Tautan: https://doi.org/10.21107/edutic.v12i1.30411
+
+Abstrak:
+Mata pelajaran Informatika dikatakan sebagai ganti dari mata pelajaran Teknologi Informasi dan Komunikasi (TIK) yang sebelumnya sudah dihapus keberadaannya dalam Kurikulum 2013. Meski demikian, mata pelajaran Informatika secara mendasar tidak sama dengan mata pelajaran Teknologi Informasi dan Komunikasi (TIK). Hal ini dikarenakan Teknologi Informasi dan Komunikasi merupakan salah satu bagian dari bahasan di dalam mata pelajaran Informatika . Di tahun pertama penyelenggaraannya, mata pelajaran Informatika tidak diselenggarakan oleh seluruh sekolah di Indonesia. Penelitian ini menyampaikan tahapan hasil analisis dan identifikasi kebutuhan prototype repository bagi portal berbagi sumber belajar mata pelajaran Informatika; serta mengembangkan prototype repository sumber belajar Informatika.

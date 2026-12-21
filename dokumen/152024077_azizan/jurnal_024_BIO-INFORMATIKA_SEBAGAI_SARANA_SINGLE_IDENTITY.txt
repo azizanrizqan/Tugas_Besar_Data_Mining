@@ -1,0 +1,7 @@
+Judul: BIO-INFORMATIKA SEBAGAI SARANA SINGLE IDENTITY
+Penulis: Agus Lestari, Ishaq Ishaq, Ayudia Ayudia, Budi Wibow
+Publikasi: Gunadarma University Repository (Gunadarma University) (2008)
+Tautan: https://openalex.org/W44775043
+
+Abstrak:
+Bio-Informatika merupakan kajian yang memadukan disiplin biologi molekul, matematika dan Teknologi Informasi. Ilmu ini di definisikan sebagai aplikasi dari alat Dengan adanya Single Identity, diharapkan dapat mengurangi masalah-masalah yang timbul akibat banyaknya identitas yang dimilikise seorang yang menuju pada kerancuan data, dimana satu kartu itu bisa mewakili semua identitas penduduk, kartu itu bisa digunakan sebagai KTP, SIM, Pasport, NPWP. Tentunya juga, bisa mengurangi biaya yang dikeluarkan untuk petugas administrasi di instansi masing-masing, karena pengambilan data hanya dilakukan satu kali saja.

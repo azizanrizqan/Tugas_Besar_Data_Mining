@@ -1,0 +1,1362 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistem Temu Balik Dokumen — Kelompok 2</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --sidebar-bg: #0f172a;
+      --sidebar-text: #e2e8f0;
+      --sidebar-muted: #94a3b8;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --success-bg: #ecfdf5;
+      --success-text: #065f46;
+      --warn-bg: #fffbeb;
+      --warn-text: #92400e;
+      --warn-border: #fde68a;
+      --err-bg: #fef2f2;
+      --err-text: #991b1b;
+      --err-border: #fecaca;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 290px minmax(0, 1fr);
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: var(--sidebar-bg);
+      color: var(--sidebar-text);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      letter-spacing: -0.01em;
+    }
+    .brand p {
+      margin: 4px 0 0;
+      font-size: 0.82rem;
+      color: var(--sidebar-muted);
+    }
+    .method-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.83rem;
+    }
+    .method-box div + div { margin-top: 4px; }
+    .sidebar hr {
+      border: none;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      margin: 4px 0;
+    }
+    .sidebar label.field-label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--sidebar-muted);
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+    .sidebar input[type="text"],
+    .sidebar select,
+    .sidebar input[type="number"] {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      font-size: 0.86rem;
+    }
+    .sidebar .field { margin-bottom: 12px; }
+    .ext-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      font-size: 0.85rem;
+    }
+    .ext-grid label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 5px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .slider-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--sidebar-muted);
+      margin-bottom: 2px;
+    }
+    .sidebar input[type="range"] {
+      width: 100%;
+      accent-color: #60a5fa;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border: 1px solid transparent;
+      border-radius: 7px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-outline:hover { background: #f8fafc; }
+    .btn-dark {
+      background: #1e293b;
+      color: #e2e8f0;
+      border-color: #334155;
+      width: 100%;
+    }
+    .btn-dark:hover { background: #334155; }
+    .btn-full { width: 100%; }
+
+    /* Main content */
+    .main {
+      padding: 24px 28px 40px;
+      max-width: 1360px;
+      width: 100%;
+    }
+    .page-header h2 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: -0.02em;
+    }
+    .page-header p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Alerts */
+    .alert {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      font-size: 0.92rem;
+    }
+    .alert-error { background: var(--err-bg); color: var(--err-text); border-color: var(--err-border); }
+    .alert-warning { background: var(--warn-bg); color: var(--warn-text); border-color: var(--warn-border); }
+    .alert-info { background: var(--accent-soft); color: #1e40af; border-color: #bfdbfe; }
+
+    /* KPI cards */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+    .metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 15px;
+    }
+    .metric-card .label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .metric-card .value {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-top: 2px;
+      word-break: break-word;
+    }
+    .metric-card .value-sm { font-size: 1.05rem; }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      background: transparent;
+      border: none;
+      border-bottom: 3px solid transparent;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+
+    /* Cards & Controls */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .card h3 { margin: 0 0 12px; font-size: 1.1rem; }
+    .card h4 { margin: 0 0 10px; font-size: 0.98rem; }
+
+    .inline-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: flex-end;
+      margin-bottom: 12px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1 1 280px;
+    }
+    .form-group-sm { flex: 0 0 160px; }
+    .form-group label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .control {
+      padding: 8px 11px;
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      font-size: 0.9rem;
+      background: #fff;
+      color: var(--text);
+      width: 100%;
+    }
+    .check-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      padding: 6px 0;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      max-height: 360px;
+      overflow-y: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .table-wrap.short { max-height: 280px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+    th, td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: #f8fafc;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      font-weight: 700;
+      color: #334155;
+      white-space: nowrap;
+    }
+    tbody tr:hover { background: #f8fafc; }
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: #e2e8f0;
+      color: #334155;
+    }
+    .badge-ok { background: var(--success-bg); color: var(--success-text); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-text); }
+    .badge-err { background: var(--err-bg); color: var(--err-text); }
+
+    /* Two columns */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    /* Text & Tokens */
+    .doc-text {
+      width: 100%;
+      min-height: 300px;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #f8fafc;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.84rem;
+      white-space: pre-wrap;
+      resize: vertical;
+      color: var(--text);
+    }
+    pre.code-box {
+      margin: 0;
+      padding: 12px;
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .token-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 6px;
+    }
+    .tok {
+      display: inline-block;
+      padding: 2px 7px;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.8rem;
+    }
+    .tok-muted {
+      background: #fef2f2;
+      border-color: #fecaca;
+      color: #991b1b;
+    }
+
+    /* Accordion */
+    details {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      background: var(--surface);
+    }
+    summary {
+      padding: 10px 14px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      background: #f8fafc;
+      border-radius: 8px;
+    }
+    details[open] summary {
+      border-bottom: 1px solid var(--border);
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+    .details-body { padding: 12px 14px; }
+
+    /* Bar chart (offline CSS + JS data-width) */
+    .bar-list { display: flex; flex-direction: column; gap: 7px; margin-top: 8px; }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 165px minmax(0, 1fr) 64px;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+    }
+    .bar-label {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: #334155;
+    }
+    .bar-track {
+      background: #e2e8f0;
+      height: 16px;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      border-radius: 4px;
+      transition: width 0.25s ease;
+    }
+    .bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+    /* Math formulas (tanpa CDN) */
+    .formula-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 8px 0;
+      font-family: "Cambria Math", Georgia, serif;
+      font-size: 0.98rem;
+      overflow-x: auto;
+    }
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 4px;
+      font-size: 0.9em;
+    }
+    .frac .num { border-bottom: 1px solid #334155; padding: 0 5px; }
+    .frac .den { padding: 0 5px; }
+    .term-calc {
+      border-bottom: 1px dashed var(--border);
+      padding: 8px 0;
+      font-size: 0.9rem;
+    }
+    .term-calc:last-child { border-bottom: none; }
+    .muted { color: var(--muted); font-size: 0.84rem; }
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .bar-row { grid-template-columns: 120px minmax(0, 1fr) 54px; }
+    }
+  </style>
+</head>
+<body>
+
+{% macro hidden_state(exclude=[]) %}
+  {% if 'tab' not in exclude %}
+    <input type="hidden" name="tab" value="{{ state.tab }}" class="js-tab-input">
+  {% endif %}
+  {% if 'filter_submitted' not in exclude %}
+    <input type="hidden" name="filter_submitted" value="1">
+  {% endif %}
+  {% if 'folder_path' not in exclude %}
+    <input type="hidden" name="folder_path" value="{{ state.folder_path }}">
+  {% endif %}
+  {% if 'folder' not in exclude %}
+    <input type="hidden" name="folder" value="{{ state.folder }}">
+  {% endif %}
+  {% if 'exts' not in exclude %}
+    {% for e in state.exts %}
+      <input type="hidden" name="exts" value="{{ e }}">
+    {% endfor %}
+  {% endif %}
+  {% if 'k1' not in exclude %}
+    <input type="hidden" name="k1" value="{{ state.k1 }}">
+  {% endif %}
+  {% if 'b' not in exclude %}
+    <input type="hidden" name="b" value="{{ state.b }}">
+  {% endif %}
+  {% if 'read_doc' not in exclude and state.read_doc %}
+    <input type="hidden" name="read_doc" value="{{ state.read_doc }}">
+  {% endif %}
+  {% if 'prep_doc' not in exclude and state.prep_doc %}
+    <input type="hidden" name="prep_doc" value="{{ state.prep_doc }}">
+  {% endif %}
+  {% if 'limit' not in exclude %}
+    <input type="hidden" name="limit" value="{{ state.limit }}">
+  {% endif %}
+  {% if 'stem_doc' not in exclude and state.stem_doc %}
+    <input type="hidden" name="stem_doc" value="{{ state.stem_doc }}">
+  {% endif %}
+  {% if 'only_changed' not in exclude and state.only_changed_flag %}
+    <input type="hidden" name="only_changed_flag" value="1">
+    {% if state.only_changed %}
+      <input type="hidden" name="only_changed" value="1">
+    {% endif %}
+  {% endif %}
+  {% if 'query' not in exclude %}
+    <input type="hidden" name="query" value="{{ state.query }}">
+  {% endif %}
+  {% if 'only_nonzero' not in exclude and state.only_nonzero %}
+    <input type="hidden" name="only_nonzero" value="1">
+  {% endif %}
+  {% if 'bm25_doc' not in exclude and state.bm25_doc %}
+    <input type="hidden" name="bm25_doc" value="{{ state.bm25_doc }}">
+  {% endif %}
+{% endmacro %}
+
+<div class="layout">
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="sidebar">
+    <div class="brand">
+      <h1>TBI Kelompok 2</h1>
+      <p>IFB-307 &bull; ITENAS Bandung</p>
+    </div>
+
+    <div class="method-box">
+      <div><strong>Stemming:</strong> Porter ID (Tala, 2003)</div>
+      <div><strong>Temu Balik:</strong> Okapi BM25</div>
+    </div>
+
+    <hr>
+
+    <form action="{{ url_for('index') }}" method="get">
+      {{ hidden_state(exclude=['folder_path', 'folder', 'exts', 'k1', 'b', 'filter_submitted']) }}
+      <input type="hidden" name="filter_submitted" value="1">
+
+      <div class="field">
+        <label class="field-label" for="folder_path">Path Folder Korpus</label>
+        <input id="folder_path" name="folder_path" type="text" value="{{ state.folder_path }}">
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="folder">Filter Subfolder (Anggota)</label>
+        <select id="folder" name="folder">
+          {% for sf in subfolders %}
+            <option value="{{ sf }}" {% if sf == state.folder %}selected{% endif %}>{{ sf }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="field">
+        <label class="field-label">Filter Ekstensi Dokumen</label>
+        <div class="ext-grid">
+          {% for e in all_exts %}
+            <label>
+              <input type="checkbox" name="exts" value="{{ e }}" {% if e in state.exts %}checked{% endif %}>
+              <span>{{ e }}</span>
+            </label>
+          {% endfor %}
+        </div>
+      </div>
+
+      <hr>
+
+      <div class="field">
+        <div class="slider-row">
+          <span>Parameter k1 (saturasi TF)</span>
+          <strong id="k1_out">{{ "%.1f"|format(state.k1) }}</strong>
+        </div>
+        <input type="range" name="k1" min="0.5" max="3.0" step="0.1" value="{{ state.k1 }}"
+               oninput="document.getElementById('k1_out').textContent = parseFloat(this.value).toFixed(1)">
+      </div>
+
+      <div class="field">
+        <div class="slider-row">
+          <span>Parameter b (panjang dok.)</span>
+          <strong id="b_out">{{ "%.2f"|format(state.b) }}</strong>
+        </div>
+        <input type="range" name="b" min="0.0" max="1.0" step="0.05" value="{{ state.b }}"
+               oninput="document.getElementById('b_out').textContent = parseFloat(this.value).toFixed(2)">
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-full">Terapkan Pengaturan</button>
+    </form>
+
+    <form action="{{ url_for('refresh_cache') }}" method="post">
+      {{ hidden_state() }}
+      <button type="submit" class="btn btn-dark">Indeks Ulang / Hapus Cache</button>
+    </form>
+  </aside>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main class="main">
+    <header class="page-header">
+      <h2>Sistem Temu Balik Dokumen Bahasa Indonesia</h2>
+      <p>Mendukung dokumen <code>.txt</code>, <code>.pdf</code>, <code>.docx</code>, dan <code>.doc</code> &bull; Porter Stemmer Bahasa Indonesia (Tala, 2003) &amp; Okapi BM25</p>
+    </header>
+
+    {% if notice %}
+      <div class="alert alert-{{ notice[0] }}">{{ notice[1] }}</div>
+    {% endif %}
+
+    {% if all_files %}
+      <section class="metrics">
+        <div class="metric-card">
+          <div class="label">Total File</div>
+          <div class="value">{{ all_files|length|num_id }}</div>
+        </div>
+        <div class="metric-card">
+          <div class="label">Berhasil Dibaca</div>
+          <div class="value">{{ docs|length|num_id }}</div>
+        </div>
+        <div class="metric-card">
+          <div class="label">Gagal / Kosong</div>
+          <div class="value">{{ failed_docs|length|num_id }}</div>
+        </div>
+        <div class="metric-card">
+          <div class="label">Total Kata Dasar</div>
+          <div class="value">{{ total_stems_corpus|num_id }}</div>
+        </div>
+        <div class="metric-card">
+          <div class="label">Rata-rata |D| (avgdl)</div>
+          <div class="value">{{ "%.1f"|format(avgdl_val) }}</div>
+        </div>
+      </section>
+    {% endif %}
+
+    <nav class="tabs" role="tablist">
+      <button type="button" class="tab-btn {% if state.tab == 'files' %}active{% endif %}" data-tab="files">Daftar File &amp; Baca Dokumen</button>
+      <button type="button" class="tab-btn {% if state.tab == 'prep' %}active{% endif %}" data-tab="prep">Preprocessing (4 Tahap)</button>
+      <button type="button" class="tab-btn {% if state.tab == 'stems' %}active{% endif %}" data-tab="stems">Kata Dasar &amp; Hasil Stemming</button>
+      <button type="button" class="tab-btn {% if state.tab == 'search' %}active{% endif %}" data-tab="search">Kemiripan Query (BM25)</button>
+      <button type="button" class="tab-btn {% if state.tab == 'info' %}active{% endif %}" data-tab="info">Info Metode &amp; Library</button>
+    </nav>
+
+    <!-- ---------- TAB 1: OUTPUT #1 & #2 ---------- -->
+    <section id="pane-files" class="tab-pane {% if state.tab == 'files' %}active{% endif %}">
+      <div class="card">
+        <h3>1. Daftar File pada Direktori Korpus</h3>
+        {% if all_files %}
+          <div class="metrics">
+            <div class="metric-card"><div class="label">.txt</div><div class="value">{{ ext_counts.get('.txt', 0) }}</div></div>
+            <div class="metric-card"><div class="label">.pdf</div><div class="value">{{ ext_counts.get('.pdf', 0) }}</div></div>
+            <div class="metric-card"><div class="label">.docx</div><div class="value">{{ ext_counts.get('.docx', 0) }}</div></div>
+            <div class="metric-card"><div class="label">.doc</div><div class="value">{{ ext_counts.get('.doc', 0) }}</div></div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Nama File</th>
+                  <th>Folder / Anggota</th>
+                  <th>Ekstensi</th>
+                  <th>Format Asli</th>
+                  <th>Ukuran (KB)</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for f in all_files %}
+                  <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ f.filename }}</td>
+                    <td>{{ f.folder }}</td>
+                    <td><code>{{ f.ext }}</code></td>
+                    <td>{{ f.actual_format }}</td>
+                    <td>{{ "%.2f"|format(f.size_kb) }}</td>
+                    <td>
+                      {% if f.status == 'OK' %}
+                        <span class="badge badge-ok">OK</span>
+                      {% elif f.status == 'Gagal' %}
+                        <span class="badge badge-err">{{ f.status }}</span>
+                      {% else %}
+                        <span class="badge badge-warn">{{ f.status }}</span>
+                      {% endif %}
+                    </td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+
+          {% if failed_docs %}
+            <details style="margin-top: 12px;">
+              <summary>Lihat {{ failed_docs|length }} file yang gagal / kosong dibaca</summary>
+              <div class="details-body">
+                <div class="table-wrap short">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>File</th>
+                        <th>Format Asli</th>
+                        <th>Status</th>
+                        <th>Keterangan Error</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {% for f in failed_docs %}
+                        <tr>
+                          <td>{{ f.rel_path }}</td>
+                          <td>{{ f.actual_format }}</td>
+                          <td>{{ f.status }}</td>
+                          <td>{{ f.error or '-' }}</td>
+                        </tr>
+                      {% endfor %}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </details>
+          {% endif %}
+        {% else %}
+          <p class="muted">Belum ada file korpus yang bisa ditampilkan.</p>
+        {% endif %}
+      </div>
+
+      <div class="card">
+        <h3>2. Membaca Satu Dokumen Tertentu</h3>
+        {% if docs and sel_read %}
+          <form action="{{ url_for('index') }}" method="get" class="inline-form">
+            {{ hidden_state(exclude=['read_doc']) }}
+            <div class="form-group">
+              <label for="read_doc">Pilih dokumen untuk dibaca isinya:</label>
+              <select id="read_doc" name="read_doc" class="control" onchange="this.form.submit()">
+                {% for d in docs %}
+                  <option value="{{ d.rel_path }}" {% if d.rel_path == sel_read.rel_path %}selected{% endif %}>{{ d.rel_path }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <button type="submit" class="btn btn-outline">Buka</button>
+          </form>
+
+          <div class="metrics">
+            <div class="metric-card">
+              <div class="label">Ekstensi / Format Asli</div>
+              <div class="value value-sm">{{ sel_read.ext }} ({{ sel_read.actual_format }})</div>
+            </div>
+            <div class="metric-card">
+              <div class="label">Ukuran</div>
+              <div class="value value-sm">{{ "%.2f"|format(sel_read.size_kb) }} KB</div>
+            </div>
+            <div class="metric-card">
+              <div class="label">Jumlah Karakter</div>
+              <div class="value value-sm">{{ sel_read.text|length|num_id }}</div>
+            </div>
+            <div class="metric-card">
+              <div class="label">Jumlah Kata Awal</div>
+              <div class="value value-sm">{{ sel_read.prep.total_tokens|num_id }}</div>
+            </div>
+          </div>
+
+          <textarea class="doc-text" readonly>{{ sel_read.text }}</textarea>
+        {% else %}
+          <p class="muted">Tidak ada dokumen berisi teks yang bisa ditampilkan.</p>
+        {% endif %}
+      </div>
+    </section>
+
+    <!-- ---------- TAB 2: OUTPUT #3 ---------- -->
+    <section id="pane-prep" class="tab-pane {% if state.tab == 'prep' %}active{% endif %}">
+      <div class="card">
+        <h3>Proses Preprocessing Dokumen (Case Folding &rarr; Tokenizing &rarr; Filtering &rarr; Stemming)</h3>
+        {% if docs and sel_prep %}
+          {% set prep = sel_prep.prep %}
+          <form action="{{ url_for('index') }}" method="get" class="inline-form">
+            {{ hidden_state(exclude=['prep_doc', 'limit']) }}
+            <div class="form-group">
+              <label for="prep_doc">Pilih dokumen:</label>
+              <select id="prep_doc" name="prep_doc" class="control" onchange="this.form.submit()">
+                {% for d in docs %}
+                  <option value="{{ d.rel_path }}" {% if d.rel_path == sel_prep.rel_path %}selected{% endif %}>{{ d.rel_path }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="form-group form-group-sm">
+              <label for="limit">Batas pratinjau token:</label>
+              <select id="limit" name="limit" class="control" onchange="this.form.submit()">
+                {% for opt in [50, 150, 300, 500, 1000] %}
+                  <option value="{{ opt }}" {% if state.limit == opt %}selected{% endif %}>{{ opt }} token</option>
+                {% endfor %}
+              </select>
+            </div>
+            <button type="submit" class="btn btn-outline">Tampilkan</button>
+          </form>
+
+          <div class="metrics">
+            <div class="metric-card"><div class="label">Token Awal</div><div class="value">{{ prep.total_tokens|num_id }}</div></div>
+            <div class="metric-card"><div class="label">Stopword / Dibuang</div><div class="value">{{ prep.total_removed|num_id }}</div></div>
+            <div class="metric-card"><div class="label">Kata Dasar Total</div><div class="value">{{ prep.total_stemmed|num_id }}</div></div>
+            <div class="metric-card"><div class="label">Kata Dasar Unik</div><div class="value">{{ prep.unique_stems|num_id }}</div></div>
+          </div>
+
+          <details open>
+            <summary>1. Case Folding (Huruf Kecil)</summary>
+            <div class="details-body">
+              <pre class="code-box">{{ prep.case_folding[:2500] }}{% if prep.case_folding|length > 2500 %} ...{% endif %}</pre>
+            </div>
+          </details>
+
+          <details open>
+            <summary>2. Tokenizing (Pemecahan Kata Alfabet)</summary>
+            <div class="details-body">
+              <div class="token-cloud">
+                {% for t in prep.tokens[:state.limit] %}
+                  <span class="tok">{{ t }}</span>
+                {% endfor %}
+              </div>
+              {% if prep.tokens|length > state.limit %}
+                <p class="muted" style="margin: 8px 0 0;">Menampilkan {{ state.limit }} dari {{ prep.tokens|length|num_id }} token.</p>
+              {% endif %}
+            </div>
+          </details>
+
+          <details open>
+            <summary>3. Filtering (Pembuangan Stopword &amp; Token &lt; 2 Huruf)</summary>
+            <div class="details-body">
+              <p style="margin: 0 0 4px;"><strong>Token lolos filter:</strong></p>
+              <div class="token-cloud">
+                {% for t in prep.filtered_tokens[:state.limit] %}
+                  <span class="tok">{{ t }}</span>
+                {% endfor %}
+              </div>
+              <p style="margin: 12px 0 4px;"><strong>Contoh token dibuang ({{ prep.removed_tokens|length|num_id }} total):</strong></p>
+              <div class="token-cloud">
+                {% for w, cnt in removed_top40 %}
+                  <span class="tok tok-muted">{{ w }} ({{ cnt }})</span>
+                {% endfor %}
+              </div>
+            </div>
+          </details>
+
+          <details open>
+            <summary>4. Stemming (Porter Bahasa Indonesia &mdash; Tala, 2003)</summary>
+            <div class="details-body">
+              <div class="token-cloud">
+                {% for t in prep.stemmed_tokens[:state.limit] %}
+                  <span class="tok">{{ t }}</span>
+                {% endfor %}
+              </div>
+              {% if prep.stemmed_tokens|length > state.limit %}
+                <p class="muted" style="margin: 8px 0 0;">Menampilkan {{ state.limit }} dari {{ prep.stemmed_tokens|length|num_id }} kata dasar.</p>
+              {% endif %}
+            </div>
+          </details>
+        {% else %}
+          <p class="muted">Belum ada dokumen yang dapat diproses.</p>
+        {% endif %}
+      </div>
+    </section>
+
+    <!-- ---------- TAB 3: OUTPUT #4 & #5 ---------- -->
+    <section id="pane-stems" class="tab-pane {% if state.tab == 'stems' %}active{% endif %}">
+      <div class="card">
+        <h3>Kata Dasar, Jumlah Kata Dasar, dan Hasil Stemming</h3>
+        {% if docs and sel_stem %}
+          <form action="{{ url_for('index') }}" method="get" class="inline-form">
+            {{ hidden_state(exclude=['stem_doc', 'only_changed']) }}
+            <input type="hidden" name="only_changed_flag" value="1">
+            <div class="form-group">
+              <label for="stem_doc">Pilih dokumen untuk rincian kata dasar &amp; hasil stemming:</label>
+              <select id="stem_doc" name="stem_doc" class="control" onchange="this.form.submit()">
+                {% for d in docs %}
+                  <option value="{{ d.rel_path }}" {% if d.rel_path == sel_stem.rel_path %}selected{% endif %}>{{ d.rel_path }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <label class="check-inline">
+              <input type="checkbox" name="only_changed" value="1" {% if state.only_changed %}checked{% endif %} onchange="this.form.submit()">
+              <span>Hanya kata yang berubah</span>
+            </label>
+            <button type="submit" class="btn btn-outline">Terapkan</button>
+          </form>
+
+          <div class="metrics">
+            <div class="metric-card"><div class="label">Total Kata Dasar</div><div class="value">{{ sel_stem.prep.total_stemmed|num_id }}</div></div>
+            <div class="metric-card"><div class="label">Kata Dasar Unik</div><div class="value">{{ sel_stem.prep.unique_stems|num_id }}</div></div>
+            <div class="metric-card"><div class="label">Token Mengalami Stemming</div><div class="value">{{ changed_count|num_id }}</div></div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <h4>Frekuensi Kata Dasar (Dokumen Terpilih)</h4>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Kata Dasar</th>
+                      <th>Jumlah</th>
+                      <th>Persentase (%)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {% for r in stem_freq_rows %}
+                      <tr>
+                        <td><code>{{ r.word }}</code></td>
+                        <td>{{ r.count }}</td>
+                        <td>{{ "%.2f"|format(r.pct) }}%</td>
+                      </tr>
+                    {% endfor %}
+                  </tbody>
+                </table>
+              </div>
+              <div class="actions-row">
+                <a class="btn btn-outline" href="{{ dl_kata_dasar_url }}">Unduh CSV Kata Dasar Dokumen Ini</a>
+              </div>
+            </div>
+
+            <div>
+              <h4>Hasil Transformasi Stemming</h4>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Kata Sebelum</th>
+                      <th>Kata Dasar</th>
+                      <th>Status</th>
+                      <th>Aturan</th>
+                      <th>Frek.</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {% for r in stem_map_rows %}
+                      <tr>
+                        <td>{{ r.kata_sebelum }}</td>
+                        <td><code>{{ r.kata_dasar }}</code></td>
+                        <td>
+                          {% if r.status == 'Berubah' %}
+                            <span class="badge badge-ok">Berubah</span>
+                          {% else %}
+                            <span class="badge">Tetap</span>
+                          {% endif %}
+                        </td>
+                        <td>{{ r.aturan_stemming }}</td>
+                        <td>{{ r.frekuensi }}</td>
+                      </tr>
+                    {% else %}
+                      <tr><td colspan="5" class="muted">Tidak ada kata yang berubah pada filter ini.</td></tr>
+                    {% endfor %}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          {% if stem_top15 %}
+            <div style="margin-top: 18px;">
+              <h4>Top 15 Kata Dasar (Dokumen Terpilih)</h4>
+              <div class="bar-list">
+                {% for b in stem_top15 %}
+                  <div class="bar-row">
+                    <div class="bar-label" title="{{ b.word }}">{{ b.word }}</div>
+                    <div class="bar-track"><div class="bar-fill" data-width="{{ b.width }}"></div></div>
+                    <div class="bar-val">{{ b.count }}</div>
+                  </div>
+                {% endfor %}
+              </div>
+            </div>
+          {% endif %}
+        {% else %}
+          <p class="muted">Belum ada dokumen yang dapat dianalisis.</p>
+        {% endif %}
+      </div>
+
+      {% if corpus_summary_rows %}
+        <div class="card">
+          <h3>Ringkasan Kata Dasar di Setiap Dokumen (Seluruh Folder)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Nama File</th>
+                  <th>Folder</th>
+                  <th>Ekstensi</th>
+                  <th>Total Kata Dasar</th>
+                  <th>Kata Dasar Unik</th>
+                  <th>5 Kata Dasar Teratas</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for r in corpus_summary_rows %}
+                  <tr>
+                    <td>{{ r.no }}</td>
+                    <td>{{ r.filename }}</td>
+                    <td>{{ r.folder }}</td>
+                    <td><code>{{ r.ext }}</code></td>
+                    <td>{{ r.total_stems|num_id }}</td>
+                    <td>{{ r.unique_stems|num_id }}</td>
+                    <td>{{ r.top5 }}</td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+          <div class="actions-row">
+            <a class="btn btn-outline" href="{{ dl_ringkasan_url }}">Unduh CSV Ringkasan Korpus</a>
+          </div>
+        </div>
+      {% endif %}
+    </section>
+
+    <!-- ---------- TAB 4: OUTPUT #6 ---------- -->
+    <section id="pane-search" class="tab-pane {% if state.tab == 'search' %}active{% endif %}">
+      <div class="card">
+        <h3>Perhitungan Kemiripan Query dengan Setiap Dokumen (Okapi BM25)</h3>
+        {% if docs %}
+          <form action="{{ url_for('index') }}" method="get" class="inline-form">
+            {{ hidden_state(exclude=['query', 'only_nonzero', 'bm25_doc']) }}
+            <div class="form-group">
+              <label for="query">Masukkan kata kunci pencarian (query):</label>
+              <input id="query" name="query" type="text" class="control"
+                     value="{{ state.query }}" placeholder="Contoh: kecerdasan buatan jaringan saraf">
+            </div>
+            <label class="check-inline">
+              <input type="checkbox" name="only_nonzero" value="1" {% if state.only_nonzero %}checked{% endif %}>
+              <span>Hanya skor &gt; 0</span>
+            </label>
+            <button type="submit" class="btn btn-primary">Hitung Kemiripan</button>
+          </form>
+
+          {% if query_prep %}
+            <div class="metrics">
+              <div class="metric-card">
+                <div class="label">Case Folding</div>
+                <div class="value value-sm">{{ query_prep.case_folding or '-' }}</div>
+              </div>
+              <div class="metric-card">
+                <div class="label">Tokenizing</div>
+                <div class="value value-sm">{{ query_prep.tokens|join(', ') or '-' }}</div>
+              </div>
+              <div class="metric-card">
+                <div class="label">Filtering</div>
+                <div class="value value-sm">{{ query_prep.filtered_tokens|join(', ') or '-' }}</div>
+              </div>
+              <div class="metric-card">
+                <div class="label">Stemming</div>
+                <div class="value value-sm">{{ query_prep.stemmed_tokens|join(', ') or '-' }}</div>
+              </div>
+            </div>
+          {% endif %}
+
+          {% if not query_prep or not query_prep.stemmed_tokens %}
+            <div class="alert alert-warning">Query kosong setelah filtering stopword. Masukkan kata kunci lain.</div>
+          {% elif bm25_output %}
+            {% set stats = bm25_output.corpus_stats %}
+            <h4 style="margin-top: 14px;">Statistik Korpus &amp; Nilai IDF Query Term</h4>
+            <div class="metrics">
+              <div class="metric-card"><div class="label">Jumlah Dokumen (N)</div><div class="value">{{ stats.N }}</div></div>
+              <div class="metric-card"><div class="label">Rata-rata Panjang (avgdl)</div><div class="value">{{ "%.2f"|format(stats.avgdl) }}</div></div>
+              <div class="metric-card"><div class="label">k1</div><div class="value">{{ stats.k1 }}</div></div>
+              <div class="metric-card"><div class="label">b</div><div class="value">{{ stats.b }}</div></div>
+            </div>
+
+            <div class="table-wrap short" style="margin-bottom: 16px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Term (Kata Dasar)</th>
+                    <th>qtf (Di Query)</th>
+                    <th>df (Jml Dokumen)</th>
+                    <th>IDF</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for q in bm25_output.query_terms_info %}
+                    <tr>
+                      <td><code>{{ q.term }}</code></td>
+                      <td>{{ q.qtf }}</td>
+                      <td>{{ q.df }}</td>
+                      <td>{{ "%.4f"|format(q.idf) }}</td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Peringkat Kemiripan Seluruh Dokumen</h4>
+            <p class="muted" style="margin-top: -6px;">
+              Menampilkan {{ shown_results|length }} dari {{ bm25_output.results|length }} dokumen
+              ({{ matched_docs_cnt }} dokumen cocok minimal 1 term).
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Peringkat</th>
+                    <th>Skor BM25</th>
+                    <th>Term Cocok</th>
+                    <th>Nama File</th>
+                    <th>Folder / Anggota</th>
+                    <th>Ekstensi</th>
+                    <th>Panjang |D|</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for r in shown_results %}
+                    <tr>
+                      <td><strong>#{{ r.rank }}</strong></td>
+                      <td><strong>{{ "%.4f"|format(r.score) }}</strong></td>
+                      <td>{{ r.matched_terms }}</td>
+                      <td>{{ r.filename }}</td>
+                      <td>{{ r.folder }}</td>
+                      <td><code>{{ r.ext }}</code></td>
+                      <td>{{ r.doc_len|num_id }}</td>
+                    </tr>
+                  {% else %}
+                    <tr><td colspan="7" class="muted">Tidak ada dokumen dengan skor &gt; 0 untuk query ini.</td></tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+
+            <div class="actions-row">
+              <a class="btn btn-outline" href="{{ dl_bm25_url }}">Unduh CSV Hasil Peringkat BM25</a>
+            </div>
+
+            {% if bm25_top15 %}
+              <div style="margin-top: 18px;">
+                <h4>Top 15 Dokumen Skor Tertinggi</h4>
+                <div class="bar-list">
+                  {% for b in bm25_top15 %}
+                    <div class="bar-row">
+                      <div class="bar-label" title="{{ b.label }}">{{ b.label }}</div>
+                      <div class="bar-track"><div class="bar-fill" data-width="{{ b.width }}"></div></div>
+                      <div class="bar-val">{{ "%.4f"|format(b.score) }}</div>
+                    </div>
+                  {% endfor %}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if picked_bm25 %}
+              <hr style="border: none; border-top: 1px solid var(--border); margin: 22px 0;">
+              <h4>Rincian Perhitungan Manual (Bahan Studi Kasus Makalah)</h4>
+              <form action="{{ url_for('index') }}" method="get" class="inline-form">
+                {{ hidden_state(exclude=['bm25_doc']) }}
+                <div class="form-group">
+                  <label for="bm25_doc">Pilih dokumen untuk melihat langkah hitung BM25:</label>
+                  <select id="bm25_doc" name="bm25_doc" class="control" onchange="this.form.submit()">
+                    {% for r in bm25_output.results %}
+                      <option value="{{ r.rel_path }}" {% if r.rel_path == picked_bm25.rel_path %}selected{% endif %}>
+                        #{{ r.rank }} &mdash; {{ r.rel_path }} (Skor: {{ "%.4f"|format(r.score) }})
+                      </option>
+                    {% endfor %}
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-outline">Lihat</button>
+              </form>
+
+              <div class="table-wrap short" style="margin-bottom: 12px;">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Term</th>
+                      <th>qtf</th>
+                      <th>tf (di D)</th>
+                      <th>df</th>
+                      <th>IDF</th>
+                      <th>|D|/avgdl</th>
+                      <th>TF_norm</th>
+                      <th>Kontribusi</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {% for row in picked_bm25.breakdown %}
+                      <tr>
+                        <td><code>{{ row.term }}</code></td>
+                        <td>{{ row.qtf }}</td>
+                        <td>{{ row.tf_doc }}</td>
+                        <td>{{ row.df }}</td>
+                        <td>{{ "%.4f"|format(row.idf) }}</td>
+                        <td>{{ "%.4f"|format(row.dl_ratio) }}</td>
+                        <td>{{ "%.4f"|format(row.tf_norm) }}</td>
+                        <td><strong>{{ "%.4f"|format(row.contribution) }}</strong></td>
+                      </tr>
+                    {% endfor %}
+                  </tbody>
+                </table>
+              </div>
+
+              <details open>
+                <summary>Langkah Rumus &amp; Substitusi Angka Lengkap</summary>
+                <div class="details-body">
+                  {% set dl_ratio = (picked_bm25.doc_len / stats.avgdl) if stats.avgdl > 0 else 0.0 %}
+                  <p style="margin: 0 0 8px;">
+                    <strong>Dokumen:</strong> <code>{{ picked_bm25.rel_path }}</code> (Peringkat #{{ picked_bm25.rank }})<br>
+                    <em>N</em> = {{ stats.N }}, avgdl = {{ "%.4f"|format(stats.avgdl) }}, |<em>D</em>| = {{ picked_bm25.doc_len }},
+                    |<em>D</em>| / avgdl = {{ "%.4f"|format(dl_ratio) }},
+                    <em>k</em><sub>1</sub> = {{ stats.k1 }}, <em>b</em> = {{ stats.b }}
+                  </p>
+
+                  {% for row in picked_bm25.breakdown %}
+                    <div class="term-calc">
+                      <strong>Term <code>{{ row.term }}</code></strong>
+                      (qtf = {{ row.qtf }}, df = {{ row.df }}, tf = {{ row.tf_doc }})
+                      <div class="formula-box">
+                        IDF({{ row.term }}) = ln(
+                        <span class="frac">
+                          <span class="num">{{ stats.N }} &minus; {{ row.df }} + 0.5</span>
+                          <span class="den">{{ row.df }} + 0.5</span>
+                        </span>
+                        + 1 ) = <strong>{{ "%.4f"|format(row.idf) }}</strong>
+                        <br><br>
+                        {% if row.tf_doc > 0 %}
+                          TF_norm =
+                          <span class="frac">
+                            <span class="num">{{ row.tf_doc }} &times; ({{ stats.k1 }} + 1)</span>
+                            <span class="den">{{ row.tf_doc }} + {{ stats.k1 }} &times; (1 &minus; {{ stats.b }} + {{ stats.b }} &times; {{ "%.4f"|format(dl_ratio) }})</span>
+                          </span>
+                          =
+                          <span class="frac">
+                            <span class="num">{{ "%.4f"|format(row.tf_doc * (stats.k1 + 1)) }}</span>
+                            <span class="den">{{ "%.4f"|format(row.denom) }}</span>
+                          </span>
+                          = <strong>{{ "%.4f"|format(row.tf_norm) }}</strong>
+                        {% else %}
+                          TF_norm = <strong>0</strong> (term tidak muncul pada dokumen ini)
+                        {% endif %}
+                        <br><br>
+                        Kontribusi = {{ row.qtf }} &times; {{ "%.4f"|format(row.idf) }} &times; {{ "%.4f"|format(row.tf_norm) }}
+                        = <strong>{{ "%.4f"|format(row.contribution) }}</strong>
+                      </div>
+                    </div>
+                  {% endfor %}
+
+                  <p style="margin: 12px 0 0;">
+                    <strong>Total Skor BM25:</strong>
+                    {% for row in picked_bm25.breakdown %}
+                      {{ "%.4f"|format(row.contribution) }}{% if not loop.last %} + {% endif %}
+                    {% endfor %}
+                    = <strong>{{ "%.4f"|format(picked_bm25.score) }}</strong>
+                  </p>
+                </div>
+              </details>
+            {% endif %}
+          {% endif %}
+        {% else %}
+          <p class="muted">Belum ada dokumen yang dapat dicari.</p>
+        {% endif %}
+      </div>
+    </section>
+
+    <!-- ---------- TAB 5: INFO METODE & LIBRARY ---------- -->
+    <section id="pane-info" class="tab-pane {% if state.tab == 'info' %}active{% endif %}">
+      <div class="grid-2">
+        <div class="card">
+          <h3>Algoritma Stemming</h3>
+          <p><strong>Porter Stemmer Bahasa Indonesia (Tala, 2003)</strong> &mdash; berbasis aturan (<em>rule-based</em>) murni tanpa kamus kata dasar eksternal sehingga mudah dijelaskan per langkah:</p>
+          <ol style="padding-left: 18px; margin: 0;">
+            <li>Hapus partikel infleksional (<code>-kah</code>, <code>-lah</code>, <code>-tah</code>, <code>-pun</code>).</li>
+            <li>Hapus kata ganti kepunyaan (<code>-ku</code>, <code>-mu</code>, <code>-nya</code>).</li>
+            <li>Hapus awalan orde pertama (<code>meng-</code>, <code>meny-</code>, <code>men-</code>, <code>mem-</code>, <code>me-</code>, <code>peng-</code>, <code>peny-</code>, <code>pen-</code>, <code>pem-</code>, <code>pe-</code>, <code>di-</code>, <code>ke-</code>, <code>se-</code>).</li>
+            <li>Hapus akhiran derivasional (<code>-kan</code>, <code>-an</code>, <code>-i</code>) sesuai pasangan terlarang dan awalan orde kedua (<code>ber-</code>, <code>bel-</code>, <code>be-</code>, <code>per-</code>, <code>pel-</code>, <code>ter-</code>, <code>te-</code>).</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3>Metode Temu Balik (Okapi BM25)</h3>
+          <div class="formula-box">
+            IDF(<em>q</em>) = ln(
+            <span class="frac">
+              <span class="num"><em>N</em> &minus; df(<em>q</em>) + 0.5</span>
+              <span class="den">df(<em>q</em>) + 0.5</span>
+            </span>
+            + 1 )
+          </div>
+          <div class="formula-box">
+            BM25(<em>D</em>, <em>Q</em>) = &Sigma;<sub><em>q</em>&isin;<em>Q</em></sub> qtf &middot; IDF(<em>q</em>) &middot;
+            <span class="frac">
+              <span class="num">tf(<em>q</em>,<em>D</em>) &middot; (<em>k</em><sub>1</sub> + 1)</span>
+              <span class="den">tf(<em>q</em>,<em>D</em>) + <em>k</em><sub>1</sub> &middot; (1 &minus; <em>b</em> + <em>b</em> &middot; |<em>D</em>| / avgdl)</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Library Python</h3>
+        <div class="table-wrap short">
+          <table>
+            <thead>
+              <tr>
+                <th>Library</th>
+                <th>Fungsi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>flask</code></td><td>Web server ringan, routing URL, template Jinja2, dan unduh CSV</td></tr>
+              <tr><td><code>pypdf</code></td><td>Ekstraksi teks dari file <code>.pdf</code></td></tr>
+              <tr><td><code>python-docx</code></td><td>Ekstraksi teks paragraf &amp; tabel dari file <code>.docx</code></td></tr>
+              <tr><td><code>striprtf</code></td><td>Fallback ekstraksi teks jika file <code>.doc</code> berformat RTF</td></tr>
+              <tr><td><code>pywin32</code></td><td>Membaca file <code>.doc</code> biner asli (Word 97&ndash;2003) via Word COM di Windows</td></tr>
+              <tr><td><code>re, pathlib, collections, math, csv</code></td><td>Pustaka standar Python untuk regex, path file, frekuensi kata, logaritma BM25, dan ekspor CSV</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="alert alert-info">
+          Jumlah stopword aktif dari <code>src/stopwords_id.txt</code>: <strong>{{ stopwords_count }} kata</strong>.
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+  (function () {
+    const buttons = document.querySelectorAll('.tab-btn');
+    const panes = document.querySelectorAll('.tab-pane');
+    const tabInputs = document.querySelectorAll('.js-tab-input');
+
+    function activateTab(tabName) {
+      buttons.forEach(function (b) {
+        b.classList.toggle('active', b.dataset.tab === tabName);
+      });
+      panes.forEach(function (p) {
+        p.classList.toggle('active', p.id === 'pane-' + tabName);
+      });
+      tabInputs.forEach(function (inp) {
+        inp.value = tabName;
+      });
+      if (window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('tab', tabName);
+        window.history.replaceState(null, '', url.toString());
+      }
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activateTab(btn.dataset.tab);
+      });
+    });
+
+    document.querySelectorAll('.bar-fill[data-width]').forEach(function (el) {
+      const width = parseFloat(el.dataset.width);
+      if (!Number.isNaN(width)) {
+        el.style.width = Math.max(0, Math.min(100, width)) + '%';
+      }
+    });
+  })();
+</script>
+</body>
+</html>

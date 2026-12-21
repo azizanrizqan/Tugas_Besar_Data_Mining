@@ -1,0 +1,7 @@
+Judul: Rancang Bangun Sistem Informasi Administrasi Informatika (SI-ADIF)
+Penulis: Harianto Antonio, Novi Safriadi
+Publikasi: Jurnal Ilmiah Indonesia (2013)
+Tautan: https://openalex.org/W2159094616
+
+Abstrak:
+Manajemen proses administrasi kerja praktek dan tugas akhir I pada Program Studi Teknik Informatika Fakultas Teknik Universitas Tanjungpura memiliki beberapa tahapan dan seringkali membutuhkan waktu yang lama bagi petugas dalam mengelolanya. Peranan teknologi informasi dalam setiap proses informasi sangat penting dalam pengolahan data menjadi sebuah informasi yang tepat sesuai dengan kebutuhan pengguna. Seiring dengan meningkatnya kebutuhan akan teknologi informasi, telah menimbulkan dampak besar bagi proses administrasi institusi.

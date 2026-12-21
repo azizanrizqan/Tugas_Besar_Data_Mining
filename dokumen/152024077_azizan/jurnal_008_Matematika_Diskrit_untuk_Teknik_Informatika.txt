@@ -1,0 +1,7 @@
+Judul: Matematika Diskrit untuk Teknik Informatika
+Penulis: Richasanty Septima S., Nur Aini Fauziyah, Churun Lu’lu’il Maknun, Andi Husniati
+Publikasi: Jurnal Ilmiah Indonesia (2021)
+Tautan: https://openalex.org/W3200972675
+
+Abstrak:
+Matematika diskrit adalah cabang matematika mengkaji objek-objek yang nilainya berbeda (distinc) dan terpisah (separate) satu sama lain. Buku ajar Matematika Diskrti untuk Teknik Informatika disusun sebagai buku ajar mahasiswa yang mengambil mata kuliah matematika diskrit. Mata kuliah ini merupakan ilmu dasar yang wajib dimiliki setiap mahasiswa pada bidang ilmu teknik informatika untuk tingkat lebih lanjut. Buku ini membahas materi matematika diskrit seperti logika, teori himpunan, relasi, fungsi, algoritma, bilangan bulat, kombinatorial, peluang diskrit, teori graf, pohon, dan aljabar Boolean.

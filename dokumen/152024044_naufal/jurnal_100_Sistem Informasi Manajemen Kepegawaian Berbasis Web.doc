@@ -1,0 +1,316 @@
+Sistem Informasi Manajemen Kepegawaian Berbasis Web
+===================================================
+
+Jurnal JURTIE, Vol 6 No 1 Januari 2024, Hal. 111 - 120
+e-ISSN: 2809-7742; p-ISSN : 2809-770X
+Received 20 Desember 2023 / Revised 15 Januari 2024 / Accepted 17 Januari 2024
+Jurnal Teknik Informatika dan Elektro
+https://jurnal.ugp.ac.id/index.php/JURTIE
+Sistem Informasi Manajemen Kepegawaian
+Berbasis Web
+Syaputra Albadri 1, Richasanty Septima 2, Hendri Syahputra 3
+1,2,3 Program Studi Teknik Informatika, Universitas Gajah Putih
+Abstract One of the important foundations or references in formulating a policy in the field of personnel is
+employee data, consisting of individual data of each employee along with their history. Personnel
+administration activities will affect the state of individual employee data as well as overall data. However, often
+changes that occur are not immediately known to other administrative personnel. The existence of computers
+does not help much because data is stored and managed by each executor and not in a unified platform. As a
+result, even in the case of basic or master data, it may take a long time to find it, and errors may even occur.
+Based on the Minister of Home Affairs Regulation Number 17 of 2000 concerning the Personnel Management
+Information System of the Ministry of Home Affairs and Regional Governments, in the framework of
+implementing Article 34 paragraph (2) of Law Number 43 of 1999 concerning Amendments to Law Number 8 of
+1974 concerning the Basic Principles of Personnel, it is necessary to organize and maintain an information
+system, which is developed and operated through the Personnel Management Information System (SIMPEG) of
+the Ministry of Home Affairs and Regional Governments. SIMPEG is a computer-based management information
+system that functions to collect, store, and process personnel data into the required information quickly,
+accurately, and precisely. SIMPEG development includes hardware, software, human resources, database
+rejuvenation, and computer networks. With the implementation of SIMPEG in local governments, it is expected
+to realize an up-to-date and integrated personnel database, which can assist leaders in making personnel policy
+decisions, improving personnel services in accordance with employee rights, and better governance.
+Keywords : Personnel Management; Data Management; Data Integration; Personnel Services;
+Abstrak Salah satu fondasi atau referensi penting dalam merumuskan kebijakan di bidang kepegawaian
+adalah data pegawai, yang terdiri dari data individu masing-masing pegawai beserta riwayatnya. Kegiatan
+administrasi kepegawaian akan memengaruhi kondisi data individu pegawai maupun keseluruhan. Namun,
+seringkali perubahan yang terjadi tidak segera diketahui oleh petugas administrasi lainnya. Keberadaan
+komputer tidak terlalu membantu karena data disimpan dan dikelola oleh masing-masing pelaksana dan
+tidak dalam satu platform yang terpadu. Akibatnya, bahkan dalam hal data dasar atau induk, mungkin
+membutuhkan waktu lama untuk menemukannya, dan kesalahan bahkan mungkin terjadi.Berdasarkan
+Peraturan Menteri Dalam Negeri Nomor 17 Tahun 2000 tentang Sistem Informasi Manajemen Kepegawaian
+Departemen Dalam Negeri dan Pemerintah Daerah, dalam rangka pelaksanaan Pasal 34 ayat (2)
+Undang-undang Nomor 43 Tahun 1999 tentang Perubahan Atas Undang-undang Nomor 8 Tahun 1974
+tentang Pokok-pokok Kepegawaian, perlu dilakukan penyelenggaraan dan pemeliharaan sistem informasi,
+yang dikembangkan dan dioperasikan melalui Sistem Informasi Manajemen Kepegawaian (SIMPEG)
+Departemen Dalam Negeri dan Pemerintah Daerah. SIMPEG adalah sistem informasi manajemen berbasis
+komputer yang berfungsi untuk mengumpulkan, menyimpan, dan mengolah data kepegawaian menjadi
+informasi yang diperlukan dengan cepat, tepat, dan akurat. Pengembangan SIMPEG mencakup perangkat
+keras, perangkat lunak, sumber daya manusia, pembaruan basis data, dan jaringan komputer. Dengan
+diterapkannya SIMPEG pada pemerintah daerah, diharapkan dapat tercipta database kepegawaian yang
+mutakhir dan terintegrasi, dapat membantu pimpinan dalam pengambilan kebijakan kepegawaian,
+meningkatkan pelayanan kepegawaian sesuai dengan hak-hak pegawai, dan meningkatkan tata kelola
+pemerintahan.
+Keywords : Manajemen Kepegawaian; Manajemen Data; Integrasi Data; Pelayanan Kepegawaian.
+Received 20 Desember 2023, Accepted 17 Januari 2024 ,Published 18 Januari 2024
+*Richasanty Septima richaseptima@gmail.com
+111
+
+PENDAHULUAN
+Salah satu dasar atau referensi penting dalam penetapan sebuah kebijakan di bidang
+kepegawaian adalah data pegawai, berupa data individu masing-masing pegawai lengkap
+dengan riwayatnya. Kegiatan administrasi kepegawaian akan berpengaruh pada keadaan data
+perorangan pegawai maupun secara keseluruhan. Namun seringkali perubahan – perubahan
+yang terjadi tidak segera diketahui para pelaksana administrasi yang lain. Keberadaan perangkat
+komputer tidak terlalu banyak membantu, karena data disimpan dan dikelola oleh
+masingmasing pelaksana dan tidak dalam satu kesatuan platform. Akibatnya dalam hal data
+pokok atau data induk sekalipun, bisa perlu waktu lama untuk menemukannya, bahkan
+memungkinkan terjadi kesalahan.
+Berdasarkan Keputusan Menteri Dalam Negeri Nomor 17 Tahun 2000 tentang Sistem
+Informasi Manajemen Kepegawaian Departemen Dalam Negeri dan Pemerintah Daerah, bahwa
+dalam rangka pelaksanaan Pasal 34 ayat (2) Undangundang Nomor 43 Tahun 1999 tentang
+Perubahan Atas Undang-undang Nomor 8 Tahun 1974 tentang Pokok-pokok Kepegawaian,
+perlu diselenggarakan dan dipelihara sistem informasi, yang dikembangkan dan dioperasikan
+melalui Sistem Informasi Manajemen Kepegawaian (SIMPEG) Departemen Dalam Negeri dan
+Pemerintah Daerah.
+SIMPEG adalah sistem informasi manajemen berbasis komputer yang berfungsi untuk
+mengumpulkan, menyimpan dan mengolah data kepegawaian menjadi informasi yang
+diperlukan secara cepat, tepat dan akurat. Pengembangan SIMPEG meliputi perangkat keras,
+perangkat lunak, sumber daya manusia, peremajaan database dan jaringan komputer. Dengan
+diimplementasikannya SIMPEG pada pemerintah daerah, diharapkan dapat terwujud database
+kepegawaian yang mutakhir dan terintegrasi, dapat membantu pimpinan dalam pengambilan
+kebijakan bidang kepegawaian, peningkatan pelayanan kepegawaian sesuai hak-hak pegawai,
+serta tata kepemerintahan yang lebih baik.
+SIMPEG secara umum merupakan suatu sistem yang terintegrasi, yang terdiri dari Sistem
+Perangkat Keras dan Sistem Perangkat Lunak Komputer. Sistem perangkat keras yang
+digunakan dalam SIMPEG merupakan sistem komputer berbasis PC beserta segala
+perlengkapannya, yang terintegrasi ke dalam suatu sistem Jaringan Kerja Lokal (LAN = Local
+Area Network) dengan sistem operasi jaringan Microsoft Windows NT.
+Aplikasi SIMPEG dikendalikan melalui Sistem Menu yang mudah dimengerti, untuk
+mengantisipasi kemungkinan kesalahan dalam penggunaannya. Gambaran Sistem Menu serta
+bentuk tampilan layar yang terdapat di dalam perangkat lunak SIMPEG dapat dilihat pada
+beberapa gambar yang terlampir.
+LANDASAN TEORI
+Untuk memperkuat penulisan Jurnal ini, ada beberapa teori yang relevan dengan
+permasalahan yang ada yaitu :
+a. Sistem Informasi
+Sistem merupakan kumpulan jaringan dari berbagai prosedur yang saling terhubung
+satu sama lain yang kemudian membentuk suatu kesatuan kerja untuk mencapai tujuan
+pokok dari sistem tersebut. Informasi merupakan data yang telah diolah, dimana data
+tersebut yang sebelumnya belum memiliki arti kemudian diproses menjadi berguna bagi si
+penerima dalam proses pengambilan keputusan. Sistem Informasi merupakan satuan
+komponen yang melakukan serangkaian pengolahan (mengumpulkan, memproses,
+menyimpan, dan mendistribusikan) informasi yang adadi dalam organisasi yang nantinya
+akan dibutuhkan dalam pengambilan keputusan akhir (Mirza, 2013)
+112
+
+Sistem Informasi Manajemen Kepegawaian
+Berbasis Web
+b. Sistem Informasi Berbasis Web
+Internet adalah suatu jaringan antarkomputer yang saling dihubungkan. Media
+penghubung tersebut bisa melalui kabel, kanal satelit maupun frekuensi radio, sehingga
+komputer-komputer yang terhubung tersebut dapat saling berkomunikasi. World Wide
+Web (WWW) merupakan salah satu sumber daya internet yang berkembang pesat.
+Informasi web didistribusikan melalui pendekatan hypertext, yang memungkinkan suatu
+teks pendek menjadi acuan untuk membuka dokumen yang lain. Dengan pendekatan
+hypertext ini seseorang memperoleh informasi dengan meloncat dari suatu dokumen ke
+dokumen yang lain. Dokumendokumen yang diaksespun dapat tersebar di berbagai mesin
+dan bahkan di berbagai negara (Mirza, 2013).
+c. Kepegawaian / Human Resource (HR)
+Menurut Soedaryono dalam bukunya (Tata Laksana Kantor, Edisi 6 : 2000) pengertian
+pegawai adalah seseorang yang melakukan penghidupannya dengan bekerja dalam
+kesatuan organisasi, baik kesatuan kerja pemerintah maupun kesatuan kerja swasta.
+Menurut Robbins (Perilaku Organisasi, Edisi 10 : 2006) pengertian pegawai adalah orang
+pribadi yang bekerja pada pemberi kerja, baik sebagai pegawai tetap atau tidak,
+berdasarkan kesepakatan kerja baik tertulis maupun tidak tertulis, untuk melaksanakan
+suatu pekerjaan dalam jabatan atau kegiatan tertentu yang ditetapkan oleh pemberi kerja.
+Berdasarkan pengertian di atas, dapat disimpulkan bahwa pegawai adalah seseorang yang
+bekerja pada suatu kesatuan organisasi baik swasta maupun pemerintahan, baik sebagai
+pegawai tetap maupun tidak dengan tujuan untuk memenuhi kebutuhan hidupnya. Pada
+umumnya kepegawaian adalah segala hal mengenai kedudukan, kewajiban, hak dan
+pembinaan pegawai.
+d. HTML (Hypertext Markup Language)
+Hypertext markup language (HTML) merupakan bahasa pemrograman dasar untuk
+mengelola website. Akan tetapi, HTML hanya terbatas pada pembuatan website statis
+(website yang tidak dapat berinteraksi aktif dengan user). Maka dari itu, HTML biasa
+dikombinasikan dengan bahasa pemrograman web lainnya [Wardana, 2016:3]. 
+e. Framework Laravel
+Pengertian framework menurut (Naista, 2017) adalah suatu struktur konseptual dasar
+yang digunakan untuk memecahkan atau menangani suatu masalah yang kompleks.
+Singkatnya, framework adalah wadah atau kerangka kerja dari sebuah website yang akan
+dibangun. Dengan menggunakan kerangka tersebut waktu yang digunakan dalam
+membuat website lebih singkat dan memudahkan dalam melakukan perbaikan.
+.
+f. MySQL
+MySQL adalah salah satu jenis database server yang sangat terkenal. Kepopulerannya
+disebabkan MySQL menggunakan SQL sebagai bahasa dasar untuk mengakses
+databasenya atau DBMS yang multithread, dan multi-user. SQL merupakan kependekan
+dari Structured Query Language. SQL digunakan untuk berkomunikasi dengan sebuah
+Database. Sesuai dengan ANSI, SQL merupakan bahasa standar untuk sistem menajemen
+database relasional. Statemen SQL digunakan untuk melakukan tugas - tugas seperti
+melakukan update terhadap database, atau mengambil data dari sebuah database. Selain
+itu MySQL bersifat Open Source pada berbagai platform kecuali untuk jenis Enterprise yang
+bersifat komersial.
+g. XAMPP
+113
+
+Xampp merupakan pengembangan dari lamp (linuk, apache, MYSQL, PHP, dan PERL).
+XAMPP adalah proyek non profit yang di kembangkan oleh apache friend yang didirikan
+oleh Kai Oswalad Seilder Dank Ayvogelgesang pada tahun 2002 proyek ini bertujuan
+mempromosikan penggunaan apache web server Paket amp (apache, mysql, php),salah
+satunya adalah XAMPP yang sudah terintregasi amp di dalamnya dan menghemat resource
+computer daripada menginstal ampsatu persatu.Untuk mempermudah proses instalasi
+ketiga produk tersebut secara instant dapat menggunakan XAMPPdalam satu proses
+install.
+h. Visual Studio Code
+Visual Studio Code adalah sebuah teks editor ringan dan handal yang dibuat oleh
+Microsoft untuk sistem operasi multiplatform, artinya tersedia juga untuk versi Linux,
+Mac, dan Windows. Teks editor ini secara langsung mendukung bahasa pemrograman
+Javascript, Typescript, dan Node. Js, serta Bahasa pemrograman lainnya dengan bantuan
+plugin yang dapat dipasang via marketplace Visual Studio Code seperti : C++, C#, Python,
+Go, Java, PHP, dst. (Ummy Gusti Salamah, 2021).
+METODE PENGUMPULAN DATA
+Metode pengumpulan data dalam pembuatan sistem ini sebagai berikut :
+a. Observasi
+Dalam metode ini, peneliti melakukan observasi langsung untuk mengamati dan
+menyelidiki secara langsung aplikasi yang sudah berjalan di rumah sakit dan menemukan
+beberapa fitur yang belum ada, yaitu aplikasi manajemen kepegawaian.
+b. Delphi technique
+Dalam metode ini, peneliti melakukan melakukan konsultasi kepada pegawai it rumah
+sakit apakah aplikasi manajemen kepegawaian di perlukan.
+HASIL DAN PEMBAHASAN
+Penyusunan proyek ini telah dilakukan secara hati-hati sebelumnya untuk
+memastikan bahwa penerapannya akan berjalan dengan lancar tanpa mengalami banyak
+kesulitan. Proses perencanaan dimulai dengan pembuatan flowchart, desain basis data,
+perancangan antarmuka pengguna, dan pengembangan sistem secara menyeluruh. Setelah
+proses perancangan selesai, langkah selanjutnya adalah menerapkannya ke dalam kode
+menggunakan framework Laravel.
+❖Flowchart
+Dalam penelitian ini, penerapan flowchart digunakan sebagai bagian dari proses
+perancangan sistem. Flowchart dibuat untuk memberikan gambaran yang lebih terperinci
+tentang cara kerja sistem secara keseluruhan.
+114
+
+Sistem Informasi Manajemen Kepegawaian
+Berbasis Web
+Gambar 1. Flowchart sistem informasi insidentil peretasan
+❖ Desain Antarmuka Sistem
+Bagian ini membahas tata letak dan elemen visual pada setiap halaman sistem,
+dirancang untuk mempermudah navigasi dan interaksi pengguna. Fokus pada
+keterbacaan, kejelasan, dan kemudahan penggunaan, termasuk fungsi tambahan seperti
+eksport PDF untuk memberikan pengalaman pengguna yang lebih baik.
+1. Desain halaman utama
+Pada halaman ini user diminta login atau register
+115
+
+Gambar 2. Halaman pertama
+2. Desain halaman form login
+Halaman ini memudahkan pengguna yang sudah memiliki akun untuk masuk ke dalam
+sistem. Dengan formulir login yang sederhana, pengguna dapat memasukkan informasi
+akun mereka dengan mudah. Desain yang bersih dan jelas memastikan pengalaman
+login yang lancar.
+Gambar 3. Desain halaman form login
+3. Desain form register
+Memberikan pengguna fasilitas untuk membuat akun baru dengan mengisi formulir
+pendaftaran.
+Gambar 4. Desain halaman form register
+116
+
+Sistem Informasi Manajemen Kepegawaian
+Berbasis Web
+4. Halaman Dashbord
+Halaman berisi tentang data user, data kariawan laki-laki, data kariawan Perempuan,
+data kariawan total.
+Gambar 5. Halaman Dashboard
+5. Halaman Pegawai
+Pada halaman ini user dapat memasukan data diri pegawai,jabatan,gaji serta dapat mengedit
+dan menghapus.
+Gambar 6. Halaman Pegawai
+6. Halaman Data Master
+Pada halaman ini ada berbagai data yang wajib di isi seperti agama, diklat, gapok, golongan,
+jabatan structural, jabatan fungsional, dan Pendidikan. Apa bila data tidak di isi akan
+terjadinya eror saat pengimputan data pegawai.
+117
+
+Gambar 7. Halaman Data Master
+7. HalamanGrafik
+Pada halaman ini, grafik ditentukan dari persentase pegawai laki-laki dan Perempuan serta
+pegawai menikah dan belum meikah.
+Gambar 8. Halaman Grafik
+PENUTUP
+Kesimpulan
+Berdasarkan penjelasan mengenai Penggunaan Aplikasi SIMPEG (Sistem Informasi
+Manajemen Kepegawaian) Dalam Pengelolaan Data Kepegawaian Pada Instansi RSUD
+Datuberu, penulis dapat menyimpulkan sebagai berikut :
+1. Penggunaan Sistem Informasi yang digunakan pada Instansi RSUD Datuberu
+terutama pada Aplikasi SIMPEG (Sistem Informasi Manajemen Kepegawaian)
+sangat diperlukan. Aplikasi SIMPEG merupakan aplikasi yang berbasis Web, jadi
+118
+
+Sistem Informasi Manajemen Kepegawaian
+Berbasis Web
+menggunakan SIMPEG tersebut tidak perlu mendownload aplikasi cukup
+membukanya dengan menggunakan Google Chrome, Mozilla dan lain– lainnya.
+Kegunaan SIMPEG sendiri untuk mengelola data Pegawai Negeri Sipil (PNS) dan
+merekaptulasi data Kepegawaian yang berada di Provinsi Sumatera Barat.
+2. Keamanan dari aplikasi SIMPEG sudah cukup bagus. Aplikasi SIMPEG sendiri
+memiliki hak akses dalam penggunaannya, tidak semua PNS bisa merubah data
+mereka sendiri. Apabila ingin mengubah data yang salah maka PNS harus melapor
+terlebih dahulu. Jadi keamanan data pegawai yang ada di aplikasi SIMPEG tidak
+dapat disalahgunakan oleh pihak yang tidak berwewenang, hanya operator dan
+administrator saja yang dapat mengubah data PNS tersebut
+Saran
+Saran yang penulis sampaikan untuk kelancaran dalam menggunakan aplikasi SIMPEG
+pada kantor Badan Kepegawaian Daerah Provinsi Sumatera Barat antara lain :
+1. Perlu dilakukannya evaluasi secara menyeluruh terhadap pelaksanaan program
+SIMPEG yang sedang berjalan dengan membuat SOP/pedoman yang berisi standar
+untuk menilai apakah sudah sesuai dengan tujuan atau belum, dan memperbaiki
+kualitas data yang dianggap masih belum lengkap dan akurat.
+2. Agar pemanfaatan Sistem Informasi Manajemen Kepegawaian dalam manajemen
+sumber daya manusia di instansi RSUD Datuberu dapat berjalan secara optimal
+sebaiknya dilakukan revisi pada SOP masingmasing-masing Bidang. Dimana dengan
+direalisasikannya SOP yang sudah memuat adanya permintaan data dari SIMPEG ke
+Bidang Dokumentasi dan Arsip Pegawai maka dapat membantu maisng-masing
+bidang dalam proses pengambilan keputusan untuk kegiatannya masing-masing.
+3. Disarankan agar pemerintah daerah setempat mengalokasikan anggarannya
+dengan memperhatikan kebutuhan program kegiatan, karena anggaran yang
+tersedia pada umumnya belum memadai untuk membangun Sistem Informasi
+Manajemen Kepegawaian (SIMPEG) yang handal, yang mampu menyajikan
+informasi kepegawaian dengan cepat, akurat, dan up to date khususnya yang
+berkaitan dengan data untuk pembinaan pegawai dalam hal ini diklat dalam upaya
+meningkatkan kualitas pegawai.
+4. Perlu penambahan SDM sebagai operator SIMPEG. Dimana permasalahan
+operasional yang terjadi pada umumnya adalah kemampuan sumberdaya manusia,
+sumberdaya manusia yang disediakan dan mampu menyelenggarakan program
+SIMPEG tersebut tidak banyak, sehingga dapat menimbulkan keterlambatan dalam
+pengumpulan data hingga mengeluarkan hasil data. Meskipun program SIMPEG
+menggunakan teknologi sebagai medianya, akan tetapi sumberdaya manusia yang
+mengoperasionalkannya harus memahami mekanisme pelaksanaan dari program
+SIMPEG ini.
+119
+
+DAFTAR PUSTAKA
+Profil instalasi
+https://www.rsudb.acehtengahkab.go.id/
+Aziiz Muta’Aaliy. (2016). Perancangan Sistem Informasi Kepegawaian Berbasis Web Pada Pt.
+Parani Artamandiri Jakarta
+Berliana Yuni Sari. (2017). Pengembangan Sistem Informasi Kepegawaian Fakultas
+Matematika
+Dan Ilmu Pengetahuan Alam Universitas Lampung.
+Doni Ari Susanto. (2018).Perancangan Sistem Informasi Pegawai Pt.Victoria Care Berbasis
+Website.
+Eki Nuryana Sodikin, Bunyamin, Ridwan Setiawan. (2016). Rancang Bangun Sistem Informasi
+Kepegawaian Di Sekolah Menengah Pertama Negeri 3 Tarogong Kidul Kabupaten Garut.
+Hendra Teguh Purnomo, (2017). Sistem Informasi Kepegawaian Pada Pt Exedy Prima
+Indonesia
+Berbasis Web.
+Mirza, Desi Prihartini, Hendri Sopriyadi, S.Kom, M.Ti. (2007). Sistem Informasi Kepegawaian
+Berbasis Web Pada Pt. Bukut Mayana Palembang.
+Rina Oktarina, Asep Deddy.(2015). Pengembangan Aplikasi Kepegawaian Kelurahan Berbasis
+Web Menggunakan Unified Approach.
+Rizki Nandaputri, Dien Novita2, Dicky Pratama. (2014). Sistem Informasi Kepegawaian
+Berbasis
+Web Pada Pt. Kualo Agro Sejahtera Palembang.
+Yesri Elva. (2016) Perancangan Sistem Informasi Kepegawaian Berbasis Web Pada Badan
+Kepegawaian Daerah (Bkd) Dengan Menggunakan Bahasa Scripting Php Dan Database
+Mysql.
+Yudha Yudhanto, Dimas Prasetyo Utomo, Andang Wijanarko. (2014). Proposal Teknis SIMPEG
+DAERAH SISTEM INFORMASI KEPEGAWAIAN Desain Sistem Evaluasi Kinerja.
+120

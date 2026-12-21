@@ -1,0 +1,7 @@
+Judul: Makalah Manajemen Proyek Informatika
+Penulis: Angelica Crystastelia, Rendy Satria Pradja, Siti Aripah, Raviyanto Aji Permana
+Publikasi: OKTAL : Jurnal Ilmu Komputer dan Sains (2024)
+Tautan: https://openalex.org/W7220537204
+
+Abstrak:
+Management in general is an attempt to achieve a goal with minimal resources (efficient). Meanwhile, a project is a work plan with a certain achievement target that is completed within a certain time frame. Collectively, project management is an approach/method for managing a project effectively and efficiently. This system exists as a tool to help manage projectshaped activities, such as construction projects. Without it, a project will be difficult to execute in terms of cost, time, or even quality.

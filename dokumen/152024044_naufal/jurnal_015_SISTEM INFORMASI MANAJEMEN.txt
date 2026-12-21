@@ -1,0 +1,362 @@
+SISTEM INFORMASI MANAJEMEN
+
+80 Slamet Hariyanto, Sistem Informasi Manajemen
+SISTEM INFORMASI MANAJEMEN
+OLEH :
+SLAMET HARIYANTO
+ABSTRAK
+Seiring perkembangan global di
+era informasi, keberadaan masyarakat
+mengalami pergeseran pola yang
+dinamis. Kehadiran hasil karya
+manusiadi bidang teknologi informasi
+menjadi karakteristik dimana
+masyarakat diera sekarang dikenal
+sebagai masyarakat informasional.
+Akan tetapi belum semua
+masyarakat mampu mengelola
+informasi dengan baik. Dengan kata
+lain masih ada beberapa kelompok
+masyarakat yang belum memahami arti
+pentingnya sebuah informasi. Sebagai
+tanggapan fenomena di atas maka
+lahirlah pemikiran baru dibidang
+informasi yang dikenal dengan Sistem
+informasi Manajemen.
+Kata Kunci: Sistem, Informasi,
+Manajemen
+A. Pendahuluan
+Siapa yang tidak membutuhkan
+manajemen? Bahkan, organisasi
+terkecil seperti rumah tangga pun
+membutuhkan sistem manajemen yang
+tepat. Kalau tidak, akan sulit
+memperoleh suasana rumah tangga
+yang teratur dan terkontrol dengan
+baik. Tentu saja, hal ini menjadi lebih
+penting dalam organisasi yang lebih
+kompleks dengan fungsi dan tugas dari
+masing-masing departemen yang
+berbeda.
+Sistem informasi manajemen
+atau SIM (bahasa Inggris: management
+information system, MIS) adalah sistem
+perencanaan bagian dari pengendalian
+internal suatu bisnis yang meliputi
+pemanfaatan manusia, dokumen,
+teknologi, dan prosedur oleh akuntansi
+manajemen untuk memecahkan
+masalah bisnis seperti biaya produk,
+layanan, atau suatu strategi bisnis.
+Sistem informasi manajemen
+dibedakan dengan sistem informasi
+biasa karena SIM digunakan untuk
+menganalisis sistem informasi lain yang
+diterapkan pada aktivitas operasional
+organisasi. Secara akademis, istilah ini
+umumnya digunakan untuk merujuk
+pada kelompok metode manajemen
+informasi yang bertalian dengan
+otomasi atau dukungan terhadap
+pengambilan keputusan manusia,
+misalnya sistem pendukung .
+keputusan, sistem pakar, dan sistem
+informasi eksekutif.
+B. Pengertian Sistem Informasi
+Manajemen
+Manajemen sendiri mencakup
+proses perencanaan,
+pengorganisasian, pengawasan,
+pengarahan, dan lain-lain, dalam suatu
+organisasi. Sedangkan, informasi
+dalam satu organisasi adalah data yang
+diolah sedemikian rupa sehingga
+memiliki nilai dan arti bagi organisasi.
+Sistem Informasi Manajemen
+(SIM) merupakan sistem yang
+mengolah serta mengorganisasikan
+
+Slamet Hariyanto,  Sistem Informasi Manajemen 81
+data dan informasi yang berguna untuk
+mendukung pelaksanaan tugas dalam
+suatu organisasi.
+Pendapat yang lain
+mengemukakan ; Sistem informasi
+manajemen atau SIM (bahasa Inggris:
+management information system, MIS)
+adalah sistem perencanaan bagian dari
+pengendalian internal suatu bisnis yang
+meliputi pemanfaatan manusia,
+dokumen, teknologi, dan prosedur oleh
+akuntansi manajemen untuk
+memecahkan masalah bisnis seperti
+biaya produk, layanan, atau suatu
+strategi bisnis. Sistem informasi
+manajemen dibedakan dengan sistem
+informasi biasa karena SIM digunakan
+untuk menganalisis sistem informasi
+lain yang diterapkan pada aktivitas
+operasional organisasi. Secara
+akademis, istilah ini umumnya
+digunakan untuk merujuk pada
+kelompok metode manajemen
+informasi yang bertalian dengan
+otomasi atau dukungan terhadap
+pengambilan keputusan manusia,
+misalnya sistem pendukung keputusan,
+sistem pakar, dan sistem informasi
+eksekutif.
+C. Perkembangan Sistem Informasi
+Manajemen
+Pada awal perkembangan
+komputerisasi informasi, komputer
+belum mempunyai program yang
+berjalan secara otomatis, melainkan
+hanya menjalankan komando yang
+dimasukkan secara manual ke dalam
+komputer. Setelah tahun 2000’an,
+sistem informasi manajemen mulai
+berkembang sebagai satu sistem yang
+terintegrasi pada berbagai induk
+perusahaan dan cabang-cabangnya.
+Sistem tersebut kemudian
+dibentuk dalam sistem informasi
+berbasis komputer (Computer Based
+Information System). Hingga kini,
+sistem informasi berjalan secara
+terintegrasi dan berjalan secara
+otomatis.
+SIM sendiri mempunyai elemen-
+elemen fisik yang dibutuhkan untuk
+kelancaran sistem yang digunakan,
+yaitu perangkat keras komputer,
+perangkat lunak, yaitu perangkat lunak
+sistem umum, perangkat lunak terapan
+umum, serta program aplikasi.
+Selanjutnya, dalam SIM terdapat
+database dan prosedur pelaksanaan
+sistem manajemen perusahaan dan
+tentunya, petugas yang
+mengoperasikan semua sistem
+tersebut.
+
+82 Slamet Hariyanto, Sistem Informasi Manajemen
+D. Konsep Dasar Informasi
+Ada beberapa konsep dasar
+informasi, antara lain sebagai berikut.
+1. Data yang diolah menjadi suatu
+bentuk yang lebih berguna serta
+lebih berarti bagi yang
+menerimanya.
+2. Sesuatu yang nyata atau bisa juga
+setengah nyata yang bisa
+mengurangi derajat ketidakpastian
+mengenai suatu keadaan atau
+kejadian.
+E. Tujuan Sistem Informasi
+Manajemen
+Berikut ini tujuan dari sistem
+informasi manajemen.
+1. Menyediakan suatu informasi untuk
+pengambilan suatu keputusan.
+2. Menyediakan suatu informasi yang
+dipergunakan didalam suatu
+perencanaan, pengendalian,
+pengevaluasian dan juga perbaikan
+berkelanjutan.
+3. Menyediakan suatu informasi yang
+dipergunakan di dalam suatu
+perhitungan harga pokok produk,
+jasa dan tujuan lainnya yang
+diinginkan oleh manajemen.
+Dari Ketiga tujuan tersebut
+menunjukkan bahwa manajer dana
+pengguna lainnya, perlu memiliki akses
+menuju informasi akuntansi manajemen
+dan juga mengetahui bagaimana cara
+untuk dapat menggunakannya.
+Informasi akuntansi manajemen
+tersebut bisa membantu mereka dalam
+mengidentifikasi suatu masalah,
+menyelesaikan suatu masalah dan
+mengevaluasi kinerja yang telah
+dilakukan.
+F. Proses Manajemen
+Proses manajemen bisa diartikan
+sebagai aktivitas-aktivitas atau
+kegiatan-kegiatan antara lain sebagai
+berikut.
+1. Perencanaan, formulasi terinci
+untuk bisa mencapai suatu tujuan
+akhir tertentu merupakan suatu
+aktivitas manajemen yang disebut
+dengan perencanaan. Oleh karena
+itu, perencanaan memberikan syarat
+suatu penetapan tujuan dan juga
+identifikasi metode untuk bisa
+mencapai tujuan tersebut.
+2. Pengendalian, perencanaan
+tersebut baru sampai tahap
+setengahnya dalam proses
+manajemen. Jika suatu rencana
+sudah dibuat, rencana itu harus
+
+Slamet Hariyanto,  Sistem Informasi Manajemen 83
+diimplementasikan. Kemudian
+manajer dan pekerja harus
+memonitor pelaksanaannya untuk
+bisa memastikan rencana itu
+berjalan dengan baik.
+3. Pengambilan Keputusan,
+maksudnya adalah proses memilih
+suatu keputusan di antara berbagai
+alternatif. Fungsi dari manajerial ini
+adalah suatu jalinan antara
+perencanaan dan pengendalian.
+Manajer tersebut harus memiliki visi,
+skill serta metode untuk
+melaksanakan tujuan yang telah
+dipilih.
+G. Manfaat Sistem Informasi
+Manajemen
+Ada beberapa manfaat sistem
+informasi manajemen. Antara lain
+sebagai berikut.
+1. Menjamin tersedianya kualitas dan
+keterampilan dalam memanfaatkan
+sistem informasi secara kritis.
+2. Meningkatkan aksesbilitas data yang
+ada secara akurat dan tepat waktu
+bagi para pemakai, tanpa
+mengharuskan adanya perantara
+sistem informasi.
+3. Mengidentifikasi kebutuhan-
+kebutuhan akan keterampilan
+pendukung sistem informasi.
+4. Mengembangkan proses
+perencanaan yang efektif.
+H. Penerapan  Sistem Informasi
+Manajemen
+Beberapa contoh kongkrit
+penerapan sistem informasi
+manajemen adalah sebagai berikut:
+1. Enterprise Resource Planning
+(ERP)
+Sistem ERP ini biasanya
+digunakan oleh sejumlah
+perusahaan besar dalam mengelola
+manajemen dan melakukan
+pengawasan yang saling terintegrasi
+terhadap unit bidang kerja
+Keuangan, Accounting, Sumber
+Daya Manusia, Pemasaran,
+Operasional, dan Pengelolaan
+Persediaan.
+2. Supply Chain Management (SCM)
+Sistem SCM ini sangaat
+bermanfaat bagi pihak manajemen
+dimana data data yang disajikan
+terintegrasi mengenai manajemen
+suplai bahan baku, mulai dari
+pemasok, produsen, pengecer
+hingga konsumen akhir.
+
+84 Slamet Hariyanto, Sistem Informasi Manajemen
+3. Transaction Processing System
+(TPS)
+TPS ini berguna untuk proses
+data dalam jumlah yang besar
+dengan transaksi bisnis yang rutin.
+Program ini biasa diaplikasikan
+untuk manajemen gaji dan
+inventaris. Contohnya adalah
+aplikasi yang digunakan untuk
+Bantuan Keuangan Desa Pemprov
+Jawa Timur.
+4. Office Automation System (OAS)
+Sistem aplikasi ini berguna
+untuk melancarkan komunikasi antar
+departemen dalam suatu
+perusahaan dengan cara
+mengintegrasikan server-server
+komputer pada setiap user di
+perusahaan. Contohnya adalah
+email.
+5. Knowledge Work System (KWS)
+Sistem informasi KWS ini
+mengintegrasikan satu pengetahuan
+baru ke dalam organisasi. Dengan
+ini, diharapkan para tenaga ahli
+dapat menerapkannya dalam
+pekerjaan mereka.
+6. Informatic Management System
+(IMS)
+IMS berfungsi untuk
+mendukung spektrum tugas-tugas
+dalam organisasi, yang juga dapat
+digunakan untuk membantu
+menganalisa pembuatan keputusan.
+Sistem ini juga dapat menyatukan
+beberapa fungsi informasi dengan
+program komputerisasi, seperti e-
+procurement.
+7. Decision Support System (DSS)
+Sistem ini membantu para
+manajer dalam mengambil
+keputusan dengan cara mengamati
+lingkungan dalam perusahaan.
+Contohnya, Link Elektronik di
+sekolah Tunas Bangsa, yang
+mengamati jumlah pendapatan atau
+pendaftaran siswa baru setiap tahun.
+8. Expert System (ES) dan Artificial
+Intelligent (A.I.)
+Sistem ini pada dasarnya
+menggunakan kecerdasan buatan
+untuk menganalisa pemecahan
+masalah dengan menggunakan
+pengetahuan tenaga ahli yang telah
+diprogram ke dalamnya. Contohnya,
+sistem jadwal mekanik.
+9. Group Decision Support System
+(GDSS) dan Computer-Support
+Collaborative Work System
+(CSCWS)
+Serupa dengan DSS, tetapi
+GDSS mencari solusi lewat
+pengumpulan pengetahuan dalam
+satu kelompok, bukan per individu.
+
+Slamet Hariyanto,  Sistem Informasi Manajemen 85
+Biasanya berbentuk kuesioner,
+konsultasi, dan skenario. Contohnya
+adalah e-government.
+10. Executive Support System (ESS)
+Sistem ini membantu manajer
+dalam berinteraksi dengan
+lingkungan perusahaan dengan
+berpegang pada grafik dan
+pendukung komunikasi lainnya.
+DAFTAR PUSTAKA
+Gordon B. Davis, 1984. Kerangka
+dasar Sistem Informasi
+Manajemen – bagian I –
+Pengantar. Seri Manajemen no.
+90 – A, Lembaga PPM dan PT
+Pustaka Binaman Pressindo,
+cetakan Kesembilan oleh PT
+Grafindo.
+Moekijat, Pengantar Sistem Informasi
+Manajemen. Remaja Karya.
+Bandung.
+Onong Uchjana Effendy, 1981. Sistem
+Informasi manajemen. Penerbit
+V. Mandar Maju
+Sondang P. Siagian. Sistem Informasi
+untuk Pengambilan Keputusan.
+Gunung Agung. Jakarta.
+Wahyudi Kumorotomo dan Subando
+Agus Margono. Sistem Informasi
+Manajemen dalam Organisasi-
+organisasi Publik. Gadjah Mada
+University Press.
