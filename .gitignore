@@ -1,5 +1,21 @@
-.cache
-.vscode
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
 
-src/_pycache_
+# Virtual environment
+.venv/
+venv/
+env/
 
+# Project runtime cache
+.cache/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
